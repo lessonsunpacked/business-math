@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="150" viewBox="0 0 492 150" role="img" aria-labelledby="title desc">
+  <title id="title">The first two months of the bakery’s savings account</title>
+  <desc id="desc">Month 1 begins at $8,000.00 and earns $26.67. Its closing balance of $8,026.67 opens Month 2, which earns $26.76 and closes at $8,053.43.</desc>
+  <rect width="492" height="150" fill="white"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#16364a">
+    <g font-size="14" font-weight="700">
+      <text x="146" y="26">Month 1</text><text x="346" y="26">Month 2</text>
+    </g>
+    <g font-size="13">
+      <text x="146" y="50">+$26.67 interest</text><text x="346" y="50">+$26.76 interest</text>
+    </g>
+    <rect x="46" y="63" width="200" height="6" fill="#075d91"/>
+    <rect x="246" y="63" width="200" height="6" fill="#186d65"/>
+    <path d="M46 59v15 M246 59v15 M446 59v15" fill="none" stroke="#16364a" stroke-width="2"/>
+    <g font-size="14" font-weight="700">
+      <text x="46" y="96">$8,000.00</text><text x="246" y="96">$8,026.67</text><text x="446" y="96">$8,053.43</text>
+    </g>
+    <g font-size="13">
+      <text x="46" y="117">PV₀</text><text x="246" y="117">FV₁</text><text x="246" y="135">= PV₁</text><text x="446" y="117">FV₂</text>
+    </g>
+  </g>
+</svg>
