@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="544" height="514" viewBox="0 0 544 514">
+  <rect width="544" height="514" fill="white"/>
+  <g font-family="DejaVu Sans, sans-serif" fill="#17394a">
+    <text x="15" y="25" fill="#193c50" text-anchor="start" font-size="18" font-weight="700">North Shore Gallery</text>
+    <text x="528" y="25" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">SAMPLE PAY STUB</text>
+    <text x="15" y="51" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Rae Morgan  ·  Gallery assistant  ·  Illinois</text>
+    <text x="15" y="73" fill="#193c50" text-anchor="start" font-size="12" font-weight="400">Pay period: Feb 16–22, 2026</text>
+    <text x="528" y="73" fill="#193c50" text-anchor="end" font-size="12" font-weight="400">Pay date: Feb 27, 2026</text>
+    <rect x="12" y="84" width="520" height="24" fill="#d9eaf1"/>
+    <text x="22" y="101" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Earnings</text>
+    <text x="410" y="101" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">Current</text>
+    <text x="522" y="101" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">Year to date</text>
+    <text x="22" y="128" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Regular pay   ·   32 hours × $20.00</text>
+    <text x="410" y="128" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$640.00</text>
+    <text x="522" y="128" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$5,120.00</text>
+    <text x="22" y="151" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Gross pay</text>
+    <text x="410" y="151" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$640.00</text>
+    <text x="522" y="151" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$5,120.00</text>
+    <rect x="12" y="165" width="520" height="23" fill="#e8f3f8"/>
+    <text x="22" y="181" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Employee-elected deductions</text>
+    <text x="22" y="207" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Health insurance premium</text>
+    <text x="410" y="207" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$35.00</text>
+    <text x="522" y="207" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$280.00</text>
+    <text x="22" y="227" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Traditional 401(k) contribution</text>
+    <text x="410" y="227" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$25.00</text>
+    <text x="522" y="227" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$200.00</text>
+    <text x="22" y="247" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Health savings account (HSA) contribution</text>
+    <text x="410" y="247" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$15.00</text>
+    <text x="522" y="247" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$120.00</text>
+    <text x="22" y="269" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Total elected deductions</text>
+    <text x="410" y="269" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$75.00</text>
+    <text x="522" y="269" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$600.00</text>
+    <rect x="12" y="283" width="520" height="23" fill="#e8f3f8"/>
+    <text x="22" y="299" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Employee taxes withheld</text>
+    <text x="22" y="324" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Federal income tax</text>
+    <text x="410" y="324" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$15.86</text>
+    <text x="522" y="324" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$126.88</text>
+    <text x="22" y="344" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Illinois income tax</text>
+    <text x="410" y="344" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$20.00</text>
+    <text x="522" y="344" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$160.00</text>
+    <text x="22" y="364" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Social Security</text>
+    <text x="410" y="364" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$36.58</text>
+    <text x="522" y="364" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$292.64</text>
+    <text x="22" y="384" fill="#193c50" text-anchor="start" font-size="13" font-weight="400">Medicare</text>
+    <text x="410" y="384" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$8.56</text>
+    <text x="522" y="384" fill="#193c50" text-anchor="end" font-size="13" font-weight="400">$68.48</text>
+    <text x="22" y="406" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Total taxes withheld</text>
+    <text x="410" y="406" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$81.00</text>
+    <text x="522" y="406" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$648.00</text>
+    <rect x="12" y="418" width="520" height="32" fill="#d5eaf2"/>
+    <text x="22" y="440" fill="#193c50" text-anchor="start" font-size="13" font-weight="700">Net pay · direct deposit</text>
+    <text x="410" y="440" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$484.00</text>
+    <text x="522" y="440" fill="#193c50" text-anchor="end" font-size="13" font-weight="700">$3,872.00</text>
+    <text x="15" y="468" fill="#193c50" text-anchor="start" font-size="12" font-weight="400">Current wages subject to federal income tax: $565.00</text>
+    <text x="15" y="486" fill="#193c50" text-anchor="start" font-size="12" font-weight="400">Current wages subject to Social Security and Medicare: $590.00</text>
+    <text x="15" y="505" fill="#193c50" text-anchor="start" font-size="11" font-weight="400">Classroom example. Health premium and HSA use a pre-tax cafeteria plan.</text>
+  </g>
+</svg>

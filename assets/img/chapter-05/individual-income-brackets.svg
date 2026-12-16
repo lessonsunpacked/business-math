@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="183" viewBox="0 0 492 183" role="img" aria-labelledby="title desc">
+<title id="title">Rae’s 2026 federal income tax estimate as a single filer</title>
+<desc id="desc">Read each bracket from top to bottom. The first $12,400 at 10% yields $1,240 of tax. The next $38,000 at 12% yields $4,560. The last $3,600 at 22% yields $792. Total estimated federal income tax is $6,592 on $54,000 of taxable income.</desc>
+<rect width="492" height="183" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#16364a">
+<text x="12" y="23" font-size="17" font-weight="700" fill="#075d91">2026 federal income tax · Single filer</text>
+<text x="12" y="44" font-size="14">Rae’s taxable income = $54,000</text>
+<g text-anchor="middle">
+<rect x="12" y="58" width="152" height="34" fill="#dceef6"/>
+<text x="88" y="80" font-size="15" font-weight="700" fill="#16364a">First $12,400</text>
+<text x="88" y="113" font-size="15">10% rate</text>
+<text x="88" y="137" font-size="16" font-weight="700">$1,240 tax</text>
+</g>
+<g text-anchor="middle">
+<rect x="170" y="58" width="152" height="34" fill="#96bed2"/>
+<text x="246" y="80" font-size="15" font-weight="700" fill="#16364a">Next $38,000</text>
+<text x="246" y="113" font-size="15">12% rate</text>
+<text x="246" y="137" font-size="16" font-weight="700">$4,560 tax</text>
+</g>
+<g text-anchor="middle">
+<rect x="328" y="58" width="152" height="34" fill="#075d91"/>
+<text x="404" y="80" font-size="15" font-weight="700" fill="white">Last $3,600</text>
+<text x="404" y="113" font-size="15">22% rate</text>
+<text x="404" y="137" font-size="16" font-weight="700">$792 tax</text>
+</g>
+<line x1="12" y1="149" x2="480" y2="149" stroke="#91aebc" stroke-width="1.5"/>
+<text x="246" y="173" text-anchor="middle" font-size="16" font-weight="700">Estimated federal income tax = $6,592</text>
+</g>
+</svg>
