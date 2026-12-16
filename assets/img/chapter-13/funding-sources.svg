@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="314" viewBox="0 0 640 314" role="img" aria-labelledby="title desc">
+<title id="title">Two views of the same $27,000 on June 30</title>
+<desc id="desc">The $27,000 in assets is financed by a $4,000 loan and $23,000 of shareholders’ equity. The two parts of equity are $12,000 in common stock and $11,000 in retained earnings (R/E).</desc>
+<rect width="640" height="314" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="158" y="26" text-anchor="middle" font-size="19" font-weight="700" fill="#16364a">Uses of funds</text>
+<text x="158" y="48" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">Assets</text>
+<text x="158" y="297" text-anchor="middle" font-size="21" font-weight="700" fill="#075d91">$27,000</text>
+<text x="482" y="26" text-anchor="middle" font-size="19" font-weight="700" fill="#16364a">Sources of funds</text>
+<text x="482" y="48" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">Liabilities and equity</text>
+<text x="482" y="297" text-anchor="middle" font-size="21" font-weight="700" fill="#075d91">$27,000</text>
+<rect x="16" y="65" width="284" height="44" fill="#e6f4fc"/>
+<text x="26" y="93" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Cash</text>
+<text x="289" y="93" text-anchor="end" font-size="17" font-weight="700" fill="#16364a">$6,000</text>
+<rect x="16" y="109" width="284" height="44" fill="#bfdfef"/>
+<text x="26" y="137" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Inventory</text>
+<text x="289" y="137" text-anchor="end" font-size="17" font-weight="700" fill="#16364a">$6,000</text>
+<rect x="16" y="153" width="284" height="110" fill="#80c2e3"/>
+<text x="26" y="214" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Equipment, net</text>
+<text x="289" y="214" text-anchor="end" font-size="17" font-weight="700" fill="#16364a">$15,000</text>
+<rect x="340" y="65" width="284" height="29.33" fill="#fff0e5"/>
+<text x="350" y="86" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Loan payable</text>
+<text x="613" y="86" text-anchor="end" font-size="17" font-weight="700" fill="#16364a">$4,000</text>
+<rect x="340" y="94.33" width="284" height="168.67" fill="#dcf4ed"/>
+<rect x="467" y="94.33" width="157" height="88" fill="#c2ecdd"/>
+<rect x="467" y="182.33" width="157" height="80.67" fill="#8fd5c3"/>
+<path d="M467 94.33V263 M467 182.33H624" stroke="white" stroke-width="2" fill="none"/>
+<g fill="#16364a" font-size="16" text-anchor="middle">
+<text x="403" y="156">Shareholders’</text>
+<text x="403" y="176">equity</text>
+<text x="403" y="204" font-size="19" font-weight="700">$23,000</text>
+<text x="546" y="133">Common stock</text>
+<text x="546" y="157" font-size="17" font-weight="700">$12,000</text>
+<text x="546" y="206">Retained earnings</text>
+<text x="546" y="226">(R/E)</text>
+<text x="546" y="250" font-size="17" font-weight="700">$11,000</text>
+</g>
+<text x="320" y="296" text-anchor="middle" font-size="24" font-weight="700" fill="#16364a">=</text>
+</g>
+</svg>

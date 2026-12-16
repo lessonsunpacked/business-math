@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="349" viewBox="0 0 640 349" role="img" aria-labelledby="title desc">
+<title id="title">Cash flows for the quarter ended March 31</title>
+<desc id="desc">Cash changed by +$3,900, from $5,100 to $9,000.</desc>
+<rect width="640" height="349" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="14" y="27" text-anchor="start" font-size="18" font-weight="700" fill="#16364a">Quarter ended March 31</text>
+<text x="626" y="27" text-anchor="end" font-size="18" font-weight="700" fill="#08766d">Net change   +$3,900</text>
+<path d="M12 274.0H628" fill="none" stroke="#afcbd9" stroke-width="1"/>
+<path d="M12 199.0H628" fill="none" stroke="#afcbd9" stroke-width="1"/>
+<path d="M12 124.0H628" fill="none" stroke="#afcbd9" stroke-width="1"/>
+<rect x="29" y="197.5" width="78" height="76.5" fill="#075d91"/>
+<path d="M107 197.5h48" fill="none" stroke="#426277" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="68" y="187.5" text-anchor="middle" font-size="18" font-weight="700" fill="#075d91">$5,100</text>
+<text x="68" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#16364a">Beginning</text>
+<text x="68" y="322" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">cash</text>
+<rect x="155" y="124.0" width="78" height="73.5" fill="#08766d"/>
+<path d="M233 124.0h48" fill="none" stroke="#426277" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="194" y="114.0" text-anchor="middle" font-size="18" font-weight="700" fill="#08766d">+$4,900</text>
+<text x="194" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#16364a">Operating</text>
+<text x="194" y="322" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">activities</text>
+<rect x="281" y="123.0" width="78" height="2" fill="#426277"/>
+<path d="M359 124.0h48" fill="none" stroke="#426277" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="320" y="114.0" text-anchor="middle" font-size="18" font-weight="700" fill="#426277">$0</text>
+<text x="320" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#16364a">Investing</text>
+<text x="320" y="322" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">activities</text>
+<rect x="407" y="124.0" width="78" height="15.0" fill="#a64319"/>
+<path d="M485 139.0h48" fill="none" stroke="#426277" stroke-width="1.6" stroke-dasharray="4 3"/>
+<text x="446" y="114.0" text-anchor="middle" font-size="18" font-weight="700" fill="#a64319">−$1,000</text>
+<text x="446" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#16364a">Financing</text>
+<text x="446" y="322" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">activities</text>
+<rect x="533" y="139.0" width="78" height="135.0" fill="#075d91"/>
+<text x="572" y="129.0" text-anchor="middle" font-size="18" font-weight="700" fill="#075d91">$9,000</text>
+<text x="572" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#16364a">Ending</text>
+<text x="572" y="322" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">cash</text>
+</g>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="313" viewBox="0 0 640 313" role="img" aria-labelledby="title desc">
+<title id="title">One cutter, three statements</title>
+<desc id="desc">The shop pays $6,000 on June 1. At June 30 one month of depreciation is recorded.</desc>
+<rect width="640" height="313" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="114" y="12" width="412" height="60" fill="#e6f4fc"/>
+<text x="320" y="36" text-anchor="middle" font-size="17" font-weight="700" fill="#16364a">June 1  ·  Paper cutter purchased for cash</text>
+<text x="320" y="61" text-anchor="middle" font-size="21" font-weight="700" fill="#075d91">$6,000</text>
+<path d="M320 72V89 M112 89H528" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M112 89l0 19" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M107 102l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<rect x="13" y="112" width="198" height="35" fill="#075d91"/>
+<text x="112" y="135" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Income statement</text>
+<path d="M320 89l0 19" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M315 102l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<rect x="221" y="112" width="198" height="35" fill="#075d91"/>
+<text x="320" y="135" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Balance sheet</text>
+<path d="M528 89l0 19" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M523 102l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<rect x="429" y="112" width="198" height="35" fill="#075d91"/>
+<text x="528" y="135" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">Cash flows</text>
+<text x="112" y="170" text-anchor="middle" font-size="16" font-weight="400" fill="#16364a">Cutter depreciation</text>
+<text x="112" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#a64319">$100 expense</text>
+<text x="112" y="221" text-anchor="middle" font-size="16" font-weight="400" fill="#16364a">Other equipment</text>
+<text x="112" y="243" text-anchor="middle" font-size="18" font-weight="700" fill="#426277">$900 expense</text>
+<path d="M18 257h188" fill="none" stroke="#afcbd9" stroke-width="1.6"/>
+<text x="320" y="170" text-anchor="middle" font-size="16" font-weight="400" fill="#16364a">Cutter at cost</text>
+<text x="320" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#16364a">$6,000</text>
+<text x="320" y="221" text-anchor="middle" font-size="16" font-weight="400" fill="#16364a">Less depreciation</text>
+<text x="320" y="243" text-anchor="middle" font-size="18" font-weight="700" fill="#a64319">−$100</text>
+<path d="M226 257h188" fill="none" stroke="#afcbd9" stroke-width="1.6"/>
+<text x="528" y="170" text-anchor="middle" font-size="16" font-weight="400" fill="#16364a">Investing payment</text>
+<text x="528" y="192" text-anchor="middle" font-size="18" font-weight="700" fill="#a64319">−$6,000</text>
+<text x="528" y="221" text-anchor="middle" font-size="16" font-weight="400" fill="#16364a">Noncash add-back</text>
+<text x="528" y="243" text-anchor="middle" font-size="18" font-weight="700" fill="#08766d">+$100</text>
+<path d="M434 257h188" fill="none" stroke="#afcbd9" stroke-width="1.6"/>
+<text x="112" y="277" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">Total depreciation</text>
+<text x="112" y="300" text-anchor="middle" font-size="18" font-weight="700" fill="#075d91">$1,000</text>
+<text x="320" y="277" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">Cutter book value</text>
+<text x="320" y="300" text-anchor="middle" font-size="18" font-weight="700" fill="#075d91">$5,900</text>
+<text x="528" y="277" text-anchor="middle" font-size="16" font-weight="400" fill="#426277">Cash from add-back</text>
+<text x="528" y="300" text-anchor="middle" font-size="18" font-weight="700" fill="#075d91">$0</text>
+</g>
+</svg>

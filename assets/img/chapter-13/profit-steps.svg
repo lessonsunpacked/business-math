@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="372" viewBox="0 0 640 372" role="img" aria-labelledby="title desc">
+<title id="title">From net sales to net income</title>
+<desc id="desc">Read down the left side. Each deduction on the right gives the next profit figure.</desc>
+<rect width="640" height="372" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="16" y="26" text-anchor="start" font-size="16" font-weight="700" fill="#426277">June quarter</text>
+<text x="355" y="26" text-anchor="start" font-size="16" font-weight="700" fill="#426277">Subtract at each step</text>
+<rect x="15" y="41" width="308" height="38" fill="#e6f4fc"/>
+<text x="27" y="66" text-anchor="start" font-size="17" font-weight="700" fill="#16364a">Net sales</text>
+<text x="309" y="66" text-anchor="end" font-size="18" font-weight="700" fill="#075d91">$36,000</text>
+<path d="M169 80l0 27" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M164 101l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M181 95H345" fill="none" stroke="#afcbd9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="355" y="101" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Cost of goods sold</text>
+<text x="625" y="101" text-anchor="end" font-size="17" font-weight="700" fill="#a64319">−$23,000</text>
+<rect x="15" y="111" width="308" height="38" fill="#e6f4fc"/>
+<text x="27" y="136" text-anchor="start" font-size="17" font-weight="700" fill="#16364a">Gross profit</text>
+<text x="309" y="136" text-anchor="end" font-size="18" font-weight="700" fill="#075d91">$13,000</text>
+<path d="M169 150l0 27" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M164 171l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M181 165H345" fill="none" stroke="#afcbd9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="355" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Operating expenses</text>
+<text x="625" y="171" text-anchor="end" font-size="17" font-weight="700" fill="#a64319">−$9,150</text>
+<rect x="15" y="181" width="308" height="38" fill="#e6f4fc"/>
+<text x="27" y="206" text-anchor="start" font-size="17" font-weight="700" fill="#16364a">Operating income</text>
+<text x="309" y="206" text-anchor="end" font-size="18" font-weight="700" fill="#075d91">$3,850</text>
+<path d="M169 220l0 27" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M164 241l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M181 235H345" fill="none" stroke="#afcbd9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="355" y="241" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Interest expense</text>
+<text x="625" y="241" text-anchor="end" font-size="17" font-weight="700" fill="#a64319">−$100</text>
+<rect x="15" y="251" width="308" height="38" fill="#e6f4fc"/>
+<text x="27" y="276" text-anchor="start" font-size="17" font-weight="700" fill="#16364a">Pretax income</text>
+<text x="309" y="276" text-anchor="end" font-size="18" font-weight="700" fill="#075d91">$3,750</text>
+<path d="M169 290l0 27" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M164 311l5 6 5 -6" fill="none" stroke="#075d91" stroke-width="2"/>
+<path d="M181 305H345" fill="none" stroke="#afcbd9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="355" y="311" text-anchor="start" font-size="16" font-weight="400" fill="#16364a">Income tax expense</text>
+<text x="625" y="311" text-anchor="end" font-size="17" font-weight="700" fill="#a64319">−$750</text>
+<rect x="15" y="321" width="308" height="38" fill="#075d91"/>
+<text x="27" y="346" text-anchor="start" font-size="17" font-weight="700" fill="#fff">Net income</text>
+<text x="309" y="346" text-anchor="end" font-size="18" font-weight="700" fill="#fff">$3,000</text>
+</g>
+</svg>
