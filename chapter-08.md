@@ -11,9 +11,9 @@ A business can collect the same amount from customers on two Saturdays and earn 
 - Reconcile pretax book profit to taxable income and distinguish annual corporate tax from the balance due on Form 1120.
 - Find the minimum sales volume needed to reach an after-tax profit target.
 
-<p id="chapter-workbook"><a href="assets/data/Ch08-Workbook.xlsx" download="Ch08-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 8 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 ## Before you begin
+
+<p id="chapter-workbook"><a href="assets/data/Ch08-Workbook.xlsx" download="Ch08-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 8 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 Chapter 4 assigned inventory costs to goods sold and goods still on the shelf. Chapter 6 matched operating expenses to a period, and Chapter 7 connected prices to revenue. Use records from the **same period** when you bring those figures together.
 

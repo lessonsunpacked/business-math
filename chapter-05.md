@@ -11,9 +11,9 @@
 - Use a dated federal tax bracket schedule and distinguish annual income tax from withholding.
 - Trace sole proprietorship profit through Schedule C and estimate self-employment tax using Schedule SE.
 
-<p id="chapter-workbook"><a href="assets/data/Ch05-Workbook.xlsx" download="Ch05-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 5 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 ## Before you begin
+
+<p id="chapter-workbook"><a href="assets/data/Ch05-Workbook.xlsx" download="Ch05-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 5 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 Chapter 2 introduced rates and percentage bases. In payroll, dollars per hour is a rate, while a commission percentage needs a dollar amount to act on. Chapter 3’s [DMSI process](chapter-03.html#problem-solving-process) helps you keep track of which amount you are checking.
 

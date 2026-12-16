@@ -18,9 +18,9 @@ Ahead of orientation, a campus shop receives two shipments of the same canvas to
 - Use FIFO, LIFO, and weighted average to divide the cost of available goods between units sold and units remaining.
 - Check both the unit count and the dollar total before interpreting an inventory valuation.
 
-<p id="chapter-workbook"><a href="assets/data/Ch04-Workbook.xlsx" download="Ch04-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 4 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 ## Before you begin
+
+<p id="chapter-workbook"><a href="assets/data/Ch04-Workbook.xlsx" download="Ch04-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 4 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 Recall two skills from Part I. A rate such as *dollars per bag* tells you what belongs in the denominator. A discount percentage needs a base: identify the charge that receives the discount before you multiply. Use [DMSI](chapter-03.html#problem-solving-process) to show your reasoning throughout this chapter.
 

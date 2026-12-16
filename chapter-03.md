@@ -19,9 +19,9 @@ You have $150 for orientation workbooks. The printer charges $8 per copy and $18
 - Check a whole-unit order against a budget and test whether one more item would fit.
 - Choose a useful unit for a variable and convert the result to the unit the question asks for.
 
-<p id="chapter-workbook"><a href="assets/data/Ch03-Workbook.xlsx" download="Ch03-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 3 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 ## Before you begin
+
+<p id="chapter-workbook"><a href="assets/data/Ch03-Workbook.xlsx" download="Ch03-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 3 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 Recall how to read a rate from Chapter 1. Multiplying dollars per workbook by a number of workbooks gives dollars. For a percentage fee, use the conversion from Chapter 2. A 5% fee on a merchandise amount is 0.05 times that amount.
 

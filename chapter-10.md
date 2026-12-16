@@ -10,9 +10,9 @@ A series of equal payments made at regular intervals is called an **annuity**. R
 - Calculate a retirement balance and compare the effects of deposit frequency and starting age.
 - Use the retirement balance to find a monthly withdrawal for a specified number of years.
 
-<p id="chapter-workbook"><a href="assets/data/Ch10-Workbook.xlsx" download="Ch10-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 10 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 ## Before you begin
+
+<p id="chapter-workbook"><a href="assets/data/Ch10-Workbook.xlsx" download="Ch10-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 10 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 In Chapter 9, one compounding period multiplied a deposit by its growth factor, (1 + <var>r</var>). Use that same factor for each month a deposit stays in Maya’s account.
 
