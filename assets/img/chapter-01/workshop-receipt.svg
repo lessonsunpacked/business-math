@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="467" height="302" viewBox="0 0 467 302" role="img" aria-labelledby="title desc">
+<title id="title">Checking the workshop receipt</title>
+<desc id="desc">Two line totals make a $36 subtotal. The $5 credit brings the charge to $31.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="467" height="302" rx="0" fill="#ffffff" stroke="none"/>
+<text x="37.21" y="41.67" text-anchor="start" fill="#123652" font-weight="600" font-size="15">Workshop supply receipt</text>
+<line x1="37.21" y1="59.22" x2="429.79" y2="59.22" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="37.21" y="82.44" text-anchor="start" fill="#526875" font-weight="600" font-size="12">Item</text>
+<text x="218.91" y="82.44" text-anchor="end" fill="#526875" font-weight="600" font-size="12">Qty</text>
+<text x="319.60" y="82.44" text-anchor="end" fill="#526875" font-weight="600" font-size="12">Unit price</text>
+<text x="429.79" y="82.44" text-anchor="end" fill="#526875" font-weight="600" font-size="12">Line total</text>
+<text x="37.21" y="110.97" text-anchor="start" fill="#243e50" font-weight="400" font-size="14">Notebooks</text>
+<text x="218.91" y="110.97" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">3</text>
+<text x="319.60" y="110.97" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">$8</text>
+<text x="429.79" y="110.97" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">$24</text>
+<text x="37.21" y="137.62" text-anchor="start" fill="#243e50" font-weight="400" font-size="14">Pen packs</text>
+<text x="218.91" y="137.62" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">2</text>
+<text x="319.60" y="137.62" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">$6</text>
+<text x="429.79" y="137.62" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">$12</text>
+<line x1="37.21" y1="152.48" x2="429.79" y2="152.48" stroke="#8ba3af" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="37.21" y="176.76" text-anchor="start" fill="#243e50" font-weight="400" font-size="13">Merchandise subtotal</text>
+<text x="429.79" y="176.85" text-anchor="end" fill="#243e50" font-weight="400" font-size="14">$36</text>
+<text x="37.21" y="205.62" text-anchor="start" fill="#075d91" font-weight="400" font-size="13">Return credit</text>
+<text x="429.79" y="205.72" text-anchor="end" fill="#075d91" font-weight="600" font-size="14">−$5</text>
+<rect x="29.19" y="223.54" width="408.62" height="48.11" rx="0" fill="#e3f5ff" stroke="none"/>
+<text x="37.94" y="253.31" text-anchor="start" fill="#123652" font-weight="600" font-size="14">Amount charged</text>
+<text x="429.79" y="251.81" text-anchor="end" fill="#123652" font-weight="600" font-size="15">$31</text></g>
+</svg>

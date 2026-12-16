@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="193" viewBox="0 0 630 193" role="img" aria-labelledby="title desc">
+<title id="title">Place value from millions to ones</title>
+<desc id="desc">Seven place-value columns show 0,000,525, 0,005,250, and 2,005,250.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="630" height="193" rx="0" fill="#ffffff" stroke="none"/>
+<text x="13.50" y="20.77" text-anchor="start" fill="#084e79" font-weight="600" font-size="15">Place value from millions to ones</text>
+<rect x="14.25" y="34.57" width="84" height="23.04" rx="0" fill="#dbf1ff" stroke="none"/>
+<text x="56.25" y="50.89" text-anchor="middle" fill="#084e79" font-weight="600" font-size="13">Millions</text>
+<rect x="99.75" y="34.57" width="255" height="23.04" rx="0" fill="#dbf1ff" stroke="none"/>
+<text x="227.25" y="50.89" text-anchor="middle" fill="#084e79" font-weight="600" font-size="13">Thousands</text>
+<rect x="356.25" y="34.57" width="255" height="23.04" rx="0" fill="#dbf1ff" stroke="none"/>
+<text x="483.75" y="50.89" text-anchor="middle" fill="#084e79" font-weight="600" font-size="13">Units</text>
+<text x="56.25" y="83.45" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Millions</text>
+<text x="141.75" y="76.97" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Hundred</text>
+<text x="141.75" y="90.65" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">thousands</text>
+<text x="227.25" y="76.97" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Ten</text>
+<text x="227.25" y="90.65" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">thousands</text>
+<text x="312.75" y="83.45" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Thousands</text>
+<text x="398.25" y="83.45" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Hundreds</text>
+<text x="483.75" y="83.45" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Tens</text>
+<text x="569.25" y="83.45" text-anchor="middle" fill="#16364a" font-weight="600" font-size="12">Ones</text>
+<rect x="13.50" y="102.98" width="598.50" height="26.65" rx="0" fill="#f2faff" stroke="none"/>
+<text x="56.25" y="121.59" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="141.75" y="121.59" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="227.25" y="121.59" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="312.75" y="121.59" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="398.25" y="121.59" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">5</text>
+<text x="483.75" y="121.59" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">2</text>
+<text x="569.25" y="121.59" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">5</text>
+<text x="99" y="122" text-anchor="middle" fill="#084e79" font-weight="600" font-size="14">,</text>
+<text x="355.50" y="122" text-anchor="middle" fill="#084e79" font-weight="600" font-size="14">,</text>
+<rect x="13.50" y="131.07" width="598.50" height="26.65" rx="0" fill="#ffffff" stroke="none"/>
+<text x="56.25" y="149.68" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="141.75" y="149.68" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="227.25" y="149.68" text-anchor="middle" fill="#496579" font-weight="400" font-size="15">0</text>
+<text x="312.75" y="149.68" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">5</text>
+<text x="398.25" y="149.68" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">2</text>
+<text x="483.75" y="149.68" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">5</text>
+<text x="569.25" y="149.68" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">0</text>
+<text x="99" y="150.08" text-anchor="middle" fill="#084e79" font-weight="600" font-size="14">,</text>
+<text x="355.50" y="150.08" text-anchor="middle" fill="#084e79" font-weight="600" font-size="14">,</text>
+<rect x="13.50" y="159.15" width="598.50" height="26.65" rx="0" fill="#f2faff" stroke="none"/>
+<text x="56.25" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">2</text>
+<text x="141.75" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">0</text>
+<text x="227.25" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">0</text>
+<text x="312.75" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">5</text>
+<text x="398.25" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">2</text>
+<text x="483.75" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">5</text>
+<text x="569.25" y="177.76" text-anchor="middle" fill="#075d91" font-weight="600" font-size="15">0</text>
+<text x="99" y="178.17" text-anchor="middle" fill="#084e79" font-weight="600" font-size="14">,</text>
+<text x="355.50" y="178.17" text-anchor="middle" fill="#084e79" font-weight="600" font-size="14">,</text>
+</g>
+</svg>
