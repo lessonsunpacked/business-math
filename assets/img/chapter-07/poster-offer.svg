@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="170" viewBox="0 0 492 170" role="img" aria-labelledby="title desc">
+<title id="title">Which poster gets the 30% discount?</title>
+<desc id="desc">The first $20 poster is paid in full. On the second $20 poster, $14 is paid and $6 is discounted. The two amounts paid total $34 before sales tax.</desc>
+<rect x="0" y="0" width="492" height="170" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="12" y="25" font-size="17" font-weight="700" fill="#075d91" text-anchor="start">Which poster gets the 30% discount?</text>
+<text x="12" y="65" font-size="15" font-weight="400" fill="#16364a" text-anchor="start">First poster</text>
+<text x="12" y="112" font-size="15" font-weight="400" fill="#16364a" text-anchor="start">Second poster</text>
+<rect x="125" y="42" width="350" height="34" fill="#075d91"/>
+<text x="300" y="64" font-size="15" font-weight="700" fill="white" text-anchor="middle">$20 paid</text>
+<rect x="125" y="89" width="245" height="34" fill="#075d91"/>
+<rect x="370" y="89" width="105" height="34" fill="#faead6"/>
+<text x="247" y="111" font-size="15" font-weight="700" fill="white" text-anchor="middle">$14 paid</text>
+<text x="422" y="111" font-size="15" font-weight="700" fill="#87511f" text-anchor="middle">$6 off</text>
+<text x="125" y="151" font-size="15" font-weight="700" fill="#16364a" text-anchor="start">Total before sales tax = $20 + $14 = $34</text>
+</g>
+</svg>

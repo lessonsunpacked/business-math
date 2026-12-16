@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="118" viewBox="0 0 472 118" role="img" aria-labelledby="title desc">
+<title id="title">A selling price with a 25% gross margin</title>
+<desc id="desc">Three equal parts of the price correspond to the $18 cost. The fourth part represents gross profit.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="472" height="118" fill="white" stroke="none"/>
+<text x="12" y="23" font-size="15" font-weight="650" fill="#105379" text-anchor="start">Selling price = 100%</text>
+<rect x="12" y="41" width="112" height="30" fill="#e5f4fb" stroke="white"/>
+<rect x="124" y="41" width="112" height="30" fill="#e5f4fb" stroke="white"/>
+<rect x="236" y="41" width="112" height="30" fill="#e5f4fb" stroke="white"/>
+<rect x="348" y="41" width="112" height="30" fill="#075d91" stroke="white"/>
+<text x="180" y="62" font-size="14" font-weight="600" fill="#105379" text-anchor="middle">75% of the price</text>
+<text x="404" y="62" font-size="14" font-weight="600" fill="white" text-anchor="middle">25%</text>
+<text x="180" y="95" font-size="14" font-weight="600" fill="#16364a" text-anchor="middle">Unit cost = $18</text>
+<text x="404" y="95" font-size="13" font-weight="600" fill="#16364a" text-anchor="middle">Gross profit</text>
+</g>
+</svg>

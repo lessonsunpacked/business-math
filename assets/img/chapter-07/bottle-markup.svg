@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="145" viewBox="0 0 492 145" role="img" aria-labelledby="title desc">
+<title id="title">Markup on a $16 bottle</title>
+<desc id="desc">Two equal $8 blocks make up the $16 cost. One more $8 block is a markup of 50% of cost. The full $24 is the selling price.</desc>
+<rect x="0" y="0" width="492" height="145" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="12" y="25" font-size="17" font-weight="700" fill="#075d91" text-anchor="start">Markup on a $16 bottle</text>
+<rect x="12" y="48" width="154" height="34" fill="#dceef6"/>
+<rect x="168" y="48" width="154" height="34" fill="#dceef6"/>
+<rect x="324" y="48" width="154" height="34" fill="#075d91"/>
+<text x="89" y="70" font-size="15" font-weight="400" fill="#16364a" text-anchor="middle">$8</text>
+<text x="245" y="70" font-size="15" font-weight="400" fill="#16364a" text-anchor="middle">$8</text>
+<text x="401" y="70" font-size="15" font-weight="700" fill="white" text-anchor="middle">+$8</text>
+<text x="167" y="103" font-size="15" font-weight="700" fill="#16364a" text-anchor="middle">Cost = $16 (100%)</text>
+<text x="401" y="103" font-size="13" font-weight="700" fill="#16364a" text-anchor="middle">Markup = 50% of cost</text>
+<path d="M12 112v6h466v-6" fill="none" stroke="#91aebc" stroke-width="1.5"/>
+<text x="245" y="138" font-size="15" font-weight="700" fill="#16364a" text-anchor="middle">Selling price = $24 per bottle</text>
+</g>
+</svg>

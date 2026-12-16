@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="172" viewBox="0 0 492 172" role="img" aria-labelledby="title desc">
+<title id="title">Which weekend sales total reaches $800?</title>
+<desc id="desc">A number line shows $798 for 38 candles, $2 below the $800 target, and $819 for 39 candles, $19 above it.</desc>
+<rect x="0" y="0" width="492" height="172" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="12" y="25" font-size="17" font-weight="700" fill="#075d91" text-anchor="start">Which weekend sales total reaches $800?</text>
+<line x1="62" y1="95" x2="462" y2="95" stroke="#91aebc" stroke-width="1.5" />
+<line x1="62" y1="95" x2="62" y2="102" stroke="#91aebc" stroke-width="1.5" />
+<text x="62" y="120" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$780</text>
+<line x1="142" y1="95" x2="142" y2="102" stroke="#91aebc" stroke-width="1.5" />
+<text x="142" y="120" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$790</text>
+<line x1="222" y1="95" x2="222" y2="102" stroke="#91aebc" stroke-width="1.5" />
+<text x="222" y="120" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$800</text>
+<line x1="302" y1="95" x2="302" y2="102" stroke="#91aebc" stroke-width="1.5" />
+<text x="302" y="120" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$810</text>
+<line x1="382" y1="95" x2="382" y2="102" stroke="#91aebc" stroke-width="1.5" />
+<text x="382" y="120" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$820</text>
+<line x1="462" y1="95" x2="462" y2="102" stroke="#91aebc" stroke-width="1.5" />
+<text x="462" y="120" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$830</text>
+<line x1="222" y1="47" x2="222" y2="95" stroke="#87511f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="227" y="51" font-size="14" font-weight="700" fill="#87511f" text-anchor="start">$800 target</text>
+<circle cx="206" cy="95" r="5" fill="#16364a"/>
+<line x1="206" y1="90" x2="206" y2="76" stroke="#16364a" stroke-width="1.5" />
+<text x="206" y="69" font-size="14" font-weight="700" fill="#16364a" text-anchor="end">38 candles · $798</text>
+<circle cx="374" cy="95" r="5" fill="#075d91"/>
+<line x1="374" y1="90" x2="374" y2="76" stroke="#075d91" stroke-width="1.5" />
+<text x="374" y="69" font-size="14" font-weight="700" fill="#16364a" text-anchor="middle">39 candles · $819</text>
+<text x="262" y="151" font-size="15" font-weight="700" fill="#16364a" text-anchor="middle">Weekend sales revenue at $21 per candle</text>
+</g>
+</svg>
