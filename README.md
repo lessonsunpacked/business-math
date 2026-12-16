@@ -4,6 +4,10 @@ By Ethan Akarapunchai
 
 **[Open the online textbook](https://lessonsunpacked.github.io/business-math/)**
 
+Copyright © 2026 Ethan Akarapunchai. All rights reserved.
+
+Instructors must obtain [prior written permission from Ethan Akarapunchai](https://lessonsunpacked.github.io/business-math/copyright-and-licensing.html) before using these materials for teaching.
+
 Each chapter has one Excel workbook with a formula guide, practice scenarios and solutions. The Chapter 11 workbook also includes the mortgage schedules. The Chapter 14 workbook includes the daily demand data for both print shops.
 
 [Copyright and Licensing](https://lessonsunpacked.github.io/business-math/copyright-and-licensing.html) · [Preface](https://lessonsunpacked.github.io/business-math/preface.html) · [How to Use This Book](https://lessonsunpacked.github.io/business-math/how-to-use.html)

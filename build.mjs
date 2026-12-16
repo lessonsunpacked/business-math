@@ -143,6 +143,10 @@ By ${book.author}
 
 **[Open the online textbook](${site})**
 
+Copyright © 2026 Ethan Akarapunchai. All rights reserved.
+
+Instructors must obtain [prior written permission from Ethan Akarapunchai](${site}copyright-and-licensing.html) before using these materials for teaching.
+
 Each chapter has one Excel workbook with a formula guide, practice scenarios and solutions. The Chapter 11 workbook also includes the mortgage schedules. The Chapter 14 workbook includes the daily demand data for both print shops.
 
 ${frontMatter.map(entry => readerLink(entry)).join(' · ')}
