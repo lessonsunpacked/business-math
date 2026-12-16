@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="242" viewBox="0 0 492 242" role="img" aria-labelledby="title desc">
+<title id="title">Two weekends with $600 in sales each</title>
+<desc id="desc">For regular and sale weekends respectively, sales revenue was $600 and $600, cost of goods sold was $270 and $360, and after-tax profit was $165.90 and $94.80.</desc>
+<rect x="0" y="0" width="492" height="242" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="12" y="25" font-size="17" font-weight="700" fill="#075d91" text-anchor="start">Two weekends with $600 in sales each</text>
+<rect x="12" y="40" width="13" height="13" fill="#85b0c5"/>
+<text x="31" y="51" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">Regular weekend</text>
+<rect x="185" y="40" width="13" height="13" fill="#075d91"/>
+<text x="204" y="51" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">Sale weekend</text>
+<text x="12" y="93" font-size="15" font-weight="700" fill="#16364a" text-anchor="start">Sales revenue</text>
+<rect x="159" y="73" width="264" height="14" fill="#85b0c5"/>
+<text x="430" y="85" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">$600</text>
+<rect x="159" y="91" width="264" height="14" fill="#075d91"/>
+<text x="430" y="103" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">$600</text>
+<text x="12" y="151" font-size="15" font-weight="700" fill="#16364a" text-anchor="start">Cost of goods sold</text>
+<rect x="159" y="131" width="118.8" height="14" fill="#85b0c5"/>
+<text x="284.8" y="143" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">$270</text>
+<rect x="159" y="149" width="158.4" height="14" fill="#075d91"/>
+<text x="324.4" y="161" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">$360</text>
+<text x="12" y="209" font-size="15" font-weight="700" fill="#16364a" text-anchor="start">After-tax profit</text>
+<rect x="159" y="189" width="72.996" height="14" fill="#85b0c5"/>
+<text x="239" y="201" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">$165.90</text>
+<rect x="159" y="207" width="41.712" height="14" fill="#075d91"/>
+<text x="207.71" y="219" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">$94.80</text>
+<text x="159" y="236" font-size="13" font-weight="400" fill="#456174" text-anchor="start">Each bar starts at $0.</text>
+</g>
+</svg>

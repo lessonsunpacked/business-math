@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="492" height="206" viewBox="0 0 492 206" role="img" aria-labelledby="title desc">
+<title id="title">How April’s $2,300 gross profit becomes a loss</title>
+<desc id="desc">The remaining April balance is $2,300 before expenses, $900 after staffing expense, $50 after space expense, and negative $200 after other operating expenses.</desc>
+<rect x="0" y="0" width="492" height="206" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="12" y="25" font-size="17" font-weight="700" fill="#075d91" text-anchor="start">How April’s $2,300 gross profit becomes a loss</text>
+<line x1="163" y1="39" x2="163" y2="180" stroke="#91aebc" stroke-width="1.5" />
+<text x="12" y="59" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">Gross profit</text>
+<rect x="163" y="45" width="253" height="17" fill="#075d91"/>
+<text x="480" y="59" font-size="15" font-weight="700" fill="#16364a" text-anchor="end">$2,300</text>
+<text x="12" y="98" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">After staffing expense</text>
+<rect x="163" y="84" width="99" height="17" fill="#075d91"/>
+<text x="480" y="98" font-size="15" font-weight="700" fill="#16364a" text-anchor="end">$900</text>
+<text x="12" y="137" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">After space expense</text>
+<rect x="163" y="123" width="5.5" height="17" fill="#075d91"/>
+<text x="480" y="137" font-size="15" font-weight="700" fill="#16364a" text-anchor="end">$50</text>
+<text x="12" y="166" font-size="14" font-weight="400" fill="#16364a" text-anchor="start">After other</text>
+<text x="12" y="183" font-size="14" fill="#16364a">operating expenses</text>
+<rect x="141" y="162" width="22" height="17" fill="#87511f"/>
+<text x="480" y="176" font-size="15" font-weight="700" fill="#16364a" text-anchor="end">−$200</text>
+<text x="163" y="197" font-size="13" font-weight="400" fill="#456174" text-anchor="middle">$0</text>
+</g>
+</svg>
