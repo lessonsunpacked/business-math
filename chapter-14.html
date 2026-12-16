@@ -73,7 +73,7 @@
 </tbody>
 </table></div>
 
-<p><a href="assets/data/lakeside-demand.csv" download>Download the 20 daily observations (CSV)</a> to follow along in Excel. Column A numbers the days. Column B holds Lakeside’s demand in <strong>B2 through B21</strong>. Row 1 contains headings, so Day 1 is in row 2. Column C holds demand at Riverside Print, the shop compared with Lakeside in Section 14.3.</p>
+<p>Open the <strong>Raw Data</strong> sheet in the <a href="#chapter-workbook">Chapter 14 Workbook</a>. Column A numbers the days. Column B holds Lakeside’s demand in <strong>B2 through B21</strong>. Row 1 contains headings, so Day 1 is in row 2. Column C holds demand at Riverside Print, the shop compared with Lakeside in Section 14.3.</p>
 
 <h3>Frequency and relative frequency</h3>
 <p>In the daily log, 25 is a quantity of paper. To find out how often the shop needed that quantity, count the days marked 25. That count is the <strong>frequency</strong>. A <strong>relative frequency</strong> is that count divided by the total number of observations. Use days for both counts because each observation represents one day.</p>
@@ -334,7 +334,7 @@ The first half ends at position 10, and the second begins at position 10 + 1 = 1
 <p>For the full period, square each deviation, average the squares and take the square root to return to reams.</p>
 <h4 id="sd-excel">Population standard deviation in Excel</h4>
 
-<p>The population here consists of <strong>all 20 days in this period</strong>. Use the <a href="assets/data/lakeside-demand.csv">downloadable daily log</a> to compare Lakeside Print with a second shop, Riverside Print.</p>
+<p>The population here consists of <strong>all 20 days in this period</strong>. Use the <strong>Raw Data</strong> sheet in the <a href="#chapter-workbook">Chapter 14 Workbook</a> to compare Lakeside Print with a second shop, Riverside Print.</p>
 <ol>
 <li>In an empty cell, enter <code>=STDEV.P(B2:B21)</code> for Lakeside. Select all 20 daily quantities, including repeats. Display two decimal places to get <strong>5.48 reams</strong>.</li>
 <li>In another cell, enter <code>=STDEV.P(C2:C21)</code> for Riverside. Column C contains that shop’s 20 daily quantities. The result is <strong>3.07 reams</strong>.</li>

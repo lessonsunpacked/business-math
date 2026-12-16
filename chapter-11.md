@@ -152,7 +152,7 @@ Month 1 ends at $237,263.57. Carry that exact amount into Month 2. At 0.5%, the 
 
 ### Amortization schedules in Excel
 
-<a href="assets/data/mortgage-schedules.xlsx" download>Download the mortgage schedules (Excel)</a>. The **Compare** sheet starts with the terms of this mortgage. Leave the inputs unchanged for the first comparison. On **Monthly**, row 11 is Month 1. Select each cell to see its formula.
+Open the **Compare** sheet in the [Chapter 11 Workbook](#chapter-workbook) to see the loan terms and the three payment plans. Leave the inputs unchanged for the first comparison. On **Monthly**, row 11 is Month 1. Select each cell to see its formula.
 
 | Month 1 calculation | Amount |
 | --- | ---: |
@@ -233,7 +233,7 @@ Let <var>J</var> be estimated total interest for each offer, in dollars.</p></li
 
 Return to Offer B. The buyer can spend the same $1,423.93 per month on principal and interest. Suppose the servicer offers a fee-free semimonthly schedule and credits each payment immediately. The buyer pays $711.97 halfway through the month and $711.96 at month-end. That makes 24 payments a year. Assume equal half-month intervals and the same effective monthly rate of 0.5% as before.
 
-Use the **Split** sheet in the [mortgage workbook](assets/data/mortgage-schedules.xlsx). Each row covers half a month. Rows 11 and 12 together represent Month 1.
+Use the **Split** sheet in the [Chapter 11 Workbook](#chapter-workbook). Each row covers half a month. Rows 11 and 12 together represent Month 1.
 
 1. How much interest would the buyer save over the life of the loan?
 2. How much sooner would the buyer pay it off? Give the difference in months and in years.

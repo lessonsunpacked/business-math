@@ -79,7 +79,7 @@ Each demand value below is one **observation**, the total reams requested on one
 </tbody>
 </table>
 
-<p><a href="assets/data/lakeside-demand.csv" download>Download the 20 daily observations (CSV)</a> to follow along in Excel. Column A numbers the days. Column B holds Lakeside’s demand in <strong>B2 through B21</strong>. Row 1 contains headings, so Day 1 is in row 2. Column C holds demand at Riverside Print, the shop compared with Lakeside in Section 14.3.</p>
+<p>Open the <strong>Raw Data</strong> sheet in the <a href="#chapter-workbook">Chapter 14 Workbook</a>. Column A numbers the days. Column B holds Lakeside’s demand in <strong>B2 through B21</strong>. Row 1 contains headings, so Day 1 is in row 2. Column C holds demand at Riverside Print, the shop compared with Lakeside in Section 14.3.</p>
 
 ### Frequency and relative frequency
 
@@ -394,7 +394,7 @@ For the full period, square each deviation, average the squares and take the squ
 
 <h4 id="sd-excel">Population standard deviation in Excel</h4>
 
-The population here consists of **all 20 days in this period**. Use the [downloadable daily log](assets/data/lakeside-demand.csv) to compare Lakeside Print with a second shop, Riverside Print.
+The population here consists of **all 20 days in this period**. Use the **Raw Data** sheet in the [Chapter 14 Workbook](#chapter-workbook) to compare Lakeside Print with a second shop, Riverside Print.
 
 1. In an empty cell, enter `=STDEV.P(B2:B21)` for Lakeside. Select all 20 daily quantities, including repeats. Display two decimal places to get **5.48 reams**.
 2. In another cell, enter `=STDEV.P(C2:C21)` for Riverside. Column C contains that shop’s 20 daily quantities. The result is **3.07 reams**.
