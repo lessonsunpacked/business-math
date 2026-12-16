@@ -135,18 +135,32 @@ const navigation = entry => {
   if(i<readingOrder.length-1) links.push('<a rel="next" href="'+readingOrder[i+1].id+'.html">Next: '+escapeHtml(entryLabel(readingOrder[i+1]))+'</a>');
   return '<nav class="book-navigation" aria-label="Chapter navigation">'+links.join('')+'</nav>';
 };
-let contents = '# '+book.title+'\n\nBy '+book.author+'\n\n## Before You Begin\n\n';
-for (const entry of frontMatter) contents += '- ['+entry.title+']('+entry.source+')\n';
+const site = 'https://lessonsunpacked.github.io/business-math/';
+const readerLink = (entry, label = entry.title) => `[${label}](${site}${entry.id}.html)`;
+let contents = `# ${book.title}
+
+By ${book.author}
+
+**[Open the online textbook](${site})**
+
+Each chapter has one Excel workbook with a formula guide, practice scenarios and solutions. The Chapter 11 workbook also includes the mortgage schedules. The Chapter 14 workbook includes the daily demand data for both print shops.
+
+${frontMatter.map(entry => readerLink(entry)).join(' · ')}
+
+`;
 for (const opener of partPages) {
-  contents += '\n## ['+opener.title+']('+opener.source+')\n\n';
+  contents += `## ${readerLink(opener)}
+
+| Chapter | Excel workbook | Review exercises | Appendix A |
+| --- | --- | --- | --- |
+`;
   for (const ch of membersOf(opener.part)) {
-    contents += '- [Chapter '+ch.number+' — '+ch.title+']('+ch.source+') — '+ch.status+'\n';
+    const file = 'Ch' + String(ch.number).padStart(2,'0') + '-Workbook.xlsx';
+    contents += `| ${readerLink(ch, ch.number + '. ' + ch.title)} | [Download Excel](${site}assets/data/${file}) | [Practice](${site}${ch.id}.html#review-exercises) | [Solutions](${site}appendix-a.html#${ch.id}) |\n`;
   }
+  contents += '\n';
 }
-if (appendices.length) {
-  contents += '\n## Appendices\n\n';
-  for (const entry of appendices) contents += '- ['+entry.title+']('+entry.source+')\n';
-}
+contents += appendices.map(entry => readerLink(entry)).join(' · ') + '\n';
 await fs.writeFile(new URL('README.md',textbook), contents);
 const htmlContents = '<h1>'+escapeHtml(book.title)+'</h1><p>By '+escapeHtml(book.author)+'</p><h2>Before You Begin</h2><ul>'+frontMatter.map(entry => '<li><a href="'+entry.id+'.html">'+escapeHtml(entry.title)+'</a></li>').join('')+'</ul>'+partLists('')+appendixLinks('');
 await fs.writeFile(new URL('index.html',textbook),page(book.title,htmlContents));
