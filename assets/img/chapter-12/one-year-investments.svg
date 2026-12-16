@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="628" height="189" viewBox="0 0 628 189" role="img" aria-labelledby="title desc">
+  <title id="title">Find the stock sale price that matches the bond’s one-year return</title>
+  <desc id="desc">At purchase, the stock position costs $1,960 and the bond costs $980. During the year, dividends total $20 and two coupons total $50. At year-end the stock sale price per share is unknown and the bond sells for $970.</desc>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#16364a">
+    <g text-anchor="middle">
+      <text x="142" y="24">At purchase</text><text x="344" y="24">Income over the year</text><text x="548" y="24">Sale at year-end</text>
+    </g>
+    <path d="M142 39H548 M142 34V44 M548 34V44" fill="none" stroke="#607986" stroke-width="1.5"/>
+    <path d="M8 109H620" stroke="#cbd8dc"/>
+    <text x="12" y="73" font-weight="bold">Stock</text>
+    <g text-anchor="middle" fill="#075d91" font-weight="bold">
+      <text x="142" y="73">−$1,960</text><text x="344" y="73">+$20</text><text x="548" y="73">20 × S</text>
+    </g>
+    <g text-anchor="middle" font-size="13">
+      <text x="142" y="94">20 × $98</text><text x="344" y="94">20 × $1 in dividends</text><text x="548" y="94">S = price per share</text>
+    </g>
+    <text x="12" y="139" font-weight="bold">Bond</text>
+    <g text-anchor="middle" fill="#186d65" font-weight="bold">
+      <text x="142" y="139">−$980</text><text x="344" y="139">+$50</text><text x="548" y="139">+$970</text>
+    </g>
+    <g text-anchor="middle" font-size="13">
+      <text x="142" y="160">1 bond</text><text x="344" y="160">2 × $25 in coupons</text><text x="548" y="160">Sold before maturity</text>
+    </g>
+  </g>
+</svg>
