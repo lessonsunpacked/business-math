@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="183" viewBox="0 0 640 244" role="img" aria-labelledby="title desc">
+  <title id="title">Three deposits valued at the end of Month 3</title>
+  <desc id="desc">Each row begins with a deposit d on its month-end date. Moving right one month multiplies that deposit by one plus r. At the end of Month 3 the three values are d times (1 plus r) squared, d times (1 plus r), and d.</desc>
+  <rect width="640" height="244" fill="white"/>
+  <rect x="480" y="7" width="150" height="228" rx="4" fill="#edf5fa"/>
+  <g font-family="Arial, sans-serif" font-size="17" fill="#173a53">
+    <g text-anchor="middle" font-weight="bold">
+      <text x="189" y="33">End of month 1</text>
+      <text x="372" y="33">End of month 2</text>
+      <text x="555" y="33">End of month 3</text>
+    </g>
+    <path d="M189 46v176 M372 46v176 M555 46v176" fill="none" stroke="#bdd6e7" stroke-dasharray="4 4"/>
+    <g font-weight="bold">
+      <text x="12" y="86">Deposit 1</text>
+      <text x="12" y="150">Deposit 2</text>
+      <text x="12" y="214">Deposit 3</text>
+    </g>
+    <path d="M189 89h366 M372 153h183" fill="none" stroke="#2379aa" stroke-width="3"/>
+    <g fill="#075480">
+      <circle cx="189" cy="89" r="5"/><circle cx="372" cy="153" r="5"/><circle cx="555" cy="217" r="5"/>
+    </g>
+    <g text-anchor="middle" font-style="italic">
+      <text x="189" y="79">d</text>
+      <text x="372" y="79">d · (1 + r)</text>
+      <text x="555" y="79">d · (1 + r)²</text>
+      <text x="372" y="143">d</text>
+      <text x="555" y="143">d · (1 + r)</text>
+      <text x="555" y="207">d</text>
+    </g>
+  </g>
+</svg>
