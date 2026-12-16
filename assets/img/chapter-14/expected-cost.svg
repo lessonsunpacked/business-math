@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="225" viewBox="0 0 640 225" role="img" aria-labelledby="title desc"><title id="title">Where the daily cost comes from</title><desc id="desc">Twenty reams cost nine dollars per day on average in rush fees. Twenty-five cost four dollars for the reserve and three for rush delivery.</desc><rect width="640" height="225" fill="white"/><g font-family="Arial,Helvetica,sans-serif" fill="#16364a">
+<rect x="146" y="15" width="16" height="16" fill="#086799"/>
+<text x="171" y="30" font-size="17" text-anchor="start" font-weight="400" fill="#16364a">Reserve fee</text>
+<rect x="335" y="15" width="16" height="16" fill="#a3480e"/>
+<text x="360" y="30" font-size="17" text-anchor="start" font-weight="400" fill="#16364a">Average rush cost</text>
+<text x="123" y="84" font-size="19" text-anchor="end" font-weight="700" fill="#16364a">20 reams</text>
+<rect x="139" y="55" width="414" height="44" fill="#a3480e"/>
+<text x="346" y="84" font-size="20" text-anchor="middle" font-weight="700" fill="white">$9</text>
+<text x="611" y="84" font-size="22" text-anchor="end" font-weight="700" fill="#16364a">$9</text>
+<text x="123" y="152" font-size="19" text-anchor="end" font-weight="700" fill="#16364a">25 reams</text>
+<rect x="139" y="123" width="184" height="44" fill="#086799"/>
+<text x="231" y="152" font-size="20" text-anchor="middle" font-weight="700" fill="white">$4</text>
+<rect x="323" y="123" width="138" height="44" fill="#a3480e"/>
+<text x="392" y="152" font-size="20" text-anchor="middle" font-weight="700" fill="white">$3</text>
+<text x="611" y="152" font-size="22" text-anchor="end" font-weight="700" fill="#16364a">$7</text>
+<text x="340" y="204" font-size="18" text-anchor="middle" font-weight="400" fill="#425e71">Expected extra cost per day</text>
+</g></svg>
