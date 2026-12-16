@@ -1,0 +1,189 @@
+{
+  "title": "Business Mathematics",
+  "language": "en",
+  "chapters": [
+    {
+      "id": "chapter-01",
+      "number": 1,
+      "title": "Math Essentials",
+      "status": "published",
+      "source": "chapter-01.md",
+      "images": "assets/img/chapter-01",
+      "part": "I — Mathematical Foundations"
+    },
+    {
+      "id": "chapter-02",
+      "number": 2,
+      "title": "Fractions, Decimals, and Percentages",
+      "status": "published",
+      "source": "chapter-02.md",
+      "images": "assets/img/chapter-02",
+      "part": "I — Mathematical Foundations"
+    },
+    {
+      "id": "chapter-03",
+      "number": 3,
+      "title": "Mathematical Equations in Business",
+      "status": "published",
+      "source": "chapter-03.md",
+      "images": "assets/img/chapter-03",
+      "part": "I — Mathematical Foundations"
+    },
+    {
+      "id": "chapter-04",
+      "number": 4,
+      "title": "Inventory Costs",
+      "status": "published",
+      "source": "chapter-04.md",
+      "images": "assets/img/chapter-04",
+      "part": "II — Business Operations"
+    },
+    {
+      "id": "chapter-05",
+      "number": 5,
+      "title": "Payroll",
+      "status": "published",
+      "source": "chapter-05.md",
+      "images": "assets/img/chapter-05",
+      "part": "II — Business Operations"
+    },
+    {
+      "id": "chapter-06",
+      "number": 6,
+      "title": "Expenses",
+      "status": "published",
+      "source": "chapter-06.md",
+      "images": "assets/img/chapter-06",
+      "part": "II — Business Operations"
+    },
+    {
+      "id": "chapter-07",
+      "number": 7,
+      "title": "Pricing and Revenue",
+      "status": "published",
+      "source": "chapter-07.md",
+      "images": "assets/img/chapter-07",
+      "part": "II — Business Operations"
+    },
+    {
+      "id": "chapter-08",
+      "number": 8,
+      "title": "Profit and Taxes",
+      "status": "published",
+      "source": "chapter-08.md",
+      "images": "assets/img/chapter-08",
+      "part": "II — Business Operations"
+    },
+    {
+      "id": "chapter-09",
+      "number": 9,
+      "title": "Time Value of Money",
+      "status": "published",
+      "source": "chapter-09.md",
+      "images": "assets/img/chapter-09",
+      "part": "III — Financing and Investing"
+    },
+    {
+      "id": "chapter-10",
+      "number": 10,
+      "title": "Annuities",
+      "status": "published",
+      "source": "chapter-10.md",
+      "images": "assets/img/chapter-10",
+      "part": "III — Financing and Investing"
+    },
+    {
+      "id": "chapter-11",
+      "number": 11,
+      "title": "Loans and Mortgages",
+      "status": "published",
+      "source": "chapter-11.md",
+      "images": "assets/img/chapter-11",
+      "part": "III — Financing and Investing"
+    },
+    {
+      "id": "chapter-12",
+      "number": 12,
+      "title": "Stocks and Bonds",
+      "status": "published",
+      "source": "chapter-12.md",
+      "images": "assets/img/chapter-12",
+      "part": "III — Financing and Investing"
+    },
+    {
+      "id": "chapter-13",
+      "number": 13,
+      "title": "Financial Statements",
+      "status": "published",
+      "source": "chapter-13.md",
+      "images": "assets/img/chapter-13",
+      "part": "IV — Business Analysis"
+    },
+    {
+      "id": "chapter-14",
+      "number": 14,
+      "title": "Statistics and Probability",
+      "status": "published",
+      "source": "chapter-14.md",
+      "images": "assets/img/chapter-14",
+      "part": "IV — Business Analysis"
+    }
+  ],
+  "frontMatter": [
+    {
+      "id": "copyright-and-licensing",
+      "title": "Copyright and Licensing",
+      "source": "copyright-and-licensing.md"
+    },
+    {
+      "id": "preface",
+      "title": "Preface",
+      "source": "preface.md"
+    },
+    {
+      "id": "how-to-use",
+      "title": "How to Use This Book",
+      "source": "how-to-use.md"
+    }
+  ],
+  "author": "Ethan Akarapunchai",
+  "appendices": [
+    {
+      "id": "appendix-a",
+      "title": "Appendix A — Exercise Solutions",
+      "source": "appendix-a.md"
+    }
+  ],
+  "parts": [
+    "I — Mathematical Foundations",
+    "II — Business Operations",
+    "III — Financing and Investing",
+    "IV — Business Analysis"
+  ],
+  "partPages": [
+    {
+      "part": "I — Mathematical Foundations",
+      "id": "part-i",
+      "title": "Part I — Mathematical Foundations",
+      "source": "part-i.md"
+    },
+    {
+      "part": "II — Business Operations",
+      "id": "part-ii",
+      "title": "Part II — Business Operations",
+      "source": "part-ii.md"
+    },
+    {
+      "part": "III — Financing and Investing",
+      "id": "part-iii",
+      "title": "Part III — Financing and Investing",
+      "source": "part-iii.md"
+    },
+    {
+      "part": "IV — Business Analysis",
+      "id": "part-iv",
+      "title": "Part IV — Business Analysis",
+      "source": "part-iv.md"
+    }
+  ]
+}
