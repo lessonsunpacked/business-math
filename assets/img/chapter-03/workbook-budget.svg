@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="523" height="234" viewBox="0 0 523 234" role="img" aria-labelledby="title desc">
+<title id="title">Allocating a $150 workbook budget</title>
+<desc id="desc">An $18 segment covers delivery. Sixteen equal $8 segments account for $128. The last $4 cannot buy another workbook.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="523" height="234" rx="0" fill="#ffffff" stroke="none"/>
+<text x="24.33" y="31.47" text-anchor="start" fill="#123652" font-weight="600" font-size="15">How far does $150 go?</text>
+<text x="24.33" y="56.94" text-anchor="start" fill="#526875" font-weight="400" font-size="13">One delivery fee and workbooks at $8 each</text>
+<line x1="24.33" y1="73.12" x2="498.67" y2="73.12" stroke="#c3d6de" stroke-width="1" stroke-dasharray="none"/>
+<rect x="33.45" y="96.52" width="54.73" height="35.83" rx="0" fill="#eeb961" stroke="#795b2f"/>
+<rect x="88.18" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="112.51" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="136.83" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="161.16" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="185.48" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="209.81" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="234.13" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="258.46" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="282.78" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="307.11" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="331.44" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="355.76" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="380.09" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="404.41" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="428.74" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="453.06" y="96.52" width="24.33" height="35.83" rx="0" fill="#075d91" stroke="#dbf1ff"/>
+<rect x="477.39" y="96.52" width="12.16" height="35.83" rx="0" fill="#eff3f5" stroke="#536d79"/>
+<line x1="60.81" y1="132.36" x2="60.81" y2="149.91" stroke="#936824" stroke-width="2" stroke-dasharray="none"/>
+<text x="33.45" y="166.78" text-anchor="start" fill="#123652" font-weight="600" font-size="15">$18</text>
+<text x="33.45" y="186.06" text-anchor="start" fill="#526875" font-weight="400" font-size="12">Delivery</text>
+<line x1="282.78" y1="132.36" x2="282.78" y2="149.91" stroke="#075d91" stroke-width="2" stroke-dasharray="none"/>
+<text x="282.78" y="166.78" text-anchor="middle" fill="#123652" font-weight="600" font-size="15">$128</text>
+<text x="282.78" y="186.06" text-anchor="middle" fill="#526875" font-weight="400" font-size="12">16 workbooks × $8</text>
+<line x1="483.47" y1="132.36" x2="483.47" y2="149.91" stroke="#526875" stroke-width="2" stroke-dasharray="none"/>
+<text x="489.55" y="166.78" text-anchor="end" fill="#123652" font-weight="600" font-size="15">$4</text>
+<text x="489.55" y="186.06" text-anchor="end" fill="#526875" font-weight="400" font-size="12">Left over</text>
+<text x="261.50" y="218.39" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">$18 + $128 + $4 = $150</text></g>
+</svg>
