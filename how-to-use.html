@@ -1,12 +1,60 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>How to Use This Book</title><link rel="stylesheet" href="assets/css/chapter.css?v=3b117bf4d38c"><script src="assets/js/chapter.js?v=5c327e3b4a3c" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>How to Use This Book</title><link rel="stylesheet" href="assets/css/chapter.css?v=3b117bf4d38c"><script src="assets/js/chapter.js?v=5c327e3b4a3c" defer></script><style>
+#lesson .notation-guide table { width:100%; table-layout:fixed; }
+#lesson .notation-guide th:first-child { width:21%; }
+#lesson .notation-guide th:last-child { width:32%; }
+#lesson .notation-guide :is(th,td):last-child { text-align:center; vertical-align:middle; }
+#lesson .notation-guide td { vertical-align:middle; }
+@media screen and (max-width:640px) {
+  #lesson .notation-guide thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  #lesson .notation-guide :is(table,tbody,tr,td) { display:block; width:100%; }
+  #lesson .notation-guide td:first-child { background:#eef5fb; font-weight:700; }
+  #lesson .notation-guide td:nth-child(2) { border:0; }
+  #lesson .notation-guide td:last-child { text-align:left; padding-top:0; padding-bottom:.9em; }
+  #lesson .notation-guide td:last-child::before { content:"Example"; display:block; font-weight:600; color:#496579; margin-bottom:.25em; }
+}
+</style></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div><span class="course-title">Business Mathematics</span></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><a class="contents-link" href="index.html">Table of Contents</a><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html" aria-current="page">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><h1>How to Use This Book</h1>
-<p>The four parts follow a 14-chapter sequence, with one chapter designed for each week of instruction. The opening paragraphs explain the chapter’s main idea before you apply it to a business decision. Use the prerequisite review to decide where to begin, then work through the guided practice and check your understanding before moving on. Each chapter has one Excel workbook. The <a href="chapter-11.html">Chapter 11</a> workbook includes the mortgage schedules on <strong>Compare</strong>, <strong>Monthly</strong>, <strong>Split</strong>, and <strong>Extra</strong>. The <a href="chapter-14.html">Chapter 14</a> workbook includes the daily demand figures for both print shops on <strong>Raw Data</strong>.</p>
-<p>Each part opens with a short introduction. <a href="chapter-03.html#problem-solving-process">Chapter 3 introduces DMSI</a>. In Define, give each quantity a symbol and unit, and record any known value. For example, let <var>P</var> be profit, <var>R</var> revenue, and <var>E</var> expenses, all in dollars. In Model, label the useful sums, differences, products, or quotients. Give each expression its own line, then write the full relationship. For profit, the model is <var>P</var> = <var>R</var> − <var>E</var>. In Solve, substitute the given values and work out the answer. In Interpret, explain what the answer means for the decision. Use all four steps in Chapters 4–12 and 14. In Chapter 13, follow the questions under each financial statement and use the calculations to explain what changed.</p>
+<p><a href="index.html">Business Mathematics</a> has 14 chapters in four parts. Each part opens with a short introduction. Choose a chapter in the <a href="index.html">Table of Contents</a>. Links at the bottom of each page take you to the previous or next reading. On a small screen, open <strong>Contents</strong> at the top of the page.</p>
+<p><a href="#features">Chapter features</a> · <a href="#workbooks">Excel workbooks</a> · <a href="#practice">Exercise solutions</a> · <a href="#problem-solving">Problem solving</a> · <a href="#notation">Notation</a> · <a href="#instructors">For instructors</a></p>
+<h2 id="features">Chapter features</h2>
+
+<p><strong>What you will learn</strong> lists the skills covered in the chapter. Starting in Chapter 2, <strong>Before you begin</strong> identifies earlier skills you may want to review.</p>
+<p>The examples connect calculations to business decisions. As you read, ask what the decision maker needs to know, which numbers matter, and what the result means. In <a href="chapter-13.html">Chapter 13</a>, select a row with an arrow to see the accounts included in a financial statement total. Counting those amounts again would overstate the total.</p>
+<p>The <strong>Common mistakes</strong> section explains where a calculation or interpretation can go wrong. <strong>Chapter Summary</strong> brings the main ideas together. Where provided, the <strong>Additional Resources</strong> section links to further reading.</p>
+<h2 id="workbooks">Excel workbooks</h2>
+
+<p>Each chapter has <strong>one workbook</strong>. Look for the download link near the beginning of the chapter, just below <strong>What you will learn</strong>. <a href="chapter-01.html#chapter-workbook">See the link in Chapter 1</a>. Save a copy and open it in Excel, or import the .xlsx file into Google Sheets.</p>
+<ul>
+<li><strong>Formula Guide</strong> explains the formulas and key ideas by textbook section.</li>
+<li>The <strong>Textbook Scenarios</strong> sheet follows the chapter examples. Blue numbers are given values. The blank yellow cells in column C are for your formulas. For example, if C7 contains a quantity and C8 contains a price per item, enter <code>=C7*C8</code> to calculate the total.</li>
+<li>The <strong>Solutions</strong> sheet shows the completed scenarios. Select the corresponding cell to see the formula in the formula bar. If your result differs, check the cell references, units, and rounding.</li>
+</ul>
+<p>Two workbooks include extra sheets. In <a href="chapter-11.html#chapter-workbook">Chapter 11</a>, <strong>Compare</strong> shows the loan terms and payoff results. <strong>Monthly</strong>, <strong>Split</strong>, and <strong>Extra</strong> show the payment schedules. In <a href="chapter-14.html#chapter-workbook">Chapter 14</a>, <strong>Raw Data</strong> contains 20 business days of demand for Lakeside Print and Riverside Print.</p>
+<h2 id="practice">Practice and solutions</h2>
+
+<ul>
+<li>The <strong>Hands-On Practice</strong> section gives you a problem to solve. Select the expandable prompt below it to check your work.</li>
+<li>The <strong>Check your understanding</strong> section asks you to explain a decision or calculation. Open <strong>Compare your reasoning</strong> to see how the book approaches it.</li>
+<li>The <strong>Review Exercises</strong> section includes five business scenarios per chapter. You can work by hand or use a calculator or spreadsheet. Include units and explain how your results support your answer.</li>
+</ul>
+<p>For <strong>Review Exercises</strong>, follow the link to <a href="appendix-a.html">Appendix A</a> and match the chapter and scenario number. For example, <a href="chapter-01.html#scenario-1">Chapter 1, Scenario 1</a> has its <a href="appendix-a.html#chapter-01-scenario-1">worked solution in Appendix A</a>. The <strong>Solutions</strong> sheet in Excel covers the workbook scenarios.</p>
+<p>The book’s Review Exercises are ungraded and require no submission. Check your course site for assignments, quizzes, exams, due dates, and submission instructions.</p>
+<h2 id="problem-solving">The four-step problem-solving process</h2>
+
+<p><a href="chapter-03.html#problem-solving-process">Section 3.1</a> introduces <strong>Define, Model, Solve, and Interpret (DMSI)</strong>. Suppose a shop earned $800 in revenue and had $650 in expenses. Did it earn a profit?</p>
+<ol>
+<li><strong>Define.</strong> Name the quantities and their units. Let <var>R</var> be revenue ($800), <var>E</var> expenses ($650), and <var>P</var> profit in dollars.</li>
+<li><strong>Model.</strong> Write the relationship using symbols. <var>P</var> = <var>R</var> − <var>E</var>.</li>
+<li><strong>Solve.</strong> Substitute the values. <var>P</var> = $800 − $650 = $150.</li>
+<li><strong>Interpret.</strong> The shop earned a profit of $150 after covering its expenses.</li>
+</ol>
+<p>Chapters 4–12 and 14 use this process. Chapter 13 uses questions about financial statements to connect calculations with changes in the business.</p>
+<p>Keep intermediate values at full precision unless the problem calls for rounding at a particular step. For example, a mortgage schedule may require rounding each month’s interest to the nearest cent.</p>
 <h2 id="notation">Reading the notation</h2>
 
-<p>A letter stands for a quantity. Its meaning and unit come from the problem. In the tote-bag example, <var>x</var> is the cost of making one bag, in dollars per bag. In a comparison, a subscript tells you which case the quantity belongs to. For example, <var>x</var><sub>A</sub> and <var>x</var><sub>B</sub> are the delivered costs per mug from suppliers A and B. Read them as “x sub A” and “x sub B.”</p>
-<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<p>A letter represents a quantity. Its meaning and unit depend on the problem. If <var>x</var> is the cost in dollars per bag, <var>x</var> = 8 means each bag costs $8 to make.</p>
+<div class="table-scroll notation-guide" role="region" aria-label="Mathematical notation and examples" tabindex="0"><table>
 <thead>
 <tr>
 <th>Notation</th>
@@ -16,34 +64,43 @@
 </thead>
 <tbody><tr>
 <td><var>x</var>, ·, ×</td>
-<td>The letter <var>x</var> stands for a quantity. A centered dot (·) means “times,” as does × in arithmetic. Writing two variables side by side also means multiplication.</td>
-<td><var>m</var> · <var>x</var> = <var>m</var><var>x</var></td>
+<td>The letter <var>x</var> is a variable. A dot, a multiplication sign, or two letters side by side can mean “times.”</td>
+<td>3 × 4 = 12<br><var>m</var> · <var>x</var> = <var>mx</var></td>
+</tr>
+<tr>
+<td>Subscripts</td>
+<td>A small letter below the line identifies the case, such as supplier A or B.</td>
+<td><var>x</var><sub>A</sub> is “x sub A”<br><var>x</var><sub>B</sub> is “x sub B”</td>
 </tr>
 <tr>
 <td>Fraction bar</td>
-<td>Divide the entire numerator by the entire denominator.</td>
-<td><math displaystyle="true"><mfrac><mrow><mn>80</mn><mo>+</mo><mn>12</mn></mrow><mrow><mn>20</mn></mrow></mfrac></math> = 4.60</td>
+<td>Divide the entire top expression by the entire bottom expression.</td>
+<td><math displaystyle="true"><mfrac><mrow><mn>80</mn><mo>+</mo><mn>12</mn></mrow><mn>20</mn></mfrac></math> = 4.60</td>
 </tr>
 <tr>
 <td>=, ≈</td>
-<td>Use = for an exact result and ≈ for an approximation, including a rounded result.</td>
-<td><math displaystyle="true"><mfrac><mrow><mn>5</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math> ≈ 0.83</td>
+<td>Read = as “equals” and ≈ as “is approximately equal to.”</td>
+<td><math displaystyle="true"><mfrac><mn>5</mn><mn>6</mn></mfrac></math> ≈ 0.83</td>
 </tr>
 <tr>
 <td>≤, ≥</td>
 <td>Read ≤ as “at most” and ≥ as “at least.” Both include equality.</td>
-<td>24 + 12<var>x</var> ≤ 210</td>
+<td>24 + 12<var>x</var> ≤ 210<br><var>x</var> ≥ 0</td>
 </tr>
 <tr>
 <td>Powers and roots</td>
-<td>A raised number is an exponent. A root asks which number gives the stated power.</td>
-<td>5² = 25 and √25 = 5</td>
+<td>Squaring multiplies a number by itself. Read √25 as “the square root of 25.”</td>
+<td>5² = 25<br>√25 = 5</td>
 </tr>
 <tr>
 <td>%</td>
-<td>Percent means “per hundred.” Use the decimal form when multiplying by a rate.</td>
+<td>Percent means “per hundred.” Divide by 100 to write a percent as a decimal.</td>
 <td>6.25% = 0.0625</td>
 </tr>
 </tbody></table></div>
-<p>The unit you choose in <strong>Define</strong> gives your result its meaning. If <var>x</var> represents the manufacturing cost in dollars per bag, then <var>x</var> = 8 means each bag costs $8 to make. In <strong>Interpret</strong>, check whether that unit answers the original question. Keep intermediate values at full precision and round the final answer as the problem directs.</p>
+<h2 id="instructors">For instructors</h2>
+
+<p><strong>Obtain <a href="copyright-and-licensing.html">prior written permission from Ethan Akarapunchai</a> before using the book or its materials for teaching.</strong> This includes assigning readings, presenting examples, sharing workbooks, and posting materials in a course site. Keep the copyright notice on copies. Third-party materials have their own terms.</p>
+<p>The 14 chapters allow for a one-chapter-per-week schedule. You can adjust the pace and sequence to your course. The learning objectives and prerequisite reviews help identify which skills a section assumes.</p>
+<p>Students can see both the workbook solutions and Appendix A. For independent assessment, use separate questions in your course site. Let students know which activities count toward their grade, which tools they may use, and what to submit.</p>
 </main><footer class="course-footer"><nav class="book-navigation" aria-label="Chapter navigation"><a rel="prev" href="preface.html">Previous: Preface</a><a href="index.html">Table of Contents</a><a rel="next" href="part-i.html">Next: Part I — Mathematical Foundations</a></nav></footer></div></div><dialog id="image-viewer" aria-label="Enlarged illustration"><div class="image-toolbar"><a class="open-original" target="_blank" rel="noopener">Open original image</a><button type="button" class="zoom-image">Actual size</button><button type="button" class="close-image">Close image</button></div><p class="image-status" role="status" hidden></p><img alt="" hidden></dialog><div class="sr-only" id="copy-status" role="status"></div></body></html>

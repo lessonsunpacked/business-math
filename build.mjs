@@ -119,8 +119,23 @@ function processCallouts(html) {
     return '<section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>'+items+'</ol></section>';
   });
 }
+const guideStyles = `<style>
+#lesson .notation-guide table { width:100%; table-layout:fixed; }
+#lesson .notation-guide th:first-child { width:21%; }
+#lesson .notation-guide th:last-child { width:32%; }
+#lesson .notation-guide :is(th,td):last-child { text-align:center; vertical-align:middle; }
+#lesson .notation-guide td { vertical-align:middle; }
+@media screen and (max-width:640px) {
+  #lesson .notation-guide thead { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+  #lesson .notation-guide :is(table,tbody,tr,td) { display:block; width:100%; }
+  #lesson .notation-guide td:first-child { background:#eef5fb; font-weight:700; }
+  #lesson .notation-guide td:nth-child(2) { border:0; }
+  #lesson .notation-guide td:last-child { text-align:left; padding-top:0; padding-bottom:.9em; }
+  #lesson .notation-guide td:last-child::before { content:"Example"; display:block; font-weight:600; color:#496579; margin-bottom:.25em; }
+}
+</style>`;
 const page = (title,content,current='',footer='') => `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="${escapeHtml(book.title)} textbook by ${escapeHtml(book.author || 'the author')}."><meta name="author" content="${escapeHtml(book.author || '')}"><title>${escapeHtml(title)}</title><link rel="stylesheet" href="assets/css/chapter.css?v=${cssVersion}"><script src="assets/js/chapter.js?v=${jsVersion}" defer></script>${current === "chapter-13" ? statementHead : ""}</head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="${escapeHtml(book.title)} textbook by ${escapeHtml(book.author || 'the author')}."><meta name="author" content="${escapeHtml(book.author || '')}"><title>${escapeHtml(title)}</title><link rel="stylesheet" href="assets/css/chapter.css?v=${cssVersion}"><script src="assets/js/chapter.js?v=${jsVersion}" defer></script>${current === "chapter-13" ? statementHead : ""}${current === 'how-to-use' ? guideStyles : ''}</head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div><span class="course-title">${escapeHtml(book.title)}</span></div></header><div class="book-layout">${side(current)}<div class="reading-pane"><main id="lesson" class="lesson-content">${processCallouts(plainTableEmails(content))}</main>${footer?'<footer class="course-footer">'+footer+'</footer>':''}</div></div><dialog id="image-viewer" aria-label="Enlarged illustration"><div class="image-toolbar"><a class="open-original" target="_blank" rel="noopener">Open original image</a><button type="button" class="zoom-image">Actual size</button><button type="button" class="close-image">Close image</button></div><p class="image-status" role="status" hidden></p><img alt="" hidden></dialog><div class="sr-only" id="copy-status" role="status"></div></body></html>`;
 // Use the same keyboard-scrollable region for front matter and chapter tables.
 const wrapTables = body => body.replace(/<table(\s[^>]*)?>([\s\S]*?)<\/table>/g, (table, attributes = '', contents) => {
@@ -172,6 +187,7 @@ for(const entry of [...frontMatter, ...partPages, ...appendices].filter(c=>reque
   const md=(await fs.readFile(new URL(entry.source,textbook),'utf8')).trim();
   if(!md.startsWith('# '+entry.title)) throw new Error('Heading mismatch in '+entry.source);
   let body=wrapTables(renderer.parse(md));
+  if (entry.id === 'how-to-use') body = body.replace('class="table-scroll" role="region" aria-label="Data table"', 'class="table-scroll notation-guide" role="region" aria-label="Mathematical notation and examples"');
   if (entry.part) {
     const members = membersOf(entry.part);
     const links = members.map(ch => '<li><a href="'+ch.id+'.html">Chapter '+ch.number+' — '+escapeHtml(ch.title)+'</a></li>').join('');
