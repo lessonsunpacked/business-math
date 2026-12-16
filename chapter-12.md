@@ -11,9 +11,9 @@ An investor can receive money while holding an investment and can gain or lose m
 
 ## Before you begin
 
-<p id="chapter-workbook"><a href="assets/data/Ch12-Workbook.xlsx" download="Ch12-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 12 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 A percentage change needs a starting amount. For an investor, that amount is the cash paid to buy the investment. The **holding period** runs from purchase to the date the investment is sold or valued. The examples use fictional prices and cash payments and leave out trading fees and taxes. Compare the cash income and the sale proceeds for each position over the same year. Assume cash distributions earn no additional return.
+
+<p id="chapter-workbook"><a href="assets/data/Ch12-Workbook.xlsx" download="Ch12-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 12 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 ## 12.1 The Issuer and the Investor
 

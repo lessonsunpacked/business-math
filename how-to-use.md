@@ -6,7 +6,7 @@
 
 <h2 id="features">Chapter features</h2>
 
-**What you will learn** lists the skills covered in the chapter. **Before you begin** contains the workbook download link. From Chapter 2 onward, it also reviews skills from earlier chapters.
+**What you will learn** lists the skills covered in the chapter. Starting in Chapter 2, **Before you begin** identifies earlier skills you may want to review.
 
 The examples connect calculations to business decisions. As you read, ask what the decision maker needs to know, which numbers matter, and what the result means. In [Chapter 13](chapter-13.html), select a row with an arrow to see the accounts included in a financial statement total. Counting those amounts again would overstate the total.
 
@@ -14,7 +14,7 @@ The **Common mistakes** section explains where a calculation or interpretation c
 
 <h2 id="workbooks">Excel workbooks</h2>
 
-Each chapter has **one workbook**. The download link is the first item under **Before you begin**. [See the link in Chapter 1](chapter-01.html#chapter-workbook). Save a copy and open it in Excel, or import the .xlsx file into Google Sheets.
+Each chapter has **one workbook**. Look for the download link at the end of **Before you begin**. [See the link in Chapter 1](chapter-01.html#chapter-workbook). Save a copy and open it in Excel, or import the .xlsx file into Google Sheets.
 
 - **Formula Guide** explains the formulas and key ideas by textbook section.
 - The **Textbook Scenarios** sheet follows the chapter examples. Blue numbers are given values. The blank yellow cells in column C are for your formulas. For example, if C7 contains a quantity and C8 contains a price per item, enter <code>=C7*C8</code> to calculate the total.

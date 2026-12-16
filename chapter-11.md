@@ -16,9 +16,9 @@ Before choosing a mortgage, shop around. Ask two or three lenders for a Loan Est
 
 ## Before you begin
 
-<p id="chapter-workbook"><a href="assets/data/Ch11-Workbook.xlsx" download="Ch11-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 11 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 Chapter 10 valued a stream of equal month-end payments. For a loan, the borrower receives money today and makes the payments later. A home mortgage and a loan for business equipment can use the same mathematics. The starting loan has a fixed rate, monthly interest and regular month-end payments. Hands-On Practice then changes the payment timing or adds extra principal. In the home purchase example, the buyer pays closing costs out of pocket. The mortgage payment calculated here covers principal and interest. Property taxes, insurance, and other housing costs require separate budget entries.
+
+<p id="chapter-workbook"><a href="assets/data/Ch11-Workbook.xlsx" download="Ch11-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 11 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 ## 11.1 Cash at Closing and the Loan Amount
 

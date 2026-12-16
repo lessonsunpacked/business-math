@@ -12,13 +12,13 @@ A supplier offers the same paper cups in two sizes. A pack of 40 costs $3.60. A 
 
 ## Before you begin
 
-<p id="chapter-workbook"><a href="assets/data/Ch02-Workbook.xlsx" download="Ch02-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 2 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 Recall how Chapter 1 found a price per pack by dividing a line total by a count. If 10 cups cost $2, divide the cost by the number of cups to find the price of one cup.
 <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>2</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math> = **$0.20 per cup**</span>
 Reversing the division gives 5 cups per dollar, a different but meaningful rate. Always name what one unit of your answer represents.
 
 A rate such as cups per dollar compares two different units. A share answers a different question: how much of one whole have you counted?
+
+<p id="chapter-workbook"><a href="assets/data/Ch02-Workbook.xlsx" download="Ch02-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 2 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 ## 2.1 Fractions, Decimals, and Percentages
 

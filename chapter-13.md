@@ -12,8 +12,6 @@ At the end of June, the owner of Lakeside Print sees two numbers that seem to di
 
 ## Before you begin
 
-<p id="chapter-workbook"><a href="assets/data/Ch13-Workbook.xlsx" download="Ch13-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 13 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 <h3 id="financial-statements">What are financial statements?</h3>
 
 **Financial statements** are reports that show how a business performed and what it owns and owes. Owners, investors, and lenders use them to make decisions. For example, before buying a new machine, a shop owner might ask whether the shop earned a profit, how much cash it has, and where that cash came from.
@@ -61,6 +59,8 @@ Lakeside Print, Inc. is a fictional U.S. C corporation. Its statements use the l
 Select a row with an arrow to see the accounts behind its total. Use **Expand all** to open every group in that statement and **Collapse all** to return to the summary. Each detail amount is already included in the line above its group. Parentheses mean a negative amount, and a dash means zero.
 
 In Chapter 8, you followed sales down to profit after tax. You’ll recognize that calculation in Lakeside’s income statement. Unlike the shop in the $1,000 example, Lakeside collected all of its sales by the end of each quarter. As you read, look for an expense that reduced profit without requiring a cash payment that quarter.
+
+<p id="chapter-workbook"><a href="assets/data/Ch13-Workbook.xlsx" download="Ch13-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 13 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 ## 13.1 The Income Statement
 

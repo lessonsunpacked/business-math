@@ -20,11 +20,11 @@ Ahead of orientation, a campus shop receives two shipments of the same canvas to
 
 ## Before you begin
 
-<p id="chapter-workbook"><a href="assets/data/Ch04-Workbook.xlsx" download="Ch04-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 4 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
-
 Recall two skills from Part I. A rate such as *dollars per bag* tells you what belongs in the denominator. A discount percentage needs a base: identify the charge that receives the discount before you multiply. Use [DMSI](chapter-03.html#problem-solving-process) to show your reasoning throughout this chapter.
 
 Businesses can make the products they sell or buy finished goods from a supplier for resale. How a business gets its products determines which costs it includes in inventory. For a manufacturer, inventory cost starts with the cost of the raw materials used, including any freight it pays to bring them to the workshop. Making the product adds labor and a share of the workshop’s production overhead. A business that buys a finished product starts with the purchase price after discounts and adds any shipping it pays to bring the goods in.
+
+<p id="chapter-workbook"><a href="assets/data/Ch04-Workbook.xlsx" download="Ch04-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 4 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 ## 4.1 Manufacturing
 
