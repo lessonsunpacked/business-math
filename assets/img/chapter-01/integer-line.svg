@@ -3,7 +3,7 @@
 <desc id="desc">Negative values lie left of zero and positive values right. The highlighted range contains all integers from −2 to 3.</desc>
 <g font-family="Arial, Helvetica, sans-serif">
 <rect x="0" y="0" width="530" height="146" rx="0" fill="#ffffff" stroke="none"/>
-<rect x="168.35" y="54.75" width="237.72" height="37.26" rx="0" fill="#c3eaff" stroke="none"/>
+<rect x="176.15" y="54.75" width="222.13" height="37.26" rx="0" fill="#c3eaff" stroke="none"/>
 <text x="131.72" y="27.67" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">Negative</text>
 <text x="398.28" y="27.67" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">Positive</text>
 <text x="265" y="27.67" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">Zero</text>

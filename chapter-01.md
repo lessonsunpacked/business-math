@@ -58,7 +58,7 @@ On a **number line**, mark zero and choose equally spaced tick marks. In the fig
 
 <!-- figure: integer-line | Values increase as you move right. The highlighted integer range includes both endpoints. -->
 
-![Number line marked from −5 to 5 in steps of one. The integer positions −2, −1, 0, 1, 2, and 3 are highlighted from −2 through 3.](assets/img/chapter-01/integer-line.svg)
+![Number line marked from −5 to 5 in steps of one. The integer positions −2, −1, 0, 1, 2, and 3 are highlighted from −2 through 3.](assets/img/chapter-01/integer-line-endpoints.svg)
 
 <!-- /figure -->
 

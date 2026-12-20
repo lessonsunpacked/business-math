@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="146" viewBox="0 0 530 146" role="img" aria-labelledby="title desc">
+<title id="title">Integers on the number line</title>
+<desc id="desc">Negative values lie left of zero and positive values right. The highlighted range contains all integers from −2 to 3.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="530" height="146" rx="0" fill="#ffffff" stroke="none"/>
+<rect x="176.15" y="54.75" width="222.13" height="37.26" rx="0" fill="#c3eaff" stroke="none"/>
+<text x="131.72" y="27.67" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">Negative</text>
+<text x="398.28" y="27.67" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">Positive</text>
+<text x="265" y="27.67" text-anchor="middle" fill="#123652" font-weight="600" font-size="14">Zero</text>
+<line x1="16.37" y1="68.44" x2="513.63" y2="68.44" stroke="#123652" stroke-width="3" stroke-dasharray="none"/>
+<line x1="16.37" y1="68.44" x2="24.16" y2="63.11" stroke="#123652" stroke-width="3" stroke-dasharray="none"/>
+<line x1="16.37" y1="68.44" x2="24.16" y2="73.76" stroke="#123652" stroke-width="3" stroke-dasharray="none"/>
+<line x1="513.63" y1="68.44" x2="505.84" y2="63.11" stroke="#123652" stroke-width="3" stroke-dasharray="none"/>
+<line x1="513.63" y1="68.44" x2="505.84" y2="73.76" stroke="#123652" stroke-width="3" stroke-dasharray="none"/>
+<line x1="42.87" y1="60.83" x2="42.87" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="42.87" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">−5</text>
+<line x1="87.29" y1="60.83" x2="87.29" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="87.29" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">−4</text>
+<line x1="131.72" y1="60.83" x2="131.72" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="131.72" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">−3</text>
+<line x1="176.15" y1="60.83" x2="176.15" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="176.15" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">−2</text>
+<line x1="220.57" y1="60.83" x2="220.57" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="220.57" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">−1</text>
+<line x1="265" y1="60.83" x2="265" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="265" y="109.04" text-anchor="middle" fill="#243e50" font-weight="600" font-size="14">0</text>
+<line x1="309.43" y1="60.83" x2="309.43" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="309.43" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">1</text>
+<line x1="353.85" y1="60.83" x2="353.85" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="353.85" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">2</text>
+<line x1="398.28" y1="60.83" x2="398.28" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="398.28" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">3</text>
+<line x1="442.71" y1="60.83" x2="442.71" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="442.71" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">4</text>
+<line x1="487.13" y1="60.83" x2="487.13" y2="75.28" stroke="#123652" stroke-width="2" stroke-dasharray="none"/>
+<text x="487.13" y="109.04" text-anchor="middle" fill="#243e50" font-weight="400" font-size="14">5</text>
+<text x="265" y="134.85" text-anchor="middle" fill="#075d91" font-weight="600" font-size="13">Highlighted integers: −2 through 3, inclusive</text></g>
+</svg>
