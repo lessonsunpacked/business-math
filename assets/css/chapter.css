@@ -443,6 +443,7 @@ input[type=checkbox] { accent-color:#0877ac; }
   padding-bottom: .45em;
   border-bottom: 4px solid #287aa7;
 }
+main.lesson-content > .sidebar-unit > h2 { font-size:14px; }
 .sidebar-unit h2 > a {
   margin-inline: -10px;
   font: inherit;
