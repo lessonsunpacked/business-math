@@ -1,6 +1,6 @@
 # How to Use This Book
 
-[Business Mathematics](index.html) has 14 chapters in four parts. Each part opens with a short introduction. Choose a chapter in the [Table of Contents](index.html). Links at the bottom of each page take you to the previous or next reading. On a small screen, open **Contents** at the top of the page.
+[Business Mathematics](index.html) has 14 chapters in four parts. Each part opens with a short introduction. Choose a chapter from the Table of Contents. Select the book title at the top of any page to return to the cover. Links at the bottom of each page take you to the previous or next reading. On a small screen, open **Contents** at the top of the page.
 
 [Chapter features](#features) · [Excel workbooks](#workbooks) · [Practice and solutions](#practice) · [Problem solving](#problem-solving) · [Notation](#notation) · [How to cite this book](#cite)
 
