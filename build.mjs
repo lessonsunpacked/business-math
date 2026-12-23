@@ -181,7 +181,7 @@ for (const opener of partPages) {
 }
 contents += appendices.map(entry => readerLink(entry)).join(' · ') + '\n';
 await fs.writeFile(new URL('README.md',textbook), contents);
-const htmlContents = '<h1>Table of Contents</h1><h2>Before You Begin</h2><ul>'+frontMatter.map(entry => '<li><a href="'+entry.id+'.html">'+escapeHtml(entry.title)+'</a></li>').join('')+'</ul>'+partLists('')+appendixLinks('');
+const htmlContents = '<h1>Table of Contents</h1><section class="sidebar-unit"><h2>Before You Begin</h2><ul>'+frontMatter.map(entry => '<li><a href="'+entry.id+'.html">'+escapeHtml(entry.title)+'</a></li>').join('')+'</ul></section>'+partLists('')+appendixLinks('');
 await fs.writeFile(new URL('index.html',textbook),page(book.title,htmlContents));
 for(const entry of [...frontMatter, ...partPages, ...appendices].filter(c=>requested==='all'||requested===c.id)) {
   const md=(await fs.readFile(new URL(entry.source,textbook),'utf8')).trim();
