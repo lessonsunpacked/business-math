@@ -1,6 +1,10 @@
 # Chapter 1 — Math Essentials
 
-A supply-room count sheet records both what is on the shelf and any corrections to the count. The numbers you use for whole items and signed corrections are called **integers**. Consider three entries on the sheet: 525, 0, and −3. A count of 525 pencils tells you how many are on the shelf. A count of 0 tells you the shelf is empty. An adjustment of −3 tells you to reduce the recorded count by three. The digits tell you the size of a number, its sign tells you its direction relative to zero, and its label tells you what it measures.
+A store manager counts fewer items on the shelf than the inventory system shows. A purchasing assistant checks whether a supplier applied a discount to each item or to the entire order. A warehouse employee needs to pack 29 notebooks for shipment.
+
+In each case, a calculation is only part of the decision. If each carton holds 6 notebooks, the employee can fill 4 cartons and still have 5 notebooks left. How many cartons should the employee set aside to ship the entire order?
+
+This chapter reviews the mathematics behind decisions like these. We’ll start with how to read a count, then use arithmetic to check records, plan shipments, and verify charges.
 
 ## What you will learn
 
@@ -12,19 +16,23 @@ A supply-room count sheet records both what is on the shelf and any corrections 
 
 ## Before you begin
 
-You already use math in everyday situations, such as counting items, comparing prices, checking receipts, and calculating change. This chapter builds on those familiar skills and reviews the basic mathematical operations you will use throughout this book. As you work through the examples, pay attention to what each number represents and whether your answer makes sense in the situation.
+As you work through each example, ask what the numbers measure and what you need to find. A count of items, a change in that count, and a price per item each tell you something different.
+
+Try the calculation before reading the solution. Estimate the result or work backward to check it. You can also use a calculator or spreadsheet. When you finish, explain what your answer means for the person making the decision.
 
 <p id="chapter-workbook"><a href="assets/data/Ch01-Workbook.xlsx" download="Ch01-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 1 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 ## 1.1 Place Value
 
-Look at **525**. The two 5s look alike, yet one counts five hundred pencils and the other counts just five. Why? The decimal system uses ten digits, 0 through 9. A digit's **place value** depends on its position. Start at the right with the ones place. Each step to the left makes the place worth ten times as much. Ten ones make one ten, ten tens make one hundred, and ten hundreds make one thousand.
+A supply room has **525 pencils** in stock. The first 5 represents 500 pencils. The last 5 represents just 5 pencils. The position of each digit determines its **place value**.
+
+The decimal system uses ten digits, 0 through 9. Start at the right with the ones place. Each place to the left is worth ten times as much as the place immediately to its right.
 
 Picture five cartons holding 100 pencils each, two bundles holding 10 each, and five loose pencils. **Expanded form** records what each group contributes.
 
 **525 = (5 × 100) + (2 × 10) + (5 × 1) = 500 + 20 + 5**
 
-Follow the chart from **right to left** to name the places: ones, tens, hundreds, thousands, ten thousands, hundred thousands, and millions. Ten hundred-thousands make one million (1,000,000).
+Read the chart from **right to left** to identify the places. Start with ones, tens, and hundreds. The same pattern repeats in the thousands group before you reach the millions place.
 
 <!-- figure: places-525 | Read each row by place, starting at the ones column on the right. Commas separate the millions, thousands, and units groups. -->
 
@@ -40,7 +48,7 @@ Try **2005250**. The last three digits are **250**. The next three are **005**. 
 
 ### Zeros and place value
 
-The chart shows 525 with empty places filled by zeros. Would a zero have the same effect anywhere in the number? Follow the 5s as you try each position.
+The chart uses zeros to fill unused places. To see when a zero changes the count, track the positions of the two 5s in 525.
 
 - **On the left.** In a seven-column chart, 525 appears as **0,000,525**. The four leading zeros show unused places. The 5s still occupy the hundreds and ones places, so in ordinary writing you simply write **525**.
 - **On the right.** Append a zero to 525 and you get **5,250**. The zero now holds the ones place. Each original digit moves one place left, so the whole number is ten times as large. Append another zero to get **52,500**.
@@ -48,11 +56,13 @@ The chart shows 525 with empty places filled by zeros. Would a zero have the sam
 
 **Try it.** Add commas to 3050020, then read the number aloud. Check your grouping from the right: 020, then 050, then 3. The result is **3,050,020**, or three million, fifty thousand, twenty.
 
-Place value tells you how large a count is. A stock record may also show a change in either direction, such as three units added or three units removed. A number line lets you see the difference.
+The inventory system records both the number of pencils on hand and any adjustments. How would you record a shortage of 3 pencils?
 
 ## 1.2 Integers on a Number Line
 
-The **whole numbers** begin at 0 and continue with 1, 2, 3, and so on. The **integers** include those numbers and their negative counterparts, such as −1, −2, and −3. A positive number can be written with a plus sign or without one. Zero is neither positive nor negative.
+Suppose the system shows 525 pencils, but you count 522. To correct the record, enter **−3**. If you had counted 528 instead, the adjustment would be **+3**.
+
+The **whole numbers** begin at 0 and continue with 1, 2, 3, and so on. The **integers** include the whole numbers and the negative numbers −1, −2, −3, and so on. You can write a positive adjustment as +3 or 3. Zero is neither positive nor negative.
 
 On a **number line**, mark zero and choose equally spaced tick marks. In the figure below, each step is one unit. Positive integers are to the right of zero and negative integers are to the left. The arrows show that the line continues in both directions.
 
@@ -62,19 +72,23 @@ On a **number line**, mark zero and choose equally spaced tick marks. In the fig
 
 <!-- /figure -->
 
-To compare two integers, find which one lies farther right. For example, **−2 > −5** means “negative two is greater than negative five.” If a room warms from −5 degrees to −2 degrees, it has warmed by three degrees, even though both readings are below zero. The numbers −3 and 3 are **opposites**. Both are three steps from zero, on different sides.
+An integer farther to the right is greater. For example, **−2 > −5**. A shortage of 2 pencils requires a smaller reduction in the recorded count than a shortage of 5. The same comparison applies to temperature. A freezer that warms from −5°F to −2°F gains 3 degrees even though both readings are below zero.
 
-The **absolute value** of a number is its distance from zero. Write it with a vertical bar on each side. Suppose a shelf holds three fewer items than the record shows. The signed difference is −3 items. Its size is |−3| = 3 items. A surplus of three items gives |+3| = 3 as well. Keep the sign when you need to say which way to correct the record.
+The adjustments −3 and +3 are **opposites**. Both are 3 steps from zero. The **absolute value** of a number is its distance from zero. Use a vertical bar on each side to show that distance.
 
-A **range of allowed values** can be described by naming its endpoints. Suppose a count difference of **−2 through 3 units, inclusive**, can be recorded without a recount. *Inclusive* means both endpoints are allowed. The possible integer differences are −2, −1, 0, 1, 2, and 3. A difference of −3 calls for a recount. A difference of 3 is within the allowed range.
+**|−3| = 3** and **|+3| = 3**
+
+Both counts are off by 3 pencils. The sign tells you whether to decrease or increase the recorded count.
+
+Suppose the store allows adjustments from **−2 through +3, inclusive**, without a recount. *Inclusive* means both endpoints are allowed. The highlighted **range of allowed values** includes −2, −1, 0, 1, 2, and 3. The shortage of 3 pencils requires a recount because −3 falls below −2. The surplus of 3 falls within the allowed range.
 
 The question determines what to report. “Which integers are allowed?” asks for those six values. “How far apart are the endpoints?” asks for the five steps from −2 to 3. In statistics, the **range of a data set** means the greatest observed value minus the least. If the observed extremes are −2 and 3, that range is 5 units.
 
-A point on the line can stand for a single count. When the same supply is stored in two places, you often need one count for both.
+Once you’ve checked the counts for individual locations, how do you find the total stock on hand?
 
 ## 1.3 Addition
 
-**Addition** combines amounts measured in the same unit. The numbers being added are **addends**, and the result is their **sum**. Suppose one cabinet contains 268 pencils and another contains 157. To find the total, add 268 + 157. Start in the ones column so that any full group of ten can be passed to the next column.
+**Addition** combines amounts measured in the same unit. The numbers being added are **addends**, and the result is their **sum**. At another location, one cabinet contains 268 pencils and another contains 157. To find the total, add 268 + 157. Start in the ones column so that any full group of ten can be passed to the next column.
 
 | Place | What you combine | What you record |
 |---|---|---|
@@ -92,11 +106,19 @@ Once you know the total on hand, you can use it to answer a different question: 
 
 ## 1.4 Subtraction and Differences
 
-**Subtraction** finds a **difference**. It can answer “How many are left?” or “How many more are needed?” Suppose you have 425 pencils and hand out 168. Begin with **425 − 168**.
+**Subtraction** finds the **difference** between two amounts. The two cabinets in Section 1.3 held 425 pencils altogether. After you hand out 168 pencils, how many remain?
 
-1. In the ones column, you need to take 8 from 5. Exchange one of the two tens for ten ones. You now have 1 ten and 15 ones. Subtract 8 ones to leave 7.
-2. In the tens column, you need to take 6 tens from the remaining 1 ten. Exchange one hundred for ten tens. You now have 3 hundreds and 11 tens. Subtract 6 tens to leave 5.
-3. In the hundreds column, subtract 1 hundred from the remaining 3 hundreds. You have **257 pencils**. Check by adding back what you handed out: 257 + 168 = 425.
+To calculate **425 − 168**, start in the ones column. When a column has too few units to subtract, exchange 1 unit from the next place to the left for 10 units in the current place.
+
+| Place | What you regroup | What you subtract |
+|---|---|---|
+| Ones | Exchange 1 ten for 10 ones. You now have 15 ones and 1 ten left. | 15 − 8 = 7 ones |
+| Tens | Exchange 1 hundred for 10 tens. You now have 11 tens and 3 hundreds left. | 11 − 6 = 5 tens |
+| Hundreds | Use the 3 hundreds that remain. | 3 − 1 = 2 hundreds |
+
+You have **257 pencils** left. Check by adding back the pencils you handed out.
+
+**257 + 168 = 425 pencils**
 
 Order matters. If the shelf holds 12 units and the record shows 15, the difference *actual minus recorded* is **12 − 15 = −3**. The minus sign identifies a shortage. Subtracting a negative reverses a decrease. If a balance of 8 already includes an incorrect adjustment of −4, removing that adjustment gives **8 − (−4) = 12**.
 
@@ -110,9 +132,13 @@ You can switch the order of the factors and get the same product. This is the **
 
 **4 × 6 = 6 × 4 = 24**
 
-Place value makes a larger product manageable. To find the number of markers in 12 trays of 24, break 12 trays into 10 trays and 2 trays. Ten trays hold 240 markers and two trays hold 48. Together they hold **288 markers**. The price or quantity per tray must apply to every tray for this calculation to work.
+Suppose a larger shipment contains 12 trays of 24 markers each. Split the shipment into 10 trays and 2 trays. The first 10 trays hold 240 markers. The other 2 hold 48. Together they hold **288 markers**. This method works because every tray contains the same number of markers.
 
-Equal changes can have a direction. If each of three returns reduces a bill by $4, the combined change is 3 × (−4) = −12 dollars. Knowing what one group represents helps you predict the sign of the product.
+Multiplication can also represent repeated adjustments. A customer returns 3 items and receives a $4 credit for each one. Each credit reduces the bill, so record each change as −$4.
+
+<span class="display-equation">3 × (−$4) = −$12</span>
+
+The customer’s bill decreases by **$12**.
 
 A packing record may give you the total number of items instead. You can work backward from that total to find the number of groups or the size of each group.
 
@@ -140,7 +166,9 @@ Include the four full cartons to express the whole order in cartonfuls.
 <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mn>29</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math> = 4 + <math displaystyle="true"><mfrac><mrow><mn>5</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math> ≈ **4.83 cartonfuls**</span>
 The remainder counts notebooks. The fraction describes how much of one carton they fill. [Chapter 2](chapter-02.html) explains how to express that share as a fraction, decimal, or percentage.
 
-One calculation can support two decisions. “How many cartons can I **fill**?” has the answer 4. “How many cartons do I need to **ship every notebook**?” has the answer 5, because the five loose notebooks need a partly filled carton of their own. A divisor of zero cannot specify a group size. Division by zero is undefined.
+One calculation can support two decisions. “How many cartons can I **fill**?” has the answer 4. “How many cartons do I need to **ship every notebook**?” has the answer 5, because the five loose notebooks need a partly filled carton of their own.
+
+**What if the carton capacity is entered as zero?** A carton that holds no notebooks cannot help you pack the order, no matter how many cartons you have. Division by zero is undefined. Check the capacity before calculating the number of cartons.
 
 ### Signs in multiplication and division
 
@@ -156,17 +184,44 @@ Equal groups also appear in displays. A square display has as many tiles across 
 
 ## 1.7 Powers and Roots
 
-A **power** is a compact way to write repeated multiplication. For a square display with 5 tiles along each edge, the tile count is 5 × 5 = **5² = 25**. Read 5² as “five squared.” The 5 is the **base** and the 2 is the **exponent**. A positive whole-number exponent tells you how many copies of the base to multiply together. A cube with 2 blocks along each edge holds 2 × 2 × 2 = **2³ = 8** blocks. Read 2³ as “two cubed.”
+When planning a display, you might know its dimensions and need the total number of items. You can also work backward from the available items to find the dimensions.
 
-When the base is negative, keep the parentheses. For example, (−3)² = (−3) × (−3) = **9**. In [Chapter 14](chapter-14.html#dispersion), squaring a negative deviation makes its contribution to the measure of spread positive.
+### Squares and square roots
 
-Now work backward. A square display uses 25 tiles. How many tiles lie along one side? The **square root** of 25, written **√25**, is 5 because 5 × 5 = 25. The square root symbol gives the nonnegative root. For the cube, the **cube root** of 8, written **∛8**, is 2 because 2 × 2 × 2 = 8. You will use exponents again in [Chapter 9](chapter-09.html), where the same growth factor is applied over several interest periods.
+A retailer plans a square display with 5 tiles along each side. How many tiles will fill the display?
 
-You now have several ways to calculate with a single operation. A receipt can ask you to multiply, add, and subtract in one calculation. How should a reader decide where to begin?
+<span class="display-equation">5² = 5 × 5 = <strong>25 tiles</strong></span>
+
+Read 5² as “five squared.” A **power** is a compact way to write repeated multiplication. The **base** is 5. The **exponent** is 2. A positive whole-number exponent tells you how many copies of the base to multiply together.
+
+Now suppose the retailer has 25 tiles. How many tiles go along each side of the square? The **square root** reverses the calculation.
+
+<span class="display-equation">√25 = <strong>5 tiles per side</strong></span>
+
+The square root symbol gives the nonnegative root. When squaring a negative number, keep the sign inside the parentheses. For example, (−3)² = (−3) × (−3) = **9**. You’ll use this idea when measuring how much demand varies in [Chapter 14](chapter-14.html#dispersion).
+
+### Cubes and cube roots
+
+Beside the tiles, the retailer builds a solid cube with 2 blocks along each edge. Each layer holds 2 × 2 = 4 blocks. There are 2 layers.
+
+<span class="display-equation">2³ = 2 × 2 × 2 = <strong>8 blocks</strong></span>
+
+Read 2³ as “two cubed.” To find the number of blocks along each edge from the total, take the **cube root**.
+
+<span class="display-equation">∛8 = <strong>2 blocks per edge</strong></span>
+
+You’ll use powers again in [Chapter 9](chapter-09.html) to calculate growth over several interest periods. For now, consider what happens when a purchase involves more than one operation.
 
 ## 1.8 Order of Operations and Grouping
 
-An **expression** combines numbers and operation signs. In **8 + 3 × 4**, starting with the addition gives 44, while starting with the multiplication gives 20. A shared **order of operations** lets two people read the same expression in the same way.
+Your shop needs 4 signs for a sidewalk sale. The print shop charges $12 per sign and lets you choose one coupon.
+
+- **Coupon A** takes $3 off the entire order.
+- **Coupon B** takes $3 off each sign.
+
+Which coupon saves more? Both offers use the numbers 4, 12, and 3. The difference is whether you subtract $3 before or after multiplying by 4.
+
+An **expression** combines numbers and operation signs. A shared **order of operations** tells you how to evaluate an expression when it contains several operations.
 
 The usual memory aid is **PEMDAS**. Read the six letters as **four levels**:
 
@@ -187,17 +242,14 @@ Likewise, **10 − 4 + 2** gives 6 + 2 = **8**.
 
 Parentheses let you deliberately change which calculation happens first. Compare **8 + 3 × 4 = 20** with **(8 + 3) × 4 = 44**. The numbers have stayed the same. What changed is the quantity that gets multiplied by four.
 
-Your shop needs four signs for a sidewalk sale. The print shop charges $12 per sign. You can use one of these two coupons.
-
-- **Coupon A:** Take $3 off the order total one time.
-- **Coupon B:** Take $3 off the price of each of the four signs.
+Return to the print shop. Which expression subtracts $3 just once? Which one reduces the price of every sign?
 
 | Coupon offer | Expression for the total | Amount |
 |---|---|---:|
 | Coupon A | 4 × 12 − 3 | $45 |
 | Coupon B | 4 × (12 − 3) | $36 |
 
-**Read each expression in words.** What does the $3 come off in each expression? Use the position of the subtraction and the parentheses to explain how you know.
+**Explain your choice.** Which coupon would you use, and how much would you save compared with the other offer?
 
 <details>
 <summary>Check your reasoning</summary>
@@ -205,7 +257,7 @@ Your shop needs four signs for a sidewalk sale. The print shop charges $12 per s
 Before either coupon, four signs cost 4 × $12 = $48.<br>
 Coupon A subtracts $3 once from the whole order: $48 − $3 = $45.<br>
 Coupon B subtracts $3 from each sign first: $12 − $3 = $9 per sign.<br>
-Four signs at $9 cost $36, a total discount of $12.
+Four signs at $9 cost $36. **Coupon B saves $9 more** than Coupon A because $45 − $36 = $9.
 
 </details>
 
@@ -213,34 +265,35 @@ On a coupon, grouping tells you which price changes. On a receipt, it helps you 
 
 ## Hands-On Practice
 
-A workshop receipt lists three notebooks at $8 each and two packs of pens at $6 each. The shop also applies a $5 return credit. Your card shows $31. Assume the receipt has no other charges. Work through the questions before comparing your results with the receipt.
+You bought supplies for a workshop. Your duplicate receipt shows 3 notebooks at $8 each and a $12 line total for 2 identical packs of pens. The price per pack is missing. The shop applied a $5 return credit. There were no other charges. Your card statement shows $31.
 
-1. Predict how the credit should affect the charge. Write one expression for the amount due.
-2. Calculate each purchase line, then the subtotal and final charge. Does the card amount agree?
-3. Cover the pen price. Use its $12 line total and the number of packs to recover the price per pack.
-4. At the workshop, you have 29 loose pens to distribute among 6 tables. If every table receives the same whole number of pens, how many go to each table and how many stay at the desk?
+1. How should the credit affect the charge? Write one expression for the amount due.
+2. Find the notebook total, the subtotal for all supplies, and the final charge. Does the charge match your statement?
+3. Use the $12 line total to recover the missing price per pack.
+4. Each pack contains 12 pens. You also have 5 pens left from the previous workshop. If you distribute the pens equally among 6 tables, how many whole pens go to each table? How many stay at the desk?
+
+<details>
+<summary>Check your calculations</summary>
+
+1. The credit reduces the amount due. The expression in dollars is **3 × 8 + 12 − 5**.
+2. Notebooks cost 3 × $8 = $24.<br>
+   Subtotal = $24 + $12 = $36.<br>
+   Final charge = $36 − $5 = **$31**, matching the card statement.<br>
+   Adding $5 back to $31 recovers the $36 subtotal.
+3. Divide the line total by the number of packs.
+   <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>12</mn></mrow><mrow><mn>2</mn><mtext> packs</mtext></mrow></mfrac></math> = $6 per pack</span>
+4. The 2 packs contain 2 × 12 = 24 pens.<br>
+   With the 5 pens from the previous workshop, you have 24 + 5 = **29 pens**.<br>
+   Each table receives **4 pens**, so 6 × 4 = 24 pens go to the tables.<br>
+   That leaves 29 − 24 = **5 pens** at the desk.
+
+Compare your purchase calculations with the complete receipt.
 
 <!-- figure: receipt-lines | A multiplication gives each purchase line. Adding the lines and subtracting the credit gives the card charge. -->
 
 ![Workshop receipt. Three notebooks at $8 cost $24. Two pen packs at $6 cost $12. A $5 credit reduces the $36 subtotal to $31.](assets/img/chapter-01/workshop-receipt.svg)
 
 <!-- /figure -->
-
-<details>
-<summary>Check your calculations</summary>
-
-1. The return credit reduces the amount due.<br>
-   The expression in dollars is 3 × 8 + 2 × 6 − 5.
-2. Notebooks: 3 × $8 = $24.<br>
-   Pen packs: 2 × $6 = $12.<br>
-   Subtotal: $24 + $12 = $36.<br>
-   After the credit: $36 − $5 = $31, matching the card charge.<br>
-   Adding $5 back to $31 recovers the $36 subtotal.
-3. Divide the total cost by the number of packs.
-   <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>12</mn></mrow><mrow><mn>2</mn><mtext> packs</mtext></mrow></mfrac></math> = $6 per pack</span>
-   There is no remainder.
-4. Each table receives 4 pens, so 6 × 4 = 24 pens go to the tables.<br>
-   29 − 24 = 5 pens stay at the desk.
 
 </details>
 
@@ -293,8 +346,9 @@ Work each question once, then use the unit, an estimate, or a reverse operation 
    <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>24</mn><mo>+</mo><mo>$</mo><mn>6</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> = $10 per person</span>
    In the second agreement, only the delivery fee is split.
    <span class="display-equation">Delivery per person = <math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>6</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> = $2</span>
-   <span class="display-equation">Total = $24 + <math displaystyle="true"><mfrac><mrow><mn>6</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> = $26</span>
-   One person covers the supplies and a third of the delivery fee.
+   <span class="display-equation">Employee A pays $24 + <math displaystyle="true"><mfrac><mrow><mn>6</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> = $26</span>
+   Employees B and C each pay $2 for delivery. Employee A pays for all the supplies and one-third of the delivery fee.<br>
+   Check the combined payment. **$26 + $2 + $2 = $30**, the same total as when all 3 employees pay $10 each.
 7. Actual minus recorded: 38 − 42 = −4 units. The shelf is short by 4 units.<br>
    The size of the difference is |−4| = 4 units.
 8. Square display: √36 = 6 tiles per edge.<br>
@@ -305,7 +359,11 @@ Work each question once, then use the unit, an estimate, or a reverse operation 
 
 ## Chapter Summary
 
-The 5s in 525 have different values because of their positions. Place value explains why regrouping works in addition, subtraction, and multiplication. A number line shows the order of signed numbers and helps you read the endpoints of a range. Whole-number division tells you how many full groups you can make and what remains. When several operations appear together, read the grouping first, then apply the remaining levels of PEMDAS. Chapter 2 builds on division by asking how to describe part of a whole.
+Start a business calculation by identifying what each number represents. Place value helps you read a quantity, and a sign can tell you which way to adjust it. Addition and subtraction help you track changes in stock. Multiplication and division help you find totals, amounts per group, and the number of groups you need. Powers and roots let you work between a display’s dimensions and its total item count.
+
+Use grouping and the order of operations to show how a discount or credit applies. Check your result with an estimate or a reverse calculation, then explain the decision it supports. For the shipment at the start of this chapter, the warehouse employee can fill 4 cartons but needs **5 cartons** to ship all 29 notebooks.
+
+The 5 notebooks left after filling 4 cartons occupy part of the last carton. In [Chapter 2](chapter-02.html), you’ll use fractions, decimals, and percentages to describe parts of a whole and compare quantities.
 
 <h2 id="review-exercises"><span id="chapter-practice">Review Exercises</span></h2>
 
