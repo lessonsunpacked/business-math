@@ -121,13 +121,7 @@
 <h3>Bar charts and histograms</h3>
 <p>A <strong>bar chart</strong> uses a separate bar for each distinct value or category. When you graph frequencies, the height of each bar shows how often that value or category occurs.</p>
 <p>A <strong>histogram</strong> groups numerical values into intervals. The bars touch because the intervals are adjacent. When the intervals have equal widths, you can use bar height to compare their frequencies.</p>
-<p>Compare the charts in <a class="figure-reference" href="chapter-14.html#figure-14-1">Figure 14-1</a>. To find the number of days with <strong>exactly 16 reams</strong>, look at the bar labeled 16 on the left. It shows 7 days. For <strong>10 through 19 reams</strong>, the histogram combines three rows from the frequency table.</p>
-<ul>
-<li>12 reams occurred on 3 days.</li>
-<li>16 reams occurred on 7 days.</li>
-<li>18 reams occurred on 4 days.</li>
-</ul>
-<p>The first histogram bar therefore represents <strong>3 + 7 + 4 = 14 days</strong>. The next interval, 20–29, contains the four 25-ream days. The last interval, 30–39, contains the two 30-ream days. Together, the bars account for all 14 + 4 + 2 = 20 days.</p>
+<p>Read <a class="figure-reference" href="chapter-14.html#figure-14-1">Figure 14-1</a> from left to right. The histogram’s 10–19 interval combines 3 days at 12 reams, 7 at 16 and 4 at 18. Its height is <strong>14 days</strong>. To see how often customers ordered exactly 16 reams, use the separate bar on the left.</p>
 <figure class="book-figure" id="figure-14-1" aria-labelledby="figure-14-1-caption"><p><img src="assets/img/chapter-14/demand-charts.svg" alt="The bar chart shows 3, 7, 4, 4 and 2 days at 12, 16, 18, 25 and 30 reams. The histogram groups them into 14 days at 10–19, 4 at 20–29 and 2 at 30–39."></p>
 <figcaption id="figure-14-1-caption"><span class="figure-label">Figure 14-1.</span> A single bar on the right can combine several bars from the left. Both charts count the same days.</figcaption></figure>
 
@@ -257,16 +251,8 @@ The first half ends at position 10, and the second begins at position 10 + 1 = 1
 
 <h3 id="outlier">Effects of an outlier on the mean, median, and mode</h3>
 
-<p>The <a href="#daily-log">daily log</a> has two 30-ream days. Tuesday of Week 2 is <strong>Day 7</strong>. Thursday of Week 4 is <strong>Day 19</strong>. Suppose a convention adds an order for 60 reams on <strong>Day 19 only</strong>. Day 7 stays at 30.</p>
-<ul>
-<li><strong>Day 19 demand</strong> increases from 30 to 30 + 60 = <strong>90 reams</strong>.</li>
-<li><strong>Total demand</strong> increases from 380 to 380 + 60 = <strong>440 reams</strong>. The original total already includes Day 19’s original 30 reams.</li>
-<li><strong>Mean demand.</strong> The log still contains 20 days because the order arrived on an existing business day.
-<span class="display-equation"><var class="x-bar" role="math" aria-label="x bar">x<span>&#772;</span></var> = <math displaystyle="true"><mfrac><mrow><mn>440</mn></mrow><mrow><mn>20</mn></mrow></mfrac></math> = <strong>22 reams per day</strong></span></li>
-<li><strong>Median demand</strong> stays at <strong>17 reams</strong>. The change affects only the high end of the sorted list. Positions 10 and 11 still hold 16 and 18.</li>
-<li><strong>Mode</strong> stays at <strong>16 reams</strong>. That quantity still occurs on seven days, more than any other quantity.</li>
-</ul>
-<p>The 90-ream day is an <strong>outlier</strong>, a value unusually far from the rest. If the convention is a one-time event, the median may describe an ordinary day better. The owner still needs to include the extra 60 reams when budgeting for a similar event.</p>
+<p>Suppose an extra order for 60 reams arrives on Day 19. That day’s total rises from 30 to <strong>90 reams</strong>, an <strong>outlier</strong> far from the other observations.</p>
+<p>The order adds demand without adding a day. Total demand rises from 380 to 440 reams over the same 20 days, so the mean rises from 19 to <strong>22</strong>. The middle pair still averages <strong>17</strong>, and <strong>16</strong> still occurs most often, on 7 days. Only the mean changes.</p>
 <p><strong>Return to the original log for the rest of the chapter.</strong> Day 19 is back to 30 reams, and the mean is back to 19 reams per day.</p>
 <h2 id="dispersion">14.3 Range and Standard Deviation</h2>
 
@@ -323,15 +309,8 @@ The first half ends at position 10, and the second begins at position 10 + 1 = 1
 
 <h3 id="standard-deviation">Standard deviation</h3>
 
-<p>Day 7’s deviation of <strong>+11 reams</strong> tells us that customers requested 11 more reams than average that day. Was demand close to the average on most other days, or did it often vary by several reams? To answer that question, consider all 20 deviations.</p>
-<p><strong>The mean tells us what to expect on average. The standard deviation tells us how much actual demand tends to vary around that average.</strong></p>
-<p>Standard deviation combines all 20 deviations into a single number measured in reams. A smaller SD means daily quantities tend to stay closer to the mean. A larger SD means they vary more. If demand is exactly the same every day, the SD is zero.</p>
-<p>Why use squares? Look at Monday, Wednesday and Friday of <a href="#daily-log">Week 1</a>. On Monday and Friday, demand was 16 reams, so each deviation was 16 − 19 = −3 reams. On Wednesday, demand was 25 reams, so its deviation was 25 − 19 = +6 reams.</p>
-<ul>
-<li><strong>Add the signed deviations.</strong> The result is −3 + 6 − 3 = 0. The differences cancel even though none of those days had demand of 19 reams.</li>
-<li><strong>Square each deviation first.</strong> The two negative deviations each give (−3) · (−3) = 9. The positive deviation gives 6 · 6 = 36. Now all three days contribute to the sum, 9 + 36 + 9 = 54 squared reams.</li>
-</ul>
-<p>For the full period, square each deviation, average the squares and take the square root to return to reams.</p>
+<p>Day 7 was 11 reams above the mean. How far did demand typically stray across all 20 days? <strong>Standard deviation (SD)</strong> measures that spread in reams.</p>
+<p>Simply adding deviations lets quiet and busy days cancel. For example, −3 + 6 − 3 = 0, even though all 3 days missed the mean. Squaring gives 9 + 36 + 9 = 54. For a population, average the squared deviations and take the square root to return to the original units.</p>
 <h4 id="sd-excel">Population standard deviation in Excel</h4>
 
 <p>The population here consists of <strong>all 20 days in this period</strong>. Use the <strong>Raw Data</strong> sheet in the <a href="#chapter-workbook">Chapter 14 Workbook</a> to compare Lakeside Print with a second shop, Riverside Print.</p>
@@ -339,32 +318,8 @@ The first half ends at position 10, and the second begins at position 10 + 1 = 1
 <li>In an empty cell, enter <code>=STDEV.P(B2:B21)</code> for Lakeside. Select all 20 daily quantities, including repeats. Display two decimal places to get <strong>5.48 reams</strong>.</li>
 <li>In another cell, enter <code>=STDEV.P(C2:C21)</code> for Riverside. Column C contains that shop’s 20 daily quantities. The result is <strong>3.07 reams</strong>.</li>
 </ol>
-<p>For Lakeside, <strong>+11 reams</strong> describes one day. <strong>5.48 reams</strong> summarizes the spread across all 20 days. A deviation has a direction. SD can never be negative.</p>
-<p><strong>Is 5.48 reams the most demand can differ from the mean?</strong> No. On Day 7, customers requested 30 reams. That was 30 − 19 = <strong>11 reams above the mean</strong>, more than one SD.</p>
-<p>The <strong>P</strong> in <code>STDEV.P</code> stands for population. If the goal were to estimate variation in a larger population from a sample of days, Excel provides <code>STDEV.S</code>.</p>
-<details>
-<summary>Where does 5.48 come from?</summary>
-
-<p>Start with the deviations above. On a 16-ream day, the deviation is −3. Squaring gives (−3) · (−3) = 9. The <a href="#frequency-distribution">frequency table</a> shows seven such days, so their combined contribution is 7 · 9 = 63. Repeat this for each daily quantity.</p>
-<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table class="stats-work">
-<caption>Squared deviations for all 20 days</caption>
-<thead><tr><th scope="col">Demand<br>(reams)</th><th scope="col">Squared deviation</th><th scope="col">Days · squared deviation</th></tr></thead>
-<tbody>
-<tr><th scope="row">12</th><td>(−7)² = 49</td><td>3 · 49 = 147</td></tr>
-<tr><th scope="row">16</th><td>(−3)² = 9</td><td>7 · 9 = 63</td></tr>
-<tr><th scope="row">18</th><td>(−1)² = 1</td><td>4 · 1 = 4</td></tr>
-<tr><th scope="row">25</th><td>6² = 36</td><td>4 · 36 = 144</td></tr>
-<tr><th scope="row">30</th><td>11² = 121</td><td>2 · 121 = 242</td></tr>
-</tbody></table></div>
-
-<ol>
-<li>Add the last column.<br>147 + 63 + 4 + 144 + 242 = 600 squared reams.</li>
-<li>Divide by the 20 days to find the mean squared deviation, also called the population variance.
-<span class="display-equation"><math displaystyle="true"><mfrac><mrow><mn>600</mn></mrow><mrow><mn>20</mn></mrow></mfrac></math> = 30 squared reams</span></li>
-<li>Take the square root and round only the final answer.<br>√30 ≈ <strong>5.48 reams</strong>.</li>
-</ol>
-</details>
-
+<p><strong>Check Lakeside’s result.</strong> The squared deviations total 600. Their average over 20 days is 30, so the population SD is √30 ≈ <strong>5.48 reams</strong>. SD measures spread. An individual day can be farther away, as Day 7 shows.</p>
+<p>Use <code>STDEV.P</code> to describe this entire period. Excel’s <code>STDEV.S</code> treats observations as a sample from a larger population.</p>
 <h3 id="compare-spread">Different levels of variability for the same mean</h3>
 
 <p>Both shops received orders for 380 reams over 20 business days. They had the same mean.
@@ -375,56 +330,15 @@ Each had a range of <strong>30 − 12 = 18 reams</strong>. You can check Riversi
 <figcaption id="figure-14-4-caption"><span class="figure-label">Figure 14-4.</span> Lakeside’s wider band reflects its larger SD. At Riverside, more days cluster near 19 reams, even though both shops reached 12 and 30 reams.</figcaption></figure>
 
 
-<details>
-<summary>How can you find the shaded ranges and percentages?</summary>
-
-<p><strong>Lakeside.</strong> Subtract 5.48 from 19 to find the lower limit, <strong>13.52 reams</strong>. Add 5.48 to 19 to find the upper limit, <strong>24.48 reams</strong>. Only the stacks at 16 and 18 fall inside. Together they account for 7 + 4 = <strong>11 days</strong>.</p>
-<p><span class="display-equation"><math displaystyle="true"><mfrac><mn>11</mn><mn>20</mn></mfrac></math> = 0.55 = <strong>55%</strong></span></p>
-<p><strong>Riverside.</strong> The lower limit is 19 − 3.07 = <strong>15.93 reams</strong> and the upper limit is 19 + 3.07 = <strong>22.07 reams</strong>. The stacks at 18 and 20 account for 11 + 7 = <strong>18 days</strong>.</p>
-<p><span class="display-equation"><math displaystyle="true"><mfrac><mn>18</mn><mn>20</mn></mfrac></math> = 0.90 = <strong>90%</strong></span></p>
-<p>These percentages describe the 20 observed days. The share of days within one SD can vary from one data set to another.</p>
-</details>
-
-<p><strong>How often was the estimate off by one ream or less?</strong></p>
-<p>Suppose both owners had predicted <strong>19 reams every morning</strong>. This time, use the same margin of <strong>one ream</strong> for both shops. Count only the dots from 19 − 1 = <strong>18 reams</strong> through 19 + 1 = <strong>20 reams</strong>, even if other dots fall inside the shaded band.</p>
+<p>Read the shaded bands as one SD on either side of the mean.</p>
 <ul>
-<li><strong>Riverside, smaller SD (3.07 reams).</strong> It needed 18 reams on 11 days and 20 reams on 7 days. Demand stayed within one ream of the average on <strong>11 + 7 = 18 of 20 days</strong>. The estimate was close on most days.</li>
-<li><strong>Lakeside, larger SD (5.48 reams).</strong> It needed 18 reams on 4 days and never needed exactly 19 or 20. Only <strong>4 of 20 days</strong> were that close to the average. Daily demand was harder to predict from the mean alone.</li>
+<li><strong>Lakeside.</strong> The band runs from 13.52 to 24.48 reams. Count the 7 days at 16 and 4 at 18. That gives 11 of 20 days, or <strong>55%</strong>.</li>
+<li><strong>Riverside.</strong> The band runs from 15.93 to 22.07 reams. All 11 days at 18 and 7 days at 20 fall inside it. That gives 18 of 20 days, or <strong>90%</strong>.</li>
 </ul>
-<details>
-<summary>Where does Riverside’s SD of 3.07 come from?</summary>
-
-<p>Count the dots for each quantity in the lower plot for Riverside. Subtract the mean of 19, square the result and multiply by the number of days at that quantity.</p>
-<ul>
-<li><strong>12 reams on 1 day.</strong> 12 − 19 = −7, so 1 · (−7)² = 1 · 49 = 49.</li>
-<li><strong>18 reams on 11 days.</strong> 18 − 19 = −1, so 11 · (−1)² = 11 · 1 = 11.</li>
-<li><strong>20 reams on 7 days.</strong> 20 − 19 = +1, so 7 · 1² = 7.</li>
-<li><strong>30 reams on 1 day.</strong> 30 − 19 = +11, so 1 · 11² = 121.</li>
-</ul>
-<p>Add the four contributions to get 49 + 11 + 7 + 121 = 188 squared reams. Divide by all 20 days.
-<span class="display-equation"><math displaystyle="true"><mfrac><mrow><mn>188</mn></mrow><mrow><mn>20</mn></mrow></mfrac></math> = 9.4 squared reams</span>
-Take the square root to return to reams.
-<span class="display-equation">√9.4 ≈ <strong>3.07 reams</strong></span></p>
-</details>
-
+<p>These percentages describe the observed days. Riverside’s narrower band contains more of its days, so 19 was a more reliable daily estimate there.</p>
 <h4 id="sd-planning">Weekly budgets and daily stock levels</h4>
 
-<p>For a five-day week like the ones in the log, both owners can budget for <strong>19 reams per day · 5 days = 95 reams</strong>. Deciding how much paper to have ready each morning is a different question.</p>
-<p>Riverside can start with 19 reams as its daily estimate and check for unusually large orders. At Lakeside, the larger SD gives the owner a reason to check advance orders and consider keeping extra paper on hand. <strong>The SD alone cannot tell the owner how many extra reams to reserve.</strong> That decision depends on how often extra stock would prevent a rush delivery and what each option costs.</p>
-<h3 id="standardize">Standardized deviations</h3>
-
-<p>Both shops had a 30-ream day. At each shop the deviation was 30 − 19 = <strong>+11 reams</strong>. How large was that gap compared with each shop’s usual variation?</p>
-<p>Think back to <a href="chapter-12.html">investment returns in Chapter 12</a>. A $10 gain represents a larger percentage of $100 than of $1,000. The starting investment gives us a way to judge the size of the gain. Here the reference point is each shop’s SD. To <strong>standardize a deviation</strong>, divide the day’s deviation by that shop’s SD. The result tells you how many standard deviations the day’s demand was above or below the shop’s mean. Use the SDs from Excel and round the results to one decimal place.</p>
-<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table class="stats-work">
-<caption>How far above average was a 30-ream day?</caption>
-<thead><tr><th scope="col">Shop</th><th scope="col">Deviation<br>divided by SD</th><th scope="col">Above the mean</th></tr></thead>
-<tbody>
-<tr><th scope="row">Lakeside</th><td><math displaystyle="true"><mfrac><mrow><mn>11</mn><mspace width="0.25em"></mspace><mtext>reams</mtext></mrow><mrow><mn>5.48</mn><mspace width="0.25em"></mspace><mtext>reams</mtext></mrow></mfrac></math></td><td>≈ 2.0 SDs</td></tr>
-<tr><th scope="row">Riverside</th><td><math displaystyle="true"><mfrac><mrow><mn>11</mn><mspace width="0.25em"></mspace><mtext>reams</mtext></mrow><mrow><mn>3.07</mn><mspace width="0.25em"></mspace><mtext>reams</mtext></mrow></mfrac></math></td><td>≈ 3.6 SDs</td></tr>
-</tbody>
-</table></div>
-
-<p>The reams in the numerator and denominator cancel. The result is a count of standard deviations, with no percent sign. A 30-ream day stood farther above Riverside’s average relative to its usual variation. Its smaller SD makes the same 11-ream gap stand out more.</p>
+<p>Both owners could budget for 5 · 19 = <strong>95 reams</strong> in a typical 5-day week. But a weekly total can hide a busy Tuesday. To decide how much paper to keep on hand each morning, count how often demand exceeded the available stock.</p>
 <h3 id="stock-and-spread">Stock shortages at the same inventory level</h3>
 
 <p>Suppose both owners stock one ream above the mean, or 19 + 1 = <strong>20 reams</strong>. SD includes unusually quiet days as well as unusually busy ones. Only demand <strong>above 20</strong> triggers a rush delivery. Count the dots to the right of 20 on each horizontal axis in <a class="figure-reference" href="chapter-14.html#figure-14-4">Figure 14-4</a>.</p>
@@ -439,8 +353,7 @@ Take the square root to return to reams.
 <p>Riverside would have needed just one rush delivery, even though it reached the same peak of 30 reams. Lakeside would have needed six. <strong>Use SD to compare variability. Count days above the stock limit to estimate shortage risk.</strong> The next section uses Lakeside’s count to estimate the probability of a shortage.</p>
 <h2 id="shortage-probability">14.4 Theoretical and Empirical Probability</h2>
 
-<p>The owner starts each day with 20 reams. How likely is it that the shop will need a rush delivery? First define the <strong>event</strong>, the outcome you want to count. Here the event is a shortage. It occurs whenever daily demand is <strong>greater than</strong> opening stock. If customers request exactly what is available, the shop can fill every order.</p>
-<p>A <strong>probability</strong> expresses how likely an event is, from 0 (impossible) to 1 (certain). A probability of 0.30, for example, is 30%.</p>
+<p>With 20 reams on the shelf, Lakeside ran short on 6 days. How can those observations help the owner plan for tomorrow? A <strong>probability</strong> describes likelihood on a scale from 0 (impossible) to 1 (certain).</p>
 <h3>Theoretical probability with equally likely outcomes</h3>
 <p><strong>Theoretical probability</strong> starts with a model. When outcomes are equally likely, divide the number of outcomes that meet the condition by the total number of possible outcomes.</p>
 <p>Imagine shuffling five cards of the same size and shape marked <strong>12, 16, 18, 25 and 30</strong>, one card for each distinct quantity in the <a href="#frequency-distribution">frequency table</a>. Draw one at random. Only the 25 and 30 cards would require more than 20 reams. Two of the five cards meet the condition.
@@ -454,12 +367,7 @@ Take the square root to return to reams.
 <p>Using Lakeside’s 20-day log, estimate the probability that the shop will run short on a similar day. What is the probability that it will have enough paper?</p>
 </section>
 
-<p>Read the two rows for quantities greater than 20 reams in the <a href="#frequency-distribution">frequency distribution</a>. A subscript (the small number below <var>f</var>) tells you which quantity to look up.</p>
-<ul>
-<li><var>f</var><sub>25</sub> counts the 4 days with demand of 25 reams.</li>
-<li><var>f</var><sub>30</sub> counts the 2 days with demand of 30 reams.</li>
-</ul>
-<p>Either the shop runs short or it has enough. These events are <strong>complements</strong>, so their probabilities add to 1.</p>
+<p>Count days above 20 reams in the <a href="#frequency-distribution">frequency distribution</a>. There were 4 days at 25 reams and 2 at 30. Running short and having enough are <strong>complements</strong>. Their probabilities sum to 1.</p>
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
 <li><strong>Define.</strong>
 <div class="givens"><div>Days at 25 reams (<var>f</var><sub>25</sub>) = 4 days</div>
@@ -568,12 +476,7 @@ Let <var>q</var> be the estimated probability of having enough.</p></li>
 <p>Lakeside can start each day with 20 reams at no extra charge or reserve five more for a flat $4 per day. Either plan incurs a single $30 rush fee on any day demand exceeds opening stock. The supplier charges the same price per ream used under both plans. Which plan has the lower expected extra cost per day?</p>
 </section>
 
-<p>Compare only the costs that change with the choice. Under either plan, the shop buys the same number of reams to fill the orders. The $4 covers the entire five-ream reserve, even on quiet days. The rush fee covers the whole shortfall, whether the shop needs five extra reams or ten.</p>
-<p>Each <strong>stocking plan</strong> has two possible bills. The percentages in the table come from <a href="#stock-counts">Section 14.4</a>.</p>
-<ul>
-<li>With <strong>20 reams</strong>, the reserve fee is $0. An ordinary day costs $0 extra. On a shortage day, the extra cost is $0 + $30 = <strong>$30</strong>.</li>
-<li>With <strong>25 reams</strong>, the reserve costs $4 every day. On a shortage day, the extra cost is $4 + $30 = <strong>$34</strong>.</li>
-</ul>
+<p>The paper itself costs the same under both plans. Compare only the reserve and rush charges. Read each row as two possible bills for a day.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table class="demand-table plans">
 <caption>Extra costs and estimated probabilities by plan</caption>
 <thead><tr><th scope="col">Opening stock</th><th scope="col">Enough paper</th><th scope="col">Short of paper</th></tr></thead>
@@ -583,7 +486,7 @@ Let <var>q</var> be the estimated probability of having enough.</p></li>
 </tbody>
 </table></div>
 
-<p>The $4 reserve fee appears in both possible bills for the 25-ream plan. Count it once per day. The $30 rush fee applies only on shortage days, so multiply it by the shortage probability. The subscript on each symbol gives the opening stock in reams.</p>
+<p>The $4 fee applies every day at 25 reams. Add the rush fee only on shortage days.</p>
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
 <li><strong>Define.</strong>
 <div class="givens"><div>Daily reserve fee for 20 reams (<var>F</var><sub>20</sub>) = $0</div>
@@ -622,14 +525,12 @@ Let <var>S</var> be the expected daily savings from switching to 25 reams, in do
 <p><strong>Will the owner ever see a $7 bill for the day?</strong> Under the 25-ream plan, the only possible extra charges are $4 and $34. The $7 helps budget across many similar days. Tomorrow’s actual bill depends on the orders that arrive.</p>
 <h3 id="two-stock-decisions">Expected stocking costs at a second shop</h3>
 
-<p>Give Riverside the same prices. In <a href="#stock-and-spread">Section 14.3</a>, only one day exceeded 20 reams, and that day required 30. Raising opening stock to 25 would still leave the shop 30 − 25 = 5 reams short that day. Either plan requires one rush delivery in 20 days.</p>
+<p>At Riverside, <a href="#stock-and-spread">only the 30-ream day</a> exceeded either stock level. Either plan would have required a rush delivery on 1 of the 20 days (5%).</p>
 <ul>
-<li><strong>At 20 reams</strong>, just one of the 20 days required a delivery.
-<span class="display-equation">Shortage probability = <math displaystyle="true"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>20</mn></mrow></mfrac></math> = 0.05</span>
-Expected extra cost is $0 + 0.05 · $30 = <strong>$1.50 per day</strong>.</li>
-<li><strong>At 25 reams</strong>, the same 0.05 probability gives $4 + 0.05 · $30 = $4 + $1.50 = <strong>$5.50 per day</strong>.</li>
+<li><strong>20 reams.</strong> Expected daily cost = $0 + 0.05 · $30 = <strong>$1.50</strong>.</li>
+<li><strong>25 reams.</strong> Expected daily cost = $4 + 0.05 · $30 = <strong>$5.50</strong>.</li>
 </ul>
-<p><strong>Keep 20 reams at Riverside.</strong> The reserve costs $5.50 − $1.50 = $4 more per day and would have prevented no rush deliveries. <strong>Reserve 25 at Lakeside.</strong> It had four days at 25 reams, so the reserve would have prevented four deliveries. The difference between the shops comes down to how often those extra five reams would have covered the day’s orders.</p>
+<p><strong>Keep 20 reams at Riverside.</strong> The extra 5 reams would still leave the shop short on its busiest day. At Lakeside they would have covered all 4 days with demand of 25. That difference explains why shops with the same mean should choose different plans.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
 <p>A supplier offers a third choice. Use the <a href="#stock-test">opening stock slider</a> to check the shortage count, then decide whether the extra protection justifies the fee. Write your recommendation before opening the solution.</p>
 <section class="scenario" id="scenario-third-plan" aria-labelledby="scenario-third-plan-title">

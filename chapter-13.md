@@ -14,9 +14,7 @@ At the end of June, the owner of Lakeside Print sees two numbers that seem to di
 
 <h3 id="financial-statements">What are financial statements?</h3>
 
-**Financial statements** are reports that show how a business performed and what it owns and owes. Owners, investors, and lenders use them to make decisions. For example, before buying a new machine, a shop owner might ask whether the shop earned a profit, how much cash it has, and where that cash came from.
-
-This chapter focuses on three main financial statements. Each answers a different question.
+**Financial statements** help an owner answer three questions about a business.
 
 <table>
 <thead><tr><th scope="col">Financial statement</th><th scope="col">What it reports</th><th scope="col">Key question</th></tr></thead>
@@ -27,30 +25,16 @@ This chapter focuses on three main financial statements. Each answers a differen
 </tbody>
 </table>
 
-You may also see other reports, such as the **statement of shareholders’ equity**, which explains how the owners’ share of the business changed. Those reports are beyond the scope of this chapter.
-
-### What do the dates tell you?
-
-Think of your bank account. The deposits and withdrawals you made during June show activity over a month. Your balance at the end of June 30 is a snapshot.
-
-The **income statement** and the **statement of cash flows** show activity **over a period of time**. The heading *for the three months ended June 30* tells you that the figures cover April, May, and June.
-
-The **balance sheet** shows the business’s financial position **at a single point in time**. The heading *as of June 30* tells you that the balances apply at the end of that day.
+Read the dates first. *For the three months ended June 30* covers April through June. *As of June 30* tells you what the business owned and owed at the end of that day.
 
 <h3 id="accrual-accounting">When does a business recognize revenue and expenses?</h3>
 
-**All examples in this chapter use accrual accounting.** A business recognizes revenue when it earns it and expenses when it incurs them, even if no cash changes hands at that time. The business may receive or pay cash earlier or later.
+Under **accrual accounting**, record revenue when earned and expenses when incurred. Cash-basis accounting generally follows payment dates. Watch what happens to a single order under accrual accounting.
 
-You may also hear about **cash-basis accounting**, which generally records revenue when customers pay and expenses when the business pays its bills. In other words, the key is **when cash changes hands**.
+- **June 28.** A shop delivers a $1,000 order on credit. June revenue rises by $1,000. At June 30 the outstanding amount is an asset called **accounts receivable**.
+- **July 10.** The customer pays. Cash rises and receivables fall by $1,000. The collection appears in July’s operating cash flow. Recording another sale would count the order twice.
 
-Follow one $1,000 order through all three statements. Suppose a print shop delivers the order in June and the customer pays in July.
-
-- **June 28 · Order delivered.** The shop earns $1,000 and reports it as revenue on the June income statement. The customer still owes the shop $1,000. The June 30 balance sheet shows that amount as an asset called **accounts receivable**.
-- **July 10 · Payment received.** Cash rises by $1,000 and accounts receivable fall by $1,000. The July statement of cash flows includes the customer’s payment under operating activities. The shop already recorded the sale in June.
-
-The same timing issue can arise with expenses. If the shop uses electricity in June and pays the bill in July, the June income statement includes the expense. The June 30 balance sheet shows the unpaid bill in **accounts payable**. The cash payment falls in July.
-
-These examples show why **profit and cash from operations can differ**. In [Section 13.3](#cash-flows), you’ll start with net income and adjust for timing differences and noncash expenses. The result tells you how much cash the business generated or used in its day-to-day operations.
+The same timing applies to expenses. June electricity billed but unpaid at June 30 is a June expense and a liability in **accounts payable**. Paying the bill in July reduces both cash and the liability.
 
 ### How do you read Lakeside Print’s statements?
 
@@ -129,101 +113,35 @@ Read down the June column. First subtract the **cost of goods sold (COGS)** from
 
 ### Which accounts belong in operating expenses?
 
-An **account** groups similar transactions under one name. As you saw in [Section 6.5](chapter-06.html#expense-types), **operating expenses** are the costs of running the business day to day. On this P&L, the shop separates the costs of producing the orders it sold from the costs of selling those orders and running the office.
+Expand **Cost of goods sold** and **Operating expenses**. Each account groups similar transactions. To classify a cost, ask what the shop used it for.
 
-Expand **Cost of goods sold** and **Operating expenses** together. Two questions help you decide where an item belongs.
+- Printing wages and paper for programs sold to customers go into COGS. Unused production paper stays in inventory.
+- Taking orders and printing office invoices support the business. Lakeside records the related wages and supplies as [operating expenses](chapter-06.html#expense-types).
 
-- **What did the employee do?** Wages for printing and binding customer orders go into COGS as those orders are sold. Wages for taking orders and preparing quotes go into operating expenses.
-- **What was the paper used for?** Paper used in graduation programs sold to customers goes into COGS. Paper used to print the shop’s own invoices goes into office supplies expense. Unused paper for customer orders stays in inventory.
-
-Lakeside’s **Operating expenses** line includes office and sales wages, employee benefits for those staff, office rent, utilities, office supplies, software subscriptions, business insurance, repairs and maintenance, advertising, and depreciation. Each account in the expanded list describes what the shop used during the quarter.
-
-The mix of accounts depends on the business. Another company might have delivery expense, sales commissions, or professional fees. It might group several accounts under **selling, general and administrative expenses (SG&A)**. Look at what the business used each item for. A manufacturer, for example, may include depreciation on production equipment in the cost of its goods. Lakeside groups all equipment depreciation under operating expenses in these simplified reports.
+Lakeside also groups equipment depreciation here. Trace that line to the new cutter.
 
 <h3 id="depreciation">How does depreciation affect profit?</h3>
 
-Expand **Operating expenses** on the income statement and find **Depreciation expense**. Why did it rise from $900 in the March quarter to $1,000 in the June quarter?
+The shop records $300 a month in depreciation on existing equipment, or $900 each quarter. On June 1, Lakeside put a $6,000 cutter into service. With zero residual value and a 5-year life, [straight-line depreciation](chapter-06.html#depreciation) spreads $6,000 over 60 months.
 
-**Existing equipment.** The $900 in the March column covers three months of depreciation on the equipment Lakeside already owned. Assume the monthly expense for that equipment stayed the same from January through June.
-
-<div class="statement-math">
-<p><span>Monthly depreciation</span><span>= <math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>900</mn></mrow><mrow><mn>3</mn></mrow></mfrac></math> =&nbsp;<strong>$300</strong></span></p>
-<p><span>April through June</span><span>= $300 · 3 =&nbsp;<strong>$900</strong></span></p>
-</div>
-
-**New paper cutter.** Lakeside put the $6,000 cutter into service on **June 1**. The shop expects to use it for five years and estimates a residual value of $0. As in [Section 6.3](chapter-06.html#depreciation), calculate straight-line depreciation for one year, then divide by 12 to find the expense for one month.
-
-<div class="statement-math">
-<p><span>Annual depreciation</span><span>= <math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>6,000</mn><mo>−</mo><mo>$</mo><mn>0</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math> =&nbsp;<strong>$1,200</strong></span></p>
-<p><span>Monthly depreciation</span><span>= <math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>1,200</mn></mrow><mrow><mn>12</mn></mrow></mfrac></math> =&nbsp;<strong>$100</strong></span></p>
-</div>
-
-The quarter covers April, May, and June. The cutter was in service only in June, so Lakeside records just **one month** of depreciation on it this quarter.
-
-<table>
-<caption style="text-align:left;padding-bottom:.5rem"><strong>Lakeside Print · Depreciation expense for the three months ended June 30, 2026</strong></caption>
-<thead><tr><th scope="col">Equipment</th><th scope="col" style="text-align:right">April</th><th scope="col" style="text-align:right">May</th><th scope="col" style="text-align:right">June</th><th scope="col" style="text-align:right">Quarter total</th></tr></thead>
-<tbody>
-<tr><th scope="row">Existing equipment</th><td style="text-align:right">$300</td><td style="text-align:right">$300</td><td style="text-align:right">$300</td><td style="text-align:right">$900</td></tr>
-<tr><th scope="row">New paper cutter</th><td style="text-align:right">$0</td><td style="text-align:right">$0</td><td style="text-align:right">$100</td><td style="text-align:right">$100</td></tr>
-<tr><th scope="row">Total depreciation</th><td style="text-align:right"><strong>$300</strong></td><td style="text-align:right"><strong>$300</strong></td><td style="text-align:right"><strong>$400</strong></td><td style="text-align:right"><strong>$1,000</strong></td></tr>
-</tbody>
-</table>
-
-Read down the last column to check the amount on the income statement.
-
-<div class="statement-math">
-<p><span>June quarter depreciation</span><span>= $900 on existing equipment + $100 on the cutter<span style="display:block">=&nbsp;<strong>$1,000</strong></span></span></p>
-</div>
-
-The shop included the $1,000 in operating expenses, reducing operating income by $1,000. Recording depreciation required no cash payment. The $6,000 payment for the cutter appears in [Section 13.3](#cash-flows).
+Only June counts toward the cutter’s depreciation this quarter, so the cutter adds **$100**. The expanded expense line should show $900 + $100 = **$1,000**. Keep the $6,000 purchase price in mind for the cash flow statement.
 
 <h3 id="quarterly-interest">Why do interest and income tax appear separately?</h3>
 
-Interest tells you what the shop paid to borrow money. Income tax depends on taxable income. Showing each separately lets you see what the shop earned from operations before considering how it financed the business and how much tax it incurred.
+Interest measures borrowing cost. Separating it from operating expenses lets you see how the shop performed before financing and income tax.
 
-Lakeside owed **$6,000 on January 1** at an **8% annual interest rate**. At the end of each quarter, the shop pays that quarter’s interest plus **$1,000 toward principal**. Why did interest expense fall from $120 to $100 even though the rate stayed the same?
+Lakeside began January owing $6,000 at 8% a year, or 2% each quarter. At each quarter’s end it pays interest and $1,000 of principal.
 
-As in Section 6.4, first find the rate for the period. Each quarter covers three months.
+- **March 31.** Interest = $6,000 · 0.02 = $120. The principal payment leaves $5,000.
+- **June 30.** Interest = $5,000 · 0.02 = $100. The principal payment leaves $4,000.
 
-<div class="statement-math">
-<p><span>Quarterly interest rate</span><span>= 8% · <math displaystyle="true"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>12</mn></mrow></mfrac></math> =&nbsp;<strong>2%</strong></span></p>
-</div>
-
-**January 1 through March 31.** The full $6,000 remains outstanding until the payment on March 31. Calculate interest on that amount, then subtract only the principal portion of the payment from the balance.
-
-<div class="statement-math">
-<p><span>March quarter interest</span><span>= $6,000 · 0.02 =&nbsp;<strong>$120</strong></span></p>
-<p><span>March 31 principal balance</span><span>= $6,000 − $1,000 =&nbsp;<strong>$5,000</strong></span></p>
-</div>
-
-**April 1 through June 30.** The **$5,000** left after the March 31 payment becomes the starting balance on April 1. Lakeside owes interest on that amount until it makes the next payment on June 30.
-
-<div class="statement-math">
-<p><span>June quarter interest</span><span>= $5,000 · 0.02 =&nbsp;<strong>$100</strong></span></p>
-<p><span>June 30 principal balance</span><span>= $5,000 − $1,000 =&nbsp;<strong>$4,000</strong></span></p>
-</div>
-
-**Interest fell by $20 because Lakeside owed $1,000 less for the second quarter.** The $100 interest expense reduces June quarter profit. The $1,000 principal payment reduces the loan balance to $4,000 on the June 30 balance sheet.
+Only the $100 interest reduces June-quarter profit. Subtract it from $3,850 of operating income to get **$3,750 of pretax income** (earnings before taxes, or EBT).
 
 <h3 id="taxable-income"><span id="ebt">How much of Lakeside’s profit is taxable?</span></h3>
 
-**Taxable income** is the amount to which the tax rate applies. To find it, start with **pretax income**, also called **earnings before taxes (EBT)**, and make any adjustments required by tax rules.
+**Taxable income** is pretax income adjusted for tax rules. For example, add back an expense that cannot be deducted. Lakeside needs no adjustments this quarter, so the full $3,750 is taxable.
 
-For example, if the shop deducted an expense that tax rules do not allow, it would add that amount back when calculating taxable income, as you saw in [Section 8.5](chapter-08.html#corporate-tax-return).
-
-For the June quarter, subtract interest expense from operating income. Assume Lakeside needs no tax adjustments.
-
-<div class="statement-math">
-<p><span>Pretax income</span><span>= $3,850 − $100 =&nbsp;<strong>$3,750</strong></span></p>
-<p><span>Taxable income</span><span>= $3,750 + $0 in adjustments =&nbsp;<strong>$3,750</strong></span></p>
-</div>
-
-Because Lakeside needs no adjustments this quarter, its taxable income equals its pretax income. Use **$3,750** to calculate the shop’s federal income tax.
-
-### How much profit remains after tax?
-
-Expand **Income tax expense**. Multiply taxable income by the 21% regular federal rate for a U.S. C corporation from [Section 8.4](chapter-08.html#corporate-income-tax). Assume the shop qualifies for a $37.50 credit for this quarter and consider federal income tax only.
+Expand **Income tax expense**. Apply the assumed 21% federal corporate rate, then subtract the fixed $37.50 credit.
 
 <div class="statement-math">
 <p><span>Federal tax before credits</span><span>= $3,750 · 0.21 =&nbsp;<strong>$787.50</strong></span></p>
@@ -232,7 +150,7 @@ Expand **Income tax expense**. Multiply taxable income by the 21% regular federa
 <p><span>Effective tax rate</span><span>= <math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>750</mn></mrow><mrow><mo>$</mo><mn>3,750</mn></mrow></mfrac></math> =&nbsp;<strong>20%</strong></span></p>
 </div>
 
-The credit explains why the shop’s effective tax rate is below 21%. The quarterly tax expense can differ from the remaining balance due when the company files its annual return.
+The credit lowers the effective rate to 20%.
 
 Follow the steps from net sales to net income in {{figure:profit-steps}}. At which step does the cost of borrowing enter the calculation?
 
@@ -244,48 +162,13 @@ Follow the steps from net sales to net income in {{figure:profit-steps}}. At whi
 
 ### Can depreciation reduce income tax?
 
-Yes. When a business can deduct depreciation, the deduction reduces taxable income. The resulting tax savings are called the **depreciation tax shield**. Tax rules may allow a different amount or timing than the depreciation shown on the income statement.
-
-Assume the full $1,000 of book depreciation is deductible this quarter, the shop has enough taxable income to use the deduction, and the credit stays the same. Compare the tax with and without that deduction.
-
-<div class="statement-math">
-<p><span>Taxable income without the deduction</span><span>= $3,750 + $1,000 =&nbsp;<strong>$4,750</strong></span></p>
-<p><span>Tax without the deduction</span><span>= ($4,750 · 0.21) − $37.50 =&nbsp;<strong>$960</strong></span></p>
-<p><span>Tax with the deduction</span><span>= ($3,750 · 0.21) − $37.50 =&nbsp;<strong>$750</strong></span></p>
-<p><span>Tax savings</span><span>= $960 − $750 =&nbsp;<strong>$210</strong></span></p>
-</div>
-
-Each deductible dollar saved 21 cents in federal income tax in this example. The cutter accounted for just $100 of the deduction, so its share of the tax savings was smaller.
-
-<div class="statement-math">
-<p><span>Tax savings from the cutter</span><span>= $100 · 0.21 =&nbsp;<strong>$21</strong></span></p>
-</div>
+Assume all $1,000 of depreciation is deductible this quarter. At 21%, the deduction saves $210 in tax, the **depreciation tax shield**. The cutter alone saves $100 · 0.21 = **$21**. Why use 21%? Each dollar deducted reduces tax by 21 cents because the credit stays fixed. The 20% effective rate describes the overall tax burden after the credit.
 
 ### Why did higher sales lead to lower profit?
 
-Read across the columns. For each line, subtract the March quarter from the June quarter. Look for the first profit figure that fell.
+Compare June with March. Sales rose $6,000, but COGS rose $5,000. That left only $1,000 of extra gross profit to cover a $2,270 increase in operating expenses.
 
-<div class="statement-math">
-<p><span>Change in net sales</span><span>= $36,000 − $30,000 =&nbsp;<strong>+$6,000</strong></span></p>
-<p><span>Change in COGS</span><span>= $23,000 − $18,000 =&nbsp;<strong>+$5,000</strong></span></p>
-<p><span>Change in gross profit</span><span>= $13,000 − $12,000 =&nbsp;<strong>+$1,000</strong></span></p>
-<p><span>Change in operating expenses</span><span>= $9,150 − $6,880 =&nbsp;<strong>+$2,270</strong></span></p>
-<p><span>Change in operating income</span><span>= $3,850 − $5,120 =&nbsp;<strong>−$1,270</strong></span></p>
-</div>
-
-**Operating income was the first profit figure to fall.** The extra gross profit covered only part of the increase in operating expenses. How much of that drop did lower interest and income tax offset?
-
-<div class="statement-math">
-<p><span>Decrease in interest expense</span><span>= $120 − $100 =&nbsp;<strong>$20</strong></span></p>
-<p><span>Decrease in income tax expense</span><span>= $1,000 − $750 =&nbsp;<strong>$250</strong></span></p>
-<p><span>Change in net income</span><span>= −$1,270 + $20 + $250 =&nbsp;<strong>−$1,000</strong></span></p>
-</div>
-
-The two decreases offset $270 of the decline. Check the result against the bottom line.
-
-<div class="statement-math">
-<p><span>Change in reported net income</span><span>= $3,000 − $4,000 =&nbsp;<strong>−$1,000</strong></span></p>
-</div>
+**Operating income** was the first profit measure to fall. It fell $1,270. Lower interest ($20) and lower tax ($250) softened the decline, so net income fell $1,000, from $4,000 to $3,000.
 
 Expand **Operating expenses**. Which account would you investigate first?
 
@@ -301,20 +184,11 @@ A **balance sheet** reports what a business owns and owes on a specific date. **
 
 ### Where did the funds come from, and how did the shop use them?
 
-Read the balance sheet as two views of the same resources at one point in time. Ask two questions.
-
-- **Uses of funds — Where did the money go?** Look at the assets. Lakeside holds some of its funds in cash and has invested the rest in inventory and equipment.
-- **Sources of funds — Where did the money come from?** Look at liabilities and shareholders’ equity. Lakeside’s only liability is its bank loan. Its shareholders’ equity has two parts.
-  - **Common stock** represents the money shareholders invested in Lakeside.
-  - **Retained earnings (R/E)** are the profits the shop has kept over time after dividends.
-
-Lakeside has issued only common stock. Some companies also issue preferred stock. As you saw in [Section 12.2](chapter-12.html#common-and-preferred-stock), both types give investors an ownership interest. On the company’s balance sheet, both generally appear under shareholders’ equity.
-
-The two sides must add up to the same amount. Write that relationship in words, then use the account names to form the **accounting equation**.
-
-**Uses of funds = Sources of funds**
+A shop can borrow, sell shares or keep profits in the business. Those funds can sit in cash or pay for inventory and equipment. The **balance sheet equation** matches each use of funds with its financing.
 
 **Assets = Liabilities + Shareholders’ equity**
+
+Read the June 30 column below. How much of the shop’s assets did creditors finance?
 
 <section class="scenario" id="scenario-print-equity" aria-labelledby="scenario-print-equity-title">
 <p class="scenario-title" id="scenario-print-equity-title">Scenario · The June 30 balance sheet</p>
@@ -367,61 +241,27 @@ The owner wants to check the June 30 equity figure. What amount do you get using
 
 **Current assets** include cash and resources a business expects to sell, collect or use within one year or its normal operating cycle, whichever is longer. An operating cycle runs from buying materials to collecting cash from customers. Lakeside completes that cycle in less than a year, so use one year as the cutoff.
 
-Expand **Cash** and **Inventory**. The shop will use its paper and ink to fill orders. In the [earlier example](#accrual-accounting), the print shop’s $1,000 receivable was a current asset on June 30 because the shop expected payment in July.
+At June 30 the shop has $6,000 cash and $6,000 inventory, or **$12,000 in current assets**. A customer’s unpaid invoice would also be current if due next month.
 
-<div class="statement-math">
-<p><span>Current assets on June 30</span><span>= $6,000 in cash + $6,000 in inventory =&nbsp;<strong>$12,000</strong></span></p>
-</div>
+**Fixed assets** such as equipment serve the shop for years. **Accumulated depreciation** adds up all the depreciation recorded to date. Subtract it from equipment cost to find **book value**.
 
-**Fixed assets** are physical resources the business uses over several periods, such as machinery, vehicles and buildings. They are a type of **noncurrent asset** often reported as **property, plant and equipment (PP&E)**. Lakeside uses the cutter to fill orders for years. A dealer holding the same cutter for resale would classify it as inventory.
-
-### How much equipment value remains on the books?
-
-Expand **Equipment, net**. The cost lines show what the shop paid. **Accumulated depreciation** includes all depreciation recorded on the equipment still on hand through the balance sheet date. The income statement shows just this quarter’s expense.
-
-<div class="statement-math">
-<p><span>Equipment at cost</span><span>= $15,000 + $6,000 =&nbsp;<strong>$21,000</strong></span></p>
-<p><span>Accumulated depreciation</span><span>= $5,000 + $1,000 =&nbsp;<strong>$6,000</strong></span></p>
-<p><span>Equipment, net</span><span>= $21,000 − $6,000 =&nbsp;<strong>$15,000</strong></span></p>
-<p><span>Total assets</span><span>= $12,000 + $15,000 =&nbsp;<strong>$27,000</strong></span></p>
-</div>
-
-The $15,000 is the equipment’s **book value**. Its resale price could be different. To see why the $6,000 purchase increased book value by only $5,000, compare both dates.
-
-| Equipment | March 31 | Change during the quarter | June 30 |
-|---|---:|---:|---:|
+| Equipment | March 31 | Change | June 30 |
+| --- | ---: | ---: | ---: |
 | Cost | $15,000 | +$6,000 | $21,000 |
 | Accumulated depreciation | $5,000 | +$1,000 | $6,000 |
 | **Book value** | **$10,000** | **+$5,000** | **$15,000** |
 
-The table shows accumulated depreciation as a positive balance. Subtract it from cost in each column. The $1,000 increase includes $900 for the older equipment and $100 for the cutter.
+The cutter cost $6,000, yet total equipment book value rose only $5,000. The difference is the quarter’s depreciation on **all** equipment.
 
 ### When are the liabilities due?
 
-**Current liabilities** are obligations due within one year or the normal operating cycle, whichever is longer. Examples include unpaid supplier bills (accounts payable), wages owed and the portion of a loan due within that period. **Long-term liabilities**, also called **noncurrent liabilities**, are amounts due later, such as the remaining principal on a multiyear loan.
+**Current liabilities** fall due within a year or the normal operating cycle, whichever is longer. Later payments are **long-term liabilities**. For Lakeside, look ahead 4 quarters.
 
-Expand **Loan payable**. Lakeside repays $1,000 of principal at the end of each quarter. At March 31, five payments remained. Only four were due within the following year. At June 30, the shop had made one payment, and all four remaining payments were due within the next year.
-
-<div class="statement-math">
-<p><span>March 31 current portion</span><span>= 4 · $1,000 =&nbsp;<strong>$4,000</strong></span></p>
-<p><span>March 31 long-term portion</span><span>= $5,000 − $4,000 =&nbsp;<strong>$1,000</strong></span></p>
-<p><span>June 30 current portion</span><span>= 4 · $1,000 =&nbsp;<strong>$4,000</strong></span></p>
-<p><span>June 30 long-term portion</span><span>= $4,000 − $4,000 =&nbsp;<strong>$0</strong></span></p>
-</div>
-
-The current portion stayed at $4,000. As the shop paid the June installment, the final installment due June 30, 2027, came within the one-year cutoff.
+On March 31, $4,000 of the $5,000 loan was current. The final $1,000 was due June 30 of the following year. After the June payment, all 4 remaining installments fall within a year. The long-term portion disappears even though Lakeside still owes $4,000.
 
 ### How can you check shareholders’ equity?
 
-The loan is the shop’s only liability. Rearrange the accounting equation to find the shareholders’ claim on the assets after subtracting all liabilities.
-
-<div class="statement-math">
-<p><span>Shareholders’ equity</span><span>= Total assets − Total liabilities</span></p>
-<p><span>June 30 equity</span><span>= $27,000 − $4,000 =&nbsp;<strong>$23,000</strong></span></p>
-<p><span>Sources of funds</span><span>= $4,000 + $23,000 =&nbsp;<strong>$27,000</strong></span></p>
-</div>
-
-The $27,000 in financing matches the $27,000 in assets. Only $6,000 of those assets is cash.
+The shop has $12,000 in current assets and $15,000 in equipment. Subtract $4,000 of liabilities from $27,000 of assets to get **$23,000 in shareholders’ equity**.
 
 Read {{figure:funding-sources}} from left to right. The shop has $27,000 in assets. The bank’s loan accounts for $4,000 of the financing. How much of the remaining $23,000 did shareholders invest, and how much came from profits the shop kept?
 
@@ -433,18 +273,15 @@ Read {{figure:funding-sources}} from left to right. The shop has $27,000 in asse
 
 <h3 id="retained-earnings">Where did the quarter’s profit go?</h3>
 
-Expand **Total shareholders’ equity** on the balance sheet. Common stock stayed at **$12,000** because the shareholders made no additional investment. Retained earnings rose from **$8,000** on March 31 to **$11,000** on June 30. What explains the increase?
+**Common stock** records the shareholders’ investment here. **Retained earnings** track profits kept in the business after dividends, the amounts distributed to shareholders.
 
-Start with the March 31 balance. Add the **$3,000 in net income** from the June quarter’s income statement and subtract any dividends. Lakeside paid no dividends, so it kept the entire quarter’s profit.
+Lakeside paid no dividends. Add June-quarter net income to the opening balance.
 
-<div class="statement-math">
-<p><span>Ending R/E</span><span>= Beginning R/E + Net income − Dividends</span></p>
-<p><span>June 30 retained earnings</span><span>= $8,000 + $3,000 − $0 =&nbsp;<strong>$11,000</strong></span></p>
-<p><span>Lakeside’s shareholders’ equity</span><span>= Common stock + Retained earnings</span></p>
-<p><span>Total shareholders’ equity</span><span>= $12,000 + $11,000 =&nbsp;<strong>$23,000</strong></span></p>
-</div>
+Retained earnings = $8,000 + $3,000 − $0 = **$11,000**
 
-Does $11,000 in retained earnings mean the shop has $11,000 in cash? **No.** The shop may have already used cash to buy equipment or repay debt. Its checking account holds $5,800, with another $200 in cash on hand.
+Equity = $12,000 of common stock + $11,000 of retained earnings = **$23,000**
+
+The shop can spend cash on equipment and still report those retained earnings.
 
 Equity rose by the full amount of net income, yet cash fell. The statement of cash flows explains the difference.
 
@@ -454,31 +291,11 @@ The **statement of cash flows** explains why the cash balance changed during a p
 
 ### What do the beginning and ending balances tell you?
 
-Compare the **beginning cash balance** with the **ending cash balance**. The beginning balance is your starting point, so always subtract it from the ending balance.
+Subtract beginning cash from ending cash. March ended at $9,000, up $3,900 from $5,100. That $9,000 becomes the next quarter’s opening balance.
 
-**Net change in cash = Ending cash − Beginning cash**
+June-quarter change = $6,000 − $9,000 = **−$3,000**
 
-- If **beginning cash is greater than ending cash**, cash decreased. The net change is negative.
-- If **beginning cash is less than ending cash**, cash increased. The net change is positive.
-- If **the two balances are equal**, the net change is zero. Money may still have moved in and out.
-
-Read each row from left to right. Predict the direction first, then check the sign of the difference.
-
-<table>
-<caption style="text-align:left;padding-bottom:.5rem"><strong>Lakeside Print · Change in cash by quarter</strong></caption>
-<thead><tr><th scope="col">Quarter ended</th><th scope="col" style="text-align:right">Beginning cash</th><th scope="col" style="text-align:right">Ending cash</th><th scope="col" style="text-align:right">Net change</th></tr></thead>
-<tbody>
-<tr><th scope="row">March 31</th><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$5,100</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$9,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">+$3,900</td></tr>
-<tr><th scope="row">June 30</th><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$9,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$6,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">−$3,000</td></tr>
-</tbody>
-</table>
-
-<div class="statement-math">
-<p><span>March quarter</span><span>= $9,000 − $5,100 =&nbsp;<strong>+$3,900</strong></span></p>
-<p><span>June quarter</span><span>= $6,000 − $9,000 =&nbsp;<strong>−$3,000</strong></span></p>
-</div>
-
-March’s ending cash becomes the next quarter’s beginning cash. In June, the shop still had **$6,000 in cash**. The minus sign belongs to the **change** in cash. It tells you the shop finished with $3,000 less than it started with.
+The shop earned $3,000 while cash fell $3,000. Which transactions explain the difference?
 
 ### Which activities increase or decrease cash?
 
@@ -493,11 +310,7 @@ The opening and closing balances tell you **what changed**. The three sections e
 </tbody>
 </table>
 
-On the statement, **provided by** means the activity increased cash. **Used in** means it decreased cash. A zero total means cash inflows and outflows in that section had no net effect.
-
-**This chapter uses the indirect method to find cash from operating activities.** Most publicly traded U.S. companies use this method. Start with net income from the income statement. Adjust for noncash expenses and for differences between when the business recorded revenue or expenses and when cash changed hands.
-
-You may also see the **direct method**, which lists operating cash receipts and payments by category. Both methods give the same net cash flow from operations.
+**Provided by** means a net cash inflow and **used in** means a net outflow. Expand operations below. The **indirect method** starts with net income and adjusts it to find cash from operations. The direct method lists receipts and payments separately.
 
 <section class="scenario" id="scenario-print-cash" aria-labelledby="scenario-print-cash-title">
 <p class="scenario-title" id="scenario-print-cash-title">Scenario · A new paper cutter</p>
@@ -544,20 +357,11 @@ In June, Lakeside Print paid cash for the paper cutter and made a payment on its
 
 ### Why add depreciation back to net income?
 
-Expand **Net cash provided by operating activities**. Find the $3,000 in net income for the June quarter. Lakeside already deducted $1,000 of depreciation in arriving at that profit.
+Depreciation reduced June-quarter profit by $1,000. The shop paid for the cutter as an investing activity, so remove the expense’s effect when calculating operating cash flow.
 
-Think about the paper cutter. Lakeside paid $6,000 to the seller on June 1. The entire payment appears under **investing activities**. When the shop recorded $100 of depreciation for June, it assigned part of the cutter’s cost to that month. Did the shop send the seller another $100? **No cash changed hands when the shop recorded depreciation.**
+Cash from operations = $3,000 + $1,000 = **$4,000**
 
-The same reasoning applies to the $900 of depreciation on the other equipment. Leaving both amounts deducted would understate operating cash flow by $1,000. Adding them back reverses the noncash expense already included in net income.
-
-<div class="statement-math">
-<p><span>Depreciation to add back</span><span>= $100 + $900 =&nbsp;<strong>$1,000</strong></span></p>
-<p><span>Cash from operations</span><span>= $3,000 + $1,000 + $0 =&nbsp;<strong>$4,000</strong></span></p>
-</div>
-
-The $0 represents other operating adjustments. Lakeside collected all its sales, paid its bills and kept total inventory unchanged. **The add-back creates no new cash.** It also leaves the tax savings from Section 13.1 in place.
-
-Follow the arrow in {{figure:depreciation-bridge}}. Why did operations generate $1,000 more cash than the shop reported in profit?
+The add-back in {{figure:depreciation-bridge}} creates no cash. It leaves the tax saving in place. Other operating adjustments are zero because Lakeside collected its sales, paid its bills and kept inventory unchanged.
 
 <!-- figure: depreciation-bridge | Depreciation reduced profit by $1,000 without a cash payment. All other operating adjustments were zero this quarter. -->
 
@@ -567,31 +371,9 @@ Follow the arrow in {{figure:depreciation-bridge}}. Why did operations generate 
 
 ### How do the three sections explain the change in cash?
 
-Start with $9,000 and apply one section at a time. Compare **cash before** and **cash after** each step. The difference is that section’s net cash flow. Each row’s ending amount becomes the next row’s starting amount.
+Start at $9,000. Operations added $4,000, the cutter used $6,000 and loan principal used $1,000.
 
-<table>
-<caption style="text-align:left;padding-bottom:.5rem"><strong>Lakeside Print · June quarter, one section at a time</strong></caption>
-<thead><tr><th scope="col">Activity</th><th scope="col" style="text-align:right">Cash before</th><th scope="col" style="text-align:right">Cash after</th><th scope="col" style="text-align:right">After − before</th></tr></thead>
-<tbody>
-<tr><th scope="row">Operating</th><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$9,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$13,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">+$4,000</td></tr>
-<tr><th scope="row">Investing</th><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$13,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$7,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">−$6,000</td></tr>
-<tr><th scope="row">Financing</th><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$7,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">$6,000</td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums">−$1,000</td></tr>
-<tr><th scope="row">Full quarter</th><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><strong>$9,000</strong></td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><strong>$6,000</strong></td><td style="text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums"><strong>−$3,000</strong></td></tr>
-</tbody>
-</table>
-
-The $13,000 and $7,000 are running totals for this illustration. The shop received and paid cash throughout the quarter, so these intermediate figures need not match the bank balance on any particular day.
-
-- **Operating** increased cash because customers paid more than the shop spent on operations.
-- **Investing** decreased cash because the shop paid for the cutter.
-- **Financing** decreased cash because the shop repaid principal. Operating payments already include the interest.
-
-Check the result in two ways. The sum of the three sections should equal the change between the actual beginning and ending cash balances.
-
-<div class="statement-math">
-<p><span>Sum of the three sections</span><span>= +$4,000 − $6,000 − $1,000 =&nbsp;<strong>−$3,000</strong></span></p>
-<p><span>Ending cash less beginning cash</span><span>= $6,000 − $9,000 =&nbsp;<strong>−$3,000</strong></span></p>
-</div>
+Ending cash = $9,000 + $4,000 − $6,000 − $1,000 = **$6,000**
 
 In {{figure:cash-waterfall}}, the first and last bars show cash balances. The middle bars start where the previous step ended. Follow the inflows and outflows, then switch quarters. Which purchase explains most of the difference between the two quarters’ cash flows?
 
@@ -609,22 +391,11 @@ In {{figure:cash-waterfall}}, the first and last bars show cash balances. The mi
 
 ### Does a decrease in another account always mean cash decreased?
 
-First identify the account you are comparing. **Ending balance minus beginning balance tells you the change in that account.** To find the effect on cash, ask who paid whom.
+Ask what caused the balance to fall. Collecting $500 from customers reduces receivables and increases cash. Paying $1,000 of principal reduces both debt and cash.
 
-Suppose a customer owes a shop $1,200 and pays $500 on an old invoice. With no other transactions, the shop’s accounts receivable fall while its cash rises.
+### What if operating balances change?
 
-<div class="statement-math">
-<p><span>Change in accounts receivable</span><span>= $700 − $1,200 =&nbsp;<strong>−$500</strong></span></p>
-<p><span>Change in cash</span><span>= $500 received − $0 paid =&nbsp;<strong>+$500</strong></span></p>
-</div>
-
-Now compare that with Lakeside’s loan. The balance fell from $5,000 to $4,000 because the shop paid the bank. In this case, both the debt and cash decreased by $1,000 as a result of the principal payment.
-
-### What if the other operating adjustments are not zero?
-
-Return to the [$1,000 order](#accrual-accounting) delivered in June and paid in July. In June the sale increased revenue, but the shop collected nothing on that invoice. Subtract the increase in receivables when converting June profit to cash from operations. In July the customer paid for a sale already recorded. Add the decrease in receivables to July profit.
-
-Use the table to adjust **net income** under the indirect method. For each account, compare the ending balance with the beginning balance and use the size of the change. “Add” and “Subtract” tell you how to adjust profit. They do not tell you whether the shop’s total cash rose or fell.
+Return to the [$1,000 order](#accrual-accounting). Uncollected sales raise profit before cash arrives. The indirect method adjusts for that timing. Apply these changes to net income after adding back depreciation.
 
 | Operating account | Balance increases | Balance decreases |
 |---|:---:|:---:|
@@ -632,24 +403,13 @@ Use the table to adjust **net income** under the indirect method. For each accou
 | Inventory | Subtract | Add |
 | Accounts payable to suppliers | Add | Subtract |
 
-**Why do inventory and accounts payable work in opposite directions?** Suppose another shop buys $600 of paper on credit in June. All the paper is still on hand at month-end. The shop owes its supplier $600 and will pay in July.
+Buying inventory for cash uses funds before the goods are sold. Buying on credit also raises accounts payable, offsetting the inventory adjustment until the supplier is paid.
 
-<div class="statement-math">
-<p><span>Increase in inventory</span><span>Subtract <strong>$600</strong> for paper acquired but still on hand.</span></p>
-<p><span>Increase in accounts payable</span><span>Add <strong>$600</strong> because the supplier has not been paid.</span></p>
-<p><span>June cash effect</span><span>= −$600 + $600 =&nbsp;<strong>$0</strong></span></p>
-</div>
+Suppose Lakeside ended June with $1,000 of sales still unpaid, up from zero. All other operating figures stay the same.
 
-In July the shop pays the supplier. If the paper is still on hand, only accounts payable changes among the three accounts above. Subtract the $600 decrease in payables. That is when the cash leaves the shop.
+Cash from operations = $3,000 + $1,000 − $1,000 = **$3,000**
 
-**Try one change to Lakeside’s figures.** Suppose customers still owed $1,000 of the June quarter’s sales on June 30. They owed nothing on March 31. Keep all other figures affecting profit and operating payments the same.
-
-<div class="statement-math">
-<p><span>Increase in receivables</span><span>= $1,000 − $0 =&nbsp;<strong>$1,000</strong></span></p>
-<p><span>Cash from operations</span><span>= $3,000 + $1,000 − $1,000 =&nbsp;<strong>$3,000</strong></span></p>
-</div>
-
-Profit stays at $3,000. Collecting $1,000 less reduces cash from operations by $1,000. The depreciation add-back alone would have missed that difference.
+Profit stays at $3,000. Collecting $1,000 less reduces operating cash flow by $1,000.
 
 ### Do the two reports agree?
 

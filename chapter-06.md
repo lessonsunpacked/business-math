@@ -7,7 +7,7 @@ An **expense** is the cost of resources used during a period. Lakeview’s rent 
 ## What you will learn
 
 - Estimate a period’s total expense from fixed amounts and charges that depend on activity.
-- Assign an insurance premium to the months it covers.
+- Calculate annual insurance premiums and assign the cost to the months covered.
 - Distinguish current assets from fixed assets and use a timeline to track the amount a business reports for its equipment.
 - Use salvage value and useful life to calculate straight-line depreciation, then compare the result with two other methods.
 - Find monthly interest expense from a lender’s fixed total charge.
@@ -58,16 +58,106 @@ Lakeview records 480 deliveries as expected and pays the $680 software bill and 
 
 ## 6.2 Prepaid Expenses
 
-A single payment can buy several months of service. To prepare a monthly report, follow the dates of the service as well as the date on the receipt.
+Lakeview made one payment for 3 policies on January 1. How much protection did it buy, and how much of the bill belongs in January’s expenses?
+
+An insurance **policy** describes the losses it covers, the dates of coverage (the **term**) and the most the insurer will pay for a covered loss (the **limit**). A **premium** is the price of coverage. A **deductible** is the portion of a covered loss the policyholder pays when it applies. Leave it out of the premium calculation.
+
+Lakeview’s policy summary covers January 1 through December 31. The rates are illustrative.
+
+| Coverage | Pricing basis | Annual quote |
+| --- | --- | --- |
+| Key person life | $120,000 benefit | $3 per $1,000 |
+| Fire | $90,000 equipment limit | $0.60 per $100 |
+| Auto | $1,000 base premium | 10% discount |
+
+### Key person life insurance
+
+<section class="scenario" id="scenario-key-life" aria-labelledby="scenario-key-life-title">
+<p class="scenario-title" id="scenario-key-life-title">Scenario · Protecting the business</p>
+<p>Lakeview depends on its lead operator. If the operator dies during the term, Lakeview, the beneficiary, receives the death benefit. What will this coverage cost?</p>
+</section>
+
+<!-- problem-solving: key-life -->
+
+<ol>
+<li><strong>Define.</strong>
+<p>Benefit B = $120,000</p>
+<p>Unit size U = $1,000</p>
+<p>Annual rate R = $3 per unit</p>
+<p class="variable-definitions step-result">Let <var>P</var> be the annual premium in dollars.</p></li>
+<li><strong>Model.</strong>
+<p>Price each unit of coverage.</p>
+<p class="step-result">P = <math displaystyle="true"><mfrac><mtext>B</mtext><mtext>U</mtext></mfrac></math> · R</p></li>
+<li><strong>Solve.</strong>
+<p>P = <math displaystyle="true"><mfrac><mtext>120,000</mtext><mtext>1,000</mtext></mfrac></math> · 3</p>
+<p class="step-result">P = $360</p></li>
+<li><strong>Interpret.</strong>
+<ul><li class="step-result">Lakeview pays $360 for a year of life coverage.</li></ul></li>
+</ol>
+
+### Fire insurance
+
+<section class="scenario" id="scenario-equipment-fire" aria-labelledby="scenario-equipment-fire-title">
+<p class="scenario-title" id="scenario-equipment-fire-title">Scenario · Protecting the printing equipment</p>
+<p>The fire policy covers fire damage to the equipment. How does the smaller pricing unit change the calculation?</p>
+</section>
+
+<!-- problem-solving: equipment-fire -->
+
+<ol>
+<li><strong>Define.</strong>
+<p>Equipment limit L = $90,000</p>
+<p>Unit size U = $100</p>
+<p>Annual rate R = $0.60 per unit</p>
+<p class="variable-definitions step-result">Let <var>P</var> be the annual premium in dollars.</p></li>
+<li><strong>Model.</strong>
+<p>Count the units using the fire policy’s unit size.</p>
+<p class="step-result">P = <math displaystyle="true"><mfrac><mtext>L</mtext><mtext>U</mtext></mfrac></math> · R</p></li>
+<li><strong>Solve.</strong>
+<p>P = <math displaystyle="true"><mfrac><mtext>90,000</mtext><mtext>100</mtext></mfrac></math> · 0.60</p>
+<p class="step-result">P = $540</p></li>
+<li><strong>Interpret.</strong>
+<ul><li class="step-result">The annual premium covers 900 units at $0.60 each. Using the life policy’s unit size would give only 90 units.</li></ul></li>
+</ol>
+
+### Auto insurance
+
+<section class="scenario" id="scenario-van-auto" aria-labelledby="scenario-van-auto-title">
+<p class="scenario-title" id="scenario-van-auto-title">Scenario · Insuring the delivery van</p>
+<p>Liability coverage pays for covered harm the driver causes to others. Collision coverage applies to damage to the van in a crash. The insurer offers a safe-driving discount on the entire base premium. What will Lakeview pay?</p>
+</section>
+
+<!-- problem-solving: van-auto -->
+
+<ol>
+<li><strong>Define.</strong>
+<p>Base annual premium B = $1,000</p>
+<p>Discount rate d = 0.10</p>
+<p class="variable-definitions step-result">Let <var>P</var> be the annual premium in dollars.</p></li>
+<li><strong>Model.</strong>
+<p>Multiply the base premium by the share still due.</p>
+<p class="step-result">P = B · (1 − d)</p></li>
+<li><strong>Solve.</strong>
+<p>P = 1,000 · (1 − 0.10)</p>
+<p class="step-result">P = $900</p></li>
+<li><strong>Interpret.</strong>
+<ul><li class="step-result">The discount saves Lakeview $100. A collision deductible would matter if the business filed a covered collision claim.</li></ul></li>
+</ol>
+
+### From annual premiums to monthly expense
+
+Add the 3 premiums to check the January 1 payment. Use that total in the [Chapter 6 workbook](#chapter-workbook), cell C15 on **Textbook Scenarios**.
+
+$360 + $540 + $900 = **$1,800**
 
 <section class="scenario" id="scenario-gallery-insurance" aria-labelledby="scenario-gallery-insurance-title">
 <p class="scenario-title" id="scenario-gallery-insurance-title">Scenario · Lakeview’s annual insurance premium</p>
 
-Lakeview’s next record is the $1,800 it paid on January 1 for insurance covering January 1 through December 31. Coverage is spread evenly across the twelve months. What insurance expense belongs to January, and how much of the payment still covers future months at January 31?
+Lakeview’s payment covers January 1 through December 31 evenly. What insurance expense belongs to January, and how much still covers future months at January 31?
 
 </section>
 
-A **premium** is the price of insurance coverage. The portion paid for coverage still to come is **prepaid insurance**. Future coverage is an **asset**, something the business controls that provides a future benefit. Coverage to be used within the next year is a **current asset**, as are supplies Lakeview expects to use during that time. Paper on the shelf is supplies on hand. Paper used to print customer orders becomes supplies expense. Think of this premium as buying twelve equal months of coverage. After January, one month has been used and eleven remain. The receipt and the expense report can therefore show different dollar amounts for January.
+The portion paid for future coverage is **prepaid insurance**. That coverage is an **asset**, a resource the business controls that provides a future benefit. Coverage to be used within the next year is a **current asset**, just like supplies Lakeview expects to use during that time. Paper on the shelf is supplies on hand. Paper used for office copies becomes supplies expense. How many months of coverage remain after January?
 
 <!-- figure: coverage-months | The January payment buys the entire strip. At January 31, one month of coverage has been used and eleven remain. -->
 

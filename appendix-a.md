@@ -553,6 +553,8 @@ Compare your reasoning with the steps below. If you used a different method, che
 <li><strong class="exercise-number">5-3.</strong> Both fit. The shorter loan saves $115,838 − $51,894.80 = $63,943.20.</li>
 </ol>
 
+**Optional extension.** With i = <math displaystyle="true"><mfrac><mtext>0.0799</mtext><mtext>12</mtext></mfrac></math>, the 36 payments on $42,500 rise to $1,331.60 each. Using the full annuity factor from Section 11.4, financing costs $3,500 + $1,331.60 · A ≈ $47,271.05 today. Leasing then buying still costs $43,868.48, so the saving grows to **$3,402.57**. Only the loan payments increased. Both the lease terms and the discount rate stayed fixed. [Return to the SUV extension](chapter-11.html#vehicle-review)
+
 [Return to Scenario 5](chapter-11.html#scenario-5)
 
 [Return to Chapter 11 Review Exercises](chapter-11.html#review-exercises)

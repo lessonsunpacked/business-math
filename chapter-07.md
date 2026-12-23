@@ -152,7 +152,13 @@ Read the two bars in {{figure:poster-discount}} like two lines on a receipt. Onl
 
 <!-- /figure -->
 
-The poster offer tells the cashier what to charge one customer. To decide whether the offer works for the business, the owner also needs to think about how many items customers will buy.
+**What does the customer pay at the register?** Suppose the shop collects 8.25% sales tax on the discounted subtotal. Round a half cent up to the next cent.
+
+Sales tax = $34 · 0.0825 = $2.805 ≈ **$2.81**
+
+Receipt total = $34 + $2.81 = **$36.81**
+
+The shop collects $2.81 for the taxing authority. Only $34 counts as sales revenue. To judge the promotion, the owner also needs to know how many items customers will buy.
 
 ## 7.4 Sales Volume for a Promotion
 

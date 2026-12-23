@@ -13,9 +13,7 @@ A business can collect the same amount from customers on two Saturdays and earn 
 
 ## Before you begin
 
-Chapter 4 assigned inventory costs to goods sold and goods still on the shelf. Chapter 6 matched operating expenses to a period, and Chapter 7 connected prices to revenue. Use records from the **same period** when you bring those figures together.
-
-Begin with the goods themselves. Before asking whether the store earned enough to pay the rent or the staff, the owner needs to know how much of the sales revenue is left after covering the goods customers kept.
+Match inventory costs from Chapter 4, operating expenses from Chapter 6 and sales revenue from Chapter 7 to the **same period**. Start with the goods customers kept. How much of the sales revenue remains to cover rent, wages and other expenses?
 
 <p id="chapter-workbook"><a href="assets/data/Ch08-Workbook.xlsx" download="Ch08-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 8 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
@@ -559,7 +557,7 @@ Let <var>n</var> be May profit after the estimated tax, in dollars.</p></li>
 
 The music shop’s [May tax estimate](#calculating-after-tax-profit) was $315. On **Form 1120, U.S. Corporation Income Tax Return**, the shop compares its tax for the full year with the estimated payments it actually sent to the IRS.
 
-Start with **pretax book profit**, the profit in the company’s accounting records before income tax. Tax rules determine which expenses the company can deduct on its return. If an expense reduced book profit but is entirely nondeductible for federal income tax, add it back to find taxable income. Apply the federal corporate rate of **21%** to taxable income. Apply any credits, then subtract estimated tax payments. A positive difference is the **balance due**. If payments exceed the tax, the excess is an **overpayment**. This example assumes no credits or other taxes.
+**Pretax book profit** is the profit in the accounting records before income tax. Add back any expense the books deducted that tax rules disallow in full. Apply the 21% corporate rate to taxable income, then subtract credits and estimated payments. A positive result is the **balance due**. Excess payments create an **overpayment**. Assume no credits or other taxes here.
 
 <section class="scenario" id="scenario-annual-corporate-tax" aria-labelledby="scenario-annual-corporate-tax-title">
 <p class="scenario-title" id="scenario-annual-corporate-tax-title">Scenario · The music shop files its annual return</p>

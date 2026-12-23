@@ -10,9 +10,10 @@
 <li>Find the down payment, cash needed at closing, and mortgage principal for a home purchase.</li>
 <li>Calculate the principal-and-interest payment on a fixed-rate, fully amortizing loan.</li>
 <li>Read a short amortization schedule and compare a lower monthly payment with total interest over the term.</li>
+<li>Budget for taxes and insurance and compare financing with leasing followed by a buyout.</li>
 </ul>
 <h2>Before you begin</h2>
-<p>Chapter 10 valued a stream of equal month-end payments. For a loan, the borrower receives money today and makes the payments later. A home mortgage and a loan for business equipment can use the same mathematics. The starting loan has a fixed rate, monthly interest and regular month-end payments. Hands-On Practice then changes the payment timing or adds extra principal. In the home purchase example, the buyer pays closing costs out of pocket. The mortgage payment calculated here covers principal and interest. Property taxes, insurance, and other housing costs require separate budget entries.</p>
+<p>Chapter 10 valued equal month-end payments. Here the borrower receives money today and pays it back in installments. First separate a homebuyer’s closing costs and monthly housing budget from the mortgage itself. Then use the same payment formula to compare two ways of acquiring a vehicle. In Hands-On Practice, return to the homebuyer to compare loan terms.</p>
 <p id="chapter-workbook"><a href="assets/data/Ch11-Workbook.xlsx" download="Ch11-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 11 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 <h2>11.1 Cash at Closing and the Loan Amount</h2>
@@ -76,12 +77,50 @@ Let <var>P</var> be the original loan principal, in dollars.</p></li>
 <ul><li class="step-result">Budget $1,423.93 per month for principal and interest on the 30-year offer. With 5% down on a conventional mortgage, the lender may also require private mortgage insurance (PMI). Budget separately for any PMI premium.</li></ul></li>
 </ol></section>
 
-<p><strong>How much should the buyer budget each month?</strong> Suppose this home has an annual property tax bill of $4,800 and the homeowners association (HOA) charges $175 per month. Start by converting the annual tax to a monthly amount, then add the costs that are already monthly.</p>
-<p>Monthly property tax = <math displaystyle="true"><mfrac><mrow><mo>$</mo><mn>4,800</mn></mrow><mrow><mn>12</mn></mrow></mfrac></math> = $400</p>
-<p>Principal, interest, and property tax = $1,423.93 + $400 = $1,823.93</p>
-<p>Monthly subtotal including HOA dues = $1,823.93 + $175 = <strong>$1,998.93</strong></p>
-
-<p>The buyer still needs to budget for homeowners insurance and any PMI. If the lender collects property tax through escrow, the $400 is already included in the amount sent to the lender. If the buyer pays the tax directly, set that money aside each month. The $175 goes to the HOA. Only the $1,423.93 principal-and-interest payment enters the loan schedule below.</p>
+<h3>From the mortgage payment to the monthly budget</h3>
+<p>Suppose the local assessor values this home for tax purposes at 40% of its price. An exemption reduces the assessed value by $4,000. The rates are hypothetical.</p>
+<p>Assessed value = $250,000 · 0.40 = $100,000</p>
+<p>Taxable value = $100,000 − $4,000 = $96,000</p>
+<p>Annual property tax = $96,000 · 0.05 = $4,800</p>
+<p>Monthly tax allowance = <math displaystyle="true"><mfrac><mtext>$4,800</mtext><mtext>12</mtext></mfrac></math> = $400</p>
+<p><strong>Homeowners insurance</strong> protects the owner against covered losses such as fire. As in Section 6.2, spread the $1,200 annual premium over 12 months to budget $100 a month. <strong>Private mortgage insurance (PMI)</strong> protects the lender against loss if the borrower defaults. Assume the lender requires $75 a month. <strong>Title insurance</strong> covers certain defects in ownership rights and is paid at closing here.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Monthly budget</th>
+<th align="right">Amount</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Principal and interest</td>
+<td align="right">$1,423.93</td>
+</tr>
+<tr>
+<td>Property tax</td>
+<td align="right">$400.00</td>
+</tr>
+<tr>
+<td>Homeowners association (HOA) dues</td>
+<td align="right">$175.00</td>
+</tr>
+<tr>
+<td>Subtotal</td>
+<td align="right">$1,998.93</td>
+</tr>
+<tr>
+<td>Homeowners insurance</td>
+<td align="right">$100.00</td>
+</tr>
+<tr>
+<td>PMI</td>
+<td align="right">$75.00</td>
+</tr>
+<tr>
+<td><strong>Total for these items</strong></td>
+<td align="right"><strong>$2,173.93</strong></td>
+</tr>
+</tbody></table></div>
+<p>If the lender collects taxes and homeowners insurance through an <strong>escrow account</strong>, it sets that money aside to pay the bills. Count those amounts once. Pay the HOA separately. Only the $1,423.93 of principal and interest enters the loan schedule.</p>
 <h2>11.3 The Amortization Schedule</h2>
 <p>The $1,423.93 from Section 11.2 is the monthly payment toward principal and interest. How much less will the buyer owe after making that payment? An <strong>amortization schedule</strong> tracks the loan balance one payment at a time. Interest is calculated on the balance owed at the start of the month. The rest of the payment reduces principal. Carry the closing balance into the next row.</p>
 <section class="scenario" id="scenario-first-mortgage-payment" aria-labelledby="scenario-first-mortgage-payment-title">
@@ -189,8 +228,99 @@ Let <var>E</var> be the closing balance, in dollars.</p></li>
 
 
 <p>The interest line falls because each month’s 0.5% rate applies to a smaller opening balance. With the regular payment fixed at $1,423.93, every dollar less in interest leaves another dollar to repay principal. In <strong>Month 223</strong>, principal first exceeds interest. In that payment, <strong>$715.43</strong> reduces the debt and <strong>$708.50</strong> pays interest.</p>
+<h2 id="buy-lease">11.4 Buying vs. Leasing a Vehicle</h2>
+
+<p>The mortgage schedule shows when the borrower makes the last payment and owns the home debt-free. Now consider a vehicle. If a lease has a lower monthly payment than a loan, what will you own after that last payment?</p>
+<p>A business needs a $46,000 SUV for 5 years and wants to own it outright after 3. With excellent credit, the owner can finance the purchase at 3.99% APR or lease the SUV and exercise a $27,000 purchase option. These are illustrative offers.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Dealer quote</th>
+<th align="right">Finance</th>
+<th align="right">Lease, then buy</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Upfront amount before installments</td>
+<td align="right">$3,500</td>
+<td align="right">$3,500</td>
+</tr>
+<tr>
+<td>36 monthly payments</td>
+<td align="right">$1,254.58</td>
+<td align="right">$539</td>
+</tr>
+<tr>
+<td>Cash needed at signing</td>
+<td align="right">$3,500</td>
+<td align="right">$4,039</td>
+</tr>
+</tbody></table></div>
+<p>Read each row across the timeline. The first $539 is part of the $4,039 due at signing.</p>
+<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Month 0</th>
+<th>Months 1–35</th>
+<th>Month 36</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Finance</td>
+<td>Down payment</td>
+<td>35 installments</td>
+<td>Installment 36</td>
+</tr>
+<tr>
+<td>Lease, then buy</td>
+<td>Upfront amount + payment 1</td>
+<td>Payments 2–36</td>
+<td>$27,000 cash buyout</td>
+</tr>
+</tbody></table></div>
+<p>The lease allows the business to buy the SUV at the end. Returning it would leave the business without the vehicle it needs. Both paths here lead to the same vehicle, mileage, condition and expected sale proceeds in month 60. Those proceeds and identical running costs cancel in the comparison. Ignore taxes and fees.</p>
+<p><strong>Which rate belongs where?</strong> Use the loan APR to find the installment in this fee-free example. Assume the business could invest unused funds at 6% per year compounded monthly. That assumed return represents the earnings the business gives up by paying sooner. Use it as the discount rate for both offers.</p>
+<section class="scenario" id="scenario-vehicle" aria-labelledby="scenario-vehicle-title">
+<p class="scenario-title" id="scenario-vehicle-title">Scenario · Two ways to own the same SUV</p>
+<p>Which path costs less in today’s dollars? How much cash must the owner have at signing and at the end of month 36?</p>
+</section>
+
+<section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
+<li><strong>Define.</strong>
+<p>Amount financed P = $46,000 − $3,500 = $42,500</p>
+<p>Monthly loan rate i = <math displaystyle="true"><mfrac><mtext>0.0399</mtext><mtext>12</mtext></mfrac></math> = 0.003325</p>
+<p>Monthly discount rate r = <math displaystyle="true"><mfrac><mtext>0.06</mtext><mtext>12</mtext></mfrac></math> = 0.005</p>
+<p>Number of payments n = 36</p>
+<p>Upfront amount D = $3,500</p>
+<p>Lease payment L = $539</p>
+<p>Buyout B = $27,000</p>
+<p class="variable-definitions step-result">Let <var>M</var> be the monthly loan payment in dollars.<br>Let <var>A</var> be the present value of $1 paid at each month-end for 36 months.<br>Let <var>F</var> be the present cost of financing in dollars.<br>Let <var>C</var> be the present cost of leasing and buying in dollars.</p></li>
+<li><strong>Model.</strong>
+<p>Use the mortgage payment formula for the installment.</p>
+<p>M = <math displaystyle="true"><mfrac><mtext>P · i</mtext><mtext>1 − (1 + i)⁻ⁿ</mtext></mfrac></math></p>
+<p>Value the month-end payments as an ordinary annuity.</p>
+<p>A = <math displaystyle="true"><mfrac><mtext>1 − (1 + r)⁻ⁿ</mtext><mtext>r</mtext></mfrac></math></p>
+<p>F = D + M · A</p>
+<p>Each lease payment comes 1 month earlier, forming an annuity due. Multiply by (1 + r), then add the separately discounted lump sum from Chapter 9.</p>
+<p class="step-result">C = D + L · A · (1 + r) + B · (1 + r)<sup>−n</sup></p></li>
+<li><strong>Solve.</strong>
+<p>M = <math displaystyle="true"><mfrac><mtext>42,500 · 0.003325</mtext><mtext>1 − 1.003325⁻³⁶</mtext></mfrac></math> ≈ $1,254.58</p>
+<p>Use the quoted installment to the cent and keep full precision for A.</p>
+<p>A = <math displaystyle="true"><mfrac><mtext>1 − 1.005⁻³⁶</mtext><mtext>0.005</mtext></mfrac></math> ≈ 32.871016</p>
+<p>F = 3,500 + 1,254.58 · A ≈ $44,739.32</p>
+<p>PV of payments = 539 · A · 1.005 ≈ $17,806.07</p>
+<p>PV of buyout = 27,000 · 1.005<sup>−36</sup> ≈ $22,562.41</p>
+<p>C ≈ $3,500 + $17,806.07 + $22,562.41 = $43,868.48</p>
+<p class="step-result">F − C ≈ $870.84</p></li>
+<li><strong>Interpret.</strong>
+<ul><li class="step-result">Leasing then buying saves $870.84 in present value at 6%. The business needs $4,039 at signing and $27,000 at month 36. Financing requires $3,500 at signing and a final installment of $1,254.58. Borrowing to cover the buyout would require a new comparison.</li></ul></li>
+</ol></section>
+
+<p>To follow the calculation in the <a href="#chapter-workbook">Chapter 11 workbook</a>, use rows 64–76 for the housing budget and rows 77–93 for the SUV. Try changing one rate at a time on the <strong>Solutions</strong> sheet.</p>
+<p><strong>What if unused cash earns 0%?</strong> Add the payments without discounting. Financing costs $48,664.88 and leasing then buying costs $49,904. Financing now costs less. The advantage of deferring $27,000 disappears when the money earns nothing while the business waits.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
-<p>The buyer has a second offer. Compare the monthly outlay and the cost over the life of each loan. One answers a budget question and the other measures borrowing cost.</p>
+<p>Return to the homebuyer in Section 11.2. A second mortgage offer raises the same question about affordability. How does the monthly payment compare with the cost of borrowing over the full term?</p>
 <section class="scenario" id="scenario-mortgage-terms" aria-labelledby="scenario-mortgage-terms-title">
 <p class="scenario-title" id="scenario-mortgage-terms-title">Scenario · Compare the 15-year and 30-year offers</p>
 
@@ -370,6 +500,7 @@ Let <var>J</var> be estimated total interest for each offer, in dollars.</p></li
 <li><strong>Using the full property price in the payment formula.</strong> Deduct the down payment before calculating the loan payment.</li>
 <li><strong>Subtracting the entire payment from the balance.</strong> Only the principal portion reduces the debt.</li>
 <li><strong>Comparing monthly payments alone.</strong> Record the number of payments and the total interest for each offer.</li>
+<li><strong>Counting the first lease payment twice.</strong> The annuity due already includes the installment at signing.</li>
 </ul>
 <h2 class="review-heading" id="check-your-understanding"><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.6"/><path d="m7.6 12 2.9 3 6-6"/></svg><span>Check your understanding</span></h2>
 <ol>
@@ -388,7 +519,7 @@ Let <var>J</var> be estimated total interest for each offer, in dollars.</p></li
 </details>
 
 <h2>Chapter Summary</h2>
-<p>Separate the cash paid up front, the principal borrowed, and the interest paid over time. Use the original loan principal, interest rate, and term to calculate the monthly payment. The unpaid balance determines each month’s interest. Compare both affordability per month and cost over the intended term. Chapter 12 looks at income and changes in value from the investor’s side.</p>
+<p>Separate the cash paid up front, the principal borrowed, and the interest paid over time. Use the original loan principal, interest rate, and term to calculate the monthly payment. The unpaid balance determines each month’s interest. Compare both affordability per month and cost over the intended term. For a lease with a buyout, value the installments and purchase option at the same date before comparing ownership costs. Chapter 12 looks at income and changes in value from the investor’s side.</p>
 <h2 id="review-exercises"><span id="chapter-practice">Review Exercises</span></h2>
 
 <p>Work through the following five business scenarios. You may work by hand or use a calculator or spreadsheet. Include units in your answers and explain your reasoning.</p>
@@ -440,6 +571,7 @@ Let <var>J</var> be estimated total interest for each offer, in dollars.</p></li
 <li><strong class="exercise-number">5-2.</strong> Estimate total interest on each loan.</li>
 <li><strong class="exercise-number">5-3.</strong> If the limit rises to $850, which minimizes total interest? Quantify the saving.</li>
 </ol>
+<p id="vehicle-review"><strong>Optional extension.</strong> Revisit <a href="#buy-lease">the SUV offers in Section 11.4</a>. Assume average credit changes only the purchase APR to 7.99%. Find the new installment to the cent and compare present costs at 6%. Why does the gap change?</p>
 </section>
 
 <p><a href="appendix-a.html#chapter-11">View Chapter 11 Exercise Solutions in Appendix A</a></p>
