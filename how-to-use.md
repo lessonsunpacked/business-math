@@ -2,7 +2,7 @@
 
 [Business Mathematics](index.html) has 14 chapters in four parts. Each part opens with a short introduction. Choose a chapter in the [Table of Contents](index.html). Links at the bottom of each page take you to the previous or next reading. On a small screen, open **Contents** at the top of the page.
 
-[Chapter features](#features) · [Excel workbooks](#workbooks) · [Practice and solutions](#practice) · [Problem solving](#problem-solving) · [Notation](#notation)
+[Chapter features](#features) · [Excel workbooks](#workbooks) · [Practice and solutions](#practice) · [Problem solving](#problem-solving) · [Notation](#notation) · [How to cite this book](#cite)
 
 <h2 id="features">Chapter features</h2>
 
@@ -58,3 +58,9 @@ A letter represents a quantity. Its meaning and unit depend on the problem. If <
 | ≤, ≥ | Read ≤ as “at most” and ≥ as “at least.” Both include equality. | 24 + 12<var>x</var> ≤ 210<br><var>x</var> ≥ 0 |
 | Powers and roots | Squaring multiplies a number by itself. Read √25 as “the square root of 25.” | 5² = 25<br>√25 = 5 |
 | % | Percent means “per hundred.” Divide by 100 to write a percent as a decimal. | 6.25% = 0.0625 |
+
+<h2 id="cite">How to cite this book</h2>
+<p>If your assignment uses APA 7th edition, include this entry in your reference list.</p>
+<p style="padding-left:2em;text-indent:-2em;overflow-wrap:anywhere">Akarapunchai, E. (2026). <em>Business mathematics</em>. Lessons Unpacked. <a href="https://lessonsunpacked.github.io/business-math/">https://lessonsunpacked.github.io/business-math/</a></p>
+<p><strong>In-text citation example</strong></p>
+<p>When solving a business problem, define the question, build a model, solve it, and interpret the result (Akarapunchai, 2026).</p>
