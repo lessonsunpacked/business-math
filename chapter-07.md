@@ -284,7 +284,7 @@ A percentage on a price sheet has meaning only when you know its base. Mark up t
 
 <h2 id="review-exercises"><span id="chapter-practice">Review Exercises</span></h2>
 
-Try these five scenarios before taking the Chapter Quiz. Work by hand or use a calculator or spreadsheet. Include units in your answers and explain your reasoning. These exercises are ungraded. You do not need to submit them.
+Work through the following five business scenarios. You may work by hand or use a calculator or spreadsheet. Include units in your answers and explain your reasoning.
 
 <section class="scenario" aria-labelledby="scenario-1">
 <h3 class="scenario-title" id="scenario-1">Scenario 1 — Shelf Price</h3>
