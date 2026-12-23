@@ -134,9 +134,20 @@ const guideStyles = `<style>
   #lesson .notation-guide td:last-child::before { content:"Example"; display:block; font-weight:600; color:#496579; margin-bottom:.25em; }
 }
 </style>`;
+const coverStyles = `<style>
+#lesson.book-cover-frame { width:min(510px,74svh,calc(100% - 40px)); padding:0; margin:clamp(18px,4svh,42px) auto; container-type:inline-size; }
+.book-cover { display:flex; flex-direction:column; aspect-ratio:4/5; background:white; color:#132e42; box-shadow:0 9px 30px #16395120,0 0 0 1px #16395118; padding:8% 6% 6%; box-sizing:border-box; }
+.book-cover .edition { font-size:3.1cqw; font-weight:600; letter-spacing:.055em; color:#425c70; }
+.book-cover h1 { margin:5cqw 0 3cqw; font-size:12.4cqw; letter-spacing:-.055em; line-height:1.02; color:inherit; font-weight:800; }
+.book-cover h1 span { display:block; color:#0085c5; font-size:1.32em; }
+.book-cover .author { font-size:4.1cqw; font-weight:500; }
+.book-cover .art { flex:1; min-height:37cqw; background:url("assets/img/parts/business-records.webp") center/contain no-repeat; }
+.book-cover .publisher { font-size:3.6cqw; font-weight:700; }
+@media print { #lesson.book-cover-frame { width:90%; } .book-cover { box-shadow:none; print-color-adjust:exact; } }
+</style>`;
 const page = (title,content,current='',footer='') => `<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="${escapeHtml(book.title)} textbook by ${escapeHtml(book.author || 'the author')}."><meta name="author" content="${escapeHtml(book.author || '')}"><title>${escapeHtml(title)}</title><link rel="stylesheet" href="assets/css/chapter.css?v=${cssVersion}"><script src="assets/js/chapter.js?v=${jsVersion}" defer></script>${current === "chapter-13" ? statementHead : ""}${current === 'how-to-use' ? guideStyles : ''}</head>
-<body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><span class="course-title" style="font-size:14px">${escapeHtml(book.title)}</span><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout">${side(current)}<div class="reading-pane"><main id="lesson" class="lesson-content">${processCallouts(plainTableEmails(content))}</main>${footer?'<footer class="course-footer">'+footer+'</footer>':''}</div></div><dialog id="image-viewer" aria-label="Enlarged illustration"><div class="image-toolbar"><a class="open-original" target="_blank" rel="noopener">Open original image</a><button type="button" class="zoom-image">Actual size</button><button type="button" class="close-image">Close image</button></div><p class="image-status" role="status" hidden></p><img alt="" hidden></dialog><div class="sr-only" id="copy-status" role="status"></div></body></html>`;
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="${escapeHtml(book.title)} textbook by ${escapeHtml(book.author || 'the author')}."><meta name="author" content="${escapeHtml(book.author || '')}"><title>${escapeHtml(title)}</title><link rel="stylesheet" href="assets/css/chapter.css?v=${cssVersion}"><script src="assets/js/chapter.js?v=${jsVersion}" defer></script>${current === "chapter-13" ? statementHead : ""}${current === 'how-to-use' ? guideStyles : ''}${!current ? coverStyles : ''}</head>
+<body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><span class="course-title" style="font-size:14px">${escapeHtml(book.title)}</span><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout">${side(current)}<div class="reading-pane"><main id="lesson" class="lesson-content${!current ? ' book-cover-frame' : ''}">${processCallouts(plainTableEmails(content))}</main>${footer?'<footer class="course-footer">'+footer+'</footer>':''}</div></div><dialog id="image-viewer" aria-label="Enlarged illustration"><div class="image-toolbar"><a class="open-original" target="_blank" rel="noopener">Open original image</a><button type="button" class="zoom-image">Actual size</button><button type="button" class="close-image">Close image</button></div><p class="image-status" role="status" hidden></p><img alt="" hidden></dialog><div class="sr-only" id="copy-status" role="status"></div></body></html>`;
 // Use the same keyboard-scrollable region for front matter and chapter tables.
 const wrapTables = body => body.replace(/<table(\s[^>]*)?>([\s\S]*?)<\/table>/g, (table, attributes = '', contents) => {
   if (attributes.includes('related-data-table') || attributes.includes('query-result-table')) return table;
@@ -181,8 +192,8 @@ for (const opener of partPages) {
 }
 contents += appendices.map(entry => readerLink(entry)).join(' · ') + '\n';
 await fs.writeFile(new URL('README.md',textbook), contents);
-const htmlContents = '<h1>Table of Contents</h1><section class="sidebar-unit"><h2>Before You Begin</h2><ul>'+frontMatter.map(entry => '<li><a href="'+entry.id+'.html">'+escapeHtml(entry.title)+'</a></li>').join('')+'</ul></section>'+partLists('')+appendixLinks('');
-await fs.writeFile(new URL('index.html',textbook),page(book.title,htmlContents));
+const cover = `<div class="book-cover"><div class="edition">First Edition · 2026</div><h1><span>Business</span> Mathematics</h1><div class="author">${escapeHtml(book.author)}</div><div class="art" aria-hidden="true"></div><div class="publisher">Lessons Unpacked</div></div>`;
+await fs.writeFile(new URL('index.html',textbook),page(book.title,cover));
 for(const entry of [...frontMatter, ...partPages, ...appendices].filter(c=>requested==='all'||requested===c.id)) {
   const md=(await fs.readFile(new URL(entry.source,textbook),'utf8')).trim();
   if(!md.startsWith('# '+entry.title)) throw new Error('Heading mismatch in '+entry.source);
