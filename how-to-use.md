@@ -17,7 +17,7 @@ The **Common mistakes** section explains where a calculation or interpretation c
 Each chapter has **one workbook**. Look for the download link at the end of **Before you begin**. [See the link in Chapter 1](chapter-01.html#chapter-workbook). Save a copy and open it in Excel, or import the .xlsx file into Google Sheets.
 
 - **Formula Guide** explains the formulas and key ideas by textbook section.
-- The **Textbook Scenarios** sheet follows the chapter examples. Blue numbers are given values. The blank yellow cells in column C are for your formulas. In the Chapter 1 workbook, enter <code>=C7*100+C8*10+C9</code> in C10 to count the pencils in cartons, bundles, and loose units. The result should be 525.
+- The **Textbook Scenarios** sheet follows the chapter examples. Blue numbers are given values. The blank yellow cells in column C are for your formulas. In the Chapter 1 workbook, enter `=C7*100+C8*10+C9` in C10 to count the pencils in cartons, bundles, and loose units. The result should be 525.
 - The **Solutions** sheet shows the completed scenarios. Select the corresponding cell to see the formula in the formula bar. If your result differs, check the cell references, units, and rounding.
 
 Two workbooks include extra sheets. In [Chapter 11](chapter-11.html#chapter-workbook), **Compare** shows the loan terms and payoff results. **Monthly**, **Split**, and **Extra** show the payment schedules. In [Chapter 14](chapter-14.html#chapter-workbook), **Raw Data** contains 20 business days of demand for Lakeside Print and Riverside Print.
