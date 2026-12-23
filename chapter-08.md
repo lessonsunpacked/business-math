@@ -99,74 +99,28 @@ The kiosk owner knows how much the business lost. To plan next month’s sales, 
 
 <h2 id="break-even-analysis">8.3 Break-Even Analysis</h2>
 
-The **break-even point** is the sales level at which total revenue equals total costs. At that point, operating profit is zero. Express this point as a number of units sold or as a dollar amount of sales.
+The [plant kiosk](#operating-profit) lost $200 in April. Would selling 8 more plants at $25 each have closed that gap? Those sales would bring in $200, but the kiosk would also have to pay for the extra plants.
 
 <section class="scenario" id="scenario-plant-break-even" aria-labelledby="scenario-plant-break-even-title">
 <p class="scenario-title" id="scenario-plant-break-even-title">Scenario · Closing the kiosk’s $200 gap</p>
 
-The [plant kiosk from Section 8.2](#operating-profit) sold **230 plants** in April at **$25 each**.
-
-**Variable cost per plant**<br>
-Each plant sold costs the kiosk **$15**. This is its only variable cost.
-
-**Fixed costs per month**<br>
-Assume the kiosk pays the following amounts each month from April through June. The amounts stay the same even when the number of plants sold changes.
-
-- Staffing = $1,400
-- Space rental = $850
-- Other operating expenses = $250
-
-How many plants would the kiosk have needed to sell to break even? How much revenue would those sales have generated?
+In April, the kiosk sold 230 plants at $25 each. Each plant cost $15, the only variable cost. Staffing, rent and other operating expenses totaled $2,500 for the month. How many plants would cover all costs, and what sales revenue would that require?
 
 </section>
 
-<h3 id="contribution-margin">Contribution margin per unit</h3>
+<h3 id="contribution-margin">Contribution margin per plant</h3>
 
-Selling price per plant = $25<br>
-Variable cost per plant = $15
+<span id="kiosk-fixed-costs"></span>Recall the [distinction between fixed and variable costs](chapter-06.html#scenario-dispatch-bill). Each sale adds $15 to the kiosk’s costs. The monthly bills stay the same.
 
-<span class="display-equation">$25 − $15 = **$10 per plant**</span>
+The **contribution margin per unit** is the amount left from one sale after paying all its variable costs. It goes toward fixed costs first. Once those are covered, it adds to operating profit.
 
-Of the $25 the customer pays, **$15 covers the variable cost of that plant**. The remaining **$10** is the **contribution margin per unit**. To find it, subtract all variable costs per unit from the selling price per unit.
+<span class="display-equation">Contribution per plant = $25 − $15 = <strong>$10</strong></span>
 
-<h3 id="kiosk-fixed-costs">Monthly fixed and variable costs</h3>
+<span id="april-contributions"></span>Those 8 extra plants would contribute only 8 · $10 = **$80**. To cover the full $200 loss, the owner needs **20 more sales**. Let’s check that answer against the monthly bills.
 
-Add the three [fixed costs](chapter-06.html#scenario-dispatch-bill) for one month. The kiosk pays $1,400 for staffing, $850 for space and $250 for other operating expenses.
+<h3 id="break-even-sales">Monthly break-even point</h3>
 
-<span class="display-equation">$1,400 + $850 + $250 = **$2,500 per month**</span>
-
-The kiosk owes $2,500 for April. In May, it owes another $2,500. The same monthly costs recur in June.
-
-The kiosk sold **230 plants in April**. Suppose it sells **280 plants in May** and **200 in June**. The variable cost stays at **$15 per plant**. For each month in {{figure:monthly-kiosk-costs}}, multiply the number of plants sold by $15 to find that month’s total variable cost.
-
-<!-- figure: monthly-kiosk-costs | Fixed costs stay at $2,500 each month. Total variable costs rise when the kiosk sells more plants and fall when it sells fewer. -->
-
-![Monthly fixed costs are $2,500 in April, May and June. At $15 per plant, April’s 230 plants cost $3,450. The projected 280 plants in May cost $4,200 and the projected 200 in June cost $3,000.](assets/img/chapter-08/monthly-costs.svg)
-
-<!-- /figure -->
-
-The May and June projections illustrate how sales volume can vary while fixed costs remain at **$2,500 per month**.
-
-<h3 id="april-contributions">Contribution toward fixed costs</h3>
-
-The kiosk incurs fixed costs of **$2,500 per month**, so its break-even analysis compares sales and costs **one month at a time**. April’s sales illustrate how each plant sold helps cover that month’s fixed costs.
-
-The first sale covers the $15 cost of the plant and contributes $10 toward April’s fixed costs. Subtract that $10 from the $2,500 due for the month.
-
-<span class="display-equation">$2,500 − $10 = **$2,490 still to cover**</span>
-
-After two sales, the kiosk has collected 2 · $25 = $50. The two plants cost 2 · $15 = $30.
-
-<span class="display-equation">$50 − $30 = **$20 toward fixed costs**</span>
-
-<table class="amounts monthly">
-<caption>How the kiosk uses each $25 sale</caption>
-<thead><tr><th scope="col" align="center">Plants sold</th><th scope="col">Sales revenue<small>$25 per plant</small></th><th scope="col">Variable costs<small>$15 per plant</small></th><th scope="col">Contribution<small>$10 per plant</small></th></tr></thead>
-<tbody>
-<tr><th scope="row">1</th><td>$25</td><td>$15</td><td>$10</td></tr>
-<tr><th scope="row">2</th><td>$50</td><td>$30</td><td>$20</td></tr>
-<tr><th scope="row">230</th><td>$5,750</td><td>$3,450</td><td>$2,300</td></tr>
-</tbody></table>
+At the **break-even point**, sales revenue equals total cost and operating profit is zero. Each plant has already paid for its own variable cost, so the contributions together must cover exactly one month’s fixed costs.
 
 <style>
 .lesson-content .calculation-lines {display:grid; row-gap:4px; break-inside:avoid; font-variant-numeric:tabular-nums}
@@ -174,41 +128,6 @@ After two sales, the kiosk has collected 2 · $25 = $50. The two plants cost 2 �
 .lesson-content .calculation-lines .calculation-value {display:inline-block; text-wrap:balance}
 .lesson-content .calculation-lines .calculation-value .result {white-space:nowrap}
 </style>
-
-For the 230 plants sold in April, calculate sales revenue and total variable costs separately.
-
-<span class="calculation-lines"><span>Sales revenue <span class="calculation-value">= 230 · $25 <span class="result">= <strong>$5,750</strong></span></span></span><span>Variable costs <span class="calculation-value">= 230 · $15 <span class="result">= <strong>$3,450</strong></span></span></span></span>
-
-Subtract the variable costs from sales revenue to find the total contribution.
-
-<span class="display-equation">$5,750 − $3,450 = **$2,300**</span>
-
-The contribution can also be calculated directly from the **$10 per plant** that remains after variable costs.
-
-<span class="display-equation">230 · $10 = **$2,300**</span>
-
-**Why does the contribution need to cover only fixed costs?** The kiosk has already deducted $15 from each $25 sale to arrive at the $10 contribution. Subtracting the $3,450 in variable costs again would count the same cost twice. To find April’s operating result, subtract the $2,500 in fixed costs from the total contribution.
-
-<span class="display-equation">$2,300 − $2,500 = **−$200**</span>
-
-That explains the **$200 loss** in [Section 8.2](#operating-profit). Selling one more plant would reduce the loss by $10.
-
-<span class="display-equation">$200 − $10 = **$190 still to cover**</span>
-
-The kiosk **breaks even** when total contribution equals the $2,500 in monthly fixed costs. At that point, sales revenue covers both variable and fixed costs. Each additional sale still generates $25 in revenue and costs $15, so it adds **$10 to operating profit**.
-
-<details>
-<summary>Why does the $2,300 also equal April’s gross profit?</summary>
-
-Gross profit subtracts the cost of goods sold from sales revenue. In this example, the cost of the plants is also the kiosk’s only variable cost. That’s why the two calculations give the same result.
-
-Suppose the kiosk also paid a $1 selling fee for every plant sold. Gross profit per plant would still be $25 − $15 = **$10**. The fee is another variable cost, so the contribution margin would fall to $10 − $1 = **$9 per plant**.
-
-</details>
-
-<h3 id="break-even-sales">Monthly break-even point</h3>
-
-To find the number of **plants per month** needed to break even, divide the **$2,500 in monthly fixed costs** by the **$10 contribution per plant**. Multiply that quantity by the **$25 selling price per plant** to find monthly sales revenue at break-even.
 
 <!-- problem-solving: plant-break-even -->
 
@@ -224,11 +143,8 @@ Let <var>m</var> be the contribution margin in dollars per plant.<br>
 Let <var>q</var> be the number of plants the kiosk must sell per month to break even.<br>
 Let <var>R</var> be break-even sales revenue in dollars per month.</p></li>
 <li><strong>Model.</strong>
-<div class="model-terms"><div><var>E</var><sub>s</sub> + <var>E</var><sub>r</sub> + <var>E</var><sub>o</sub> = total fixed costs per month</div>
-<div><var>p</var> − <var>v</var> = contribution from one plant</div>
-<div><var>q</var> · <var>m</var> = monthly contribution toward fixed costs</div>
-<div><var>q</var> · <var>p</var> = monthly sales revenue</div></div>
-<p>At break-even, <var>q</var> · <var>m</var> = <var>F</var>. Divide both sides by <var>m</var> to find <var>q</var>.</p>
+<div class="model-terms"><div><var>E</var><sub>s</sub> + <var>E</var><sub>r</sub> + <var>E</var><sub>o</sub> = total fixed costs per month</div></div>
+<p>At break-even, <var>q</var> · <var>m</var> = <var>F</var>. Divide by the contribution per plant to find the quantity.</p>
 <div class="model-equation step-result"><div><var>F</var> = <var>E</var><sub>s</sub> + <var>E</var><sub>r</sub> + <var>E</var><sub>o</sub></div>
 <div><var>m</var> = <var>p</var> − <var>v</var></div>
 <span class="display-equation"><var>q</var> = <math displaystyle="true"><mfrac><mrow><mi>F</mi></mrow><mrow><mi>m</mi></mrow></mfrac></math></span>
@@ -245,62 +161,52 @@ Let <var>R</var> be break-even sales revenue in dollars per month.</p></li>
 </div></li>
 <li><strong>Interpret.</strong>
 <ul><li class="step-result">The kiosk breaks even at 250 plants per month, or $6,250 in sales per month.</li>
-<li>In April, the kiosk sold 230 plants. It needed 250 − 230 = 20 more plants to break even that month.</li>
-<li>At 250 plants, the kiosk earns exactly enough revenue to cover both types of costs.
-<span class="calculation-lines">
-<span>Variable costs <span class="calculation-value">= 250 · $15 <span class="result">= <strong>$3,750</strong></span></span></span>
-<span>Contribution <span class="calculation-value">= $6,250 − $3,750 <span class="result">= <strong>$2,500</strong></span></span></span>
-<span>Operating profit <span class="calculation-value">= $2,500 − $2,500 <span class="result">= <strong>$0</strong></span></span></span>
-</span></li></ul></li>
+<li>April’s 230 plants fell 20 short. The extra 20 would contribute 20 · $10 = $200, exactly covering the loss.</li></ul></li>
 </ol>
 
-The 20 extra plants would have contributed **20 · $10 = $200**, exactly enough to cover April’s loss.
+<h3 id="target-profit">Sales volume for a target operating profit</h3>
 
-<h3 id="monthly-break-even-comparison">Monthly sales and the break-even point</h3>
+<section class="scenario" id="scenario-plant-target" aria-labelledby="scenario-plant-target-title">
+<p class="scenario-title" id="scenario-plant-target-title">Scenario · A $500 monthly profit</p>
 
-The kiosk can use the same **monthly break-even point** as long as three amounts remain unchanged.
+The owner now wants to earn $500 in operating profit next month. With the same price and costs, how many plants must the kiosk sell?
 
-- **Fixed costs per month** = $2,500
-- **Selling price per plant** = $25
-- **Variable cost per plant** = $15
+</section>
 
-If any of these amounts changes, recalculate the break-even point for the affected month.
+<span id="monthly-break-even-comparison"></span>Each plant beyond 250 adds $10 to profit. Another 50 plants would earn $500, bringing the target to **300 plants**. To find the target directly, add the desired profit to fixed costs before dividing by the contribution per plant.
 
-The table compares the sales volumes in {{figure:monthly-kiosk-costs}} with the break-even quantity of **250 plants per month**. Subtract 250 from each month’s sales to find how far above or below break-even the kiosk stands.
+<details>
+<summary>Work through the sales target</summary>
 
-<table class="amounts">
-<caption>Monthly sales and operating results at the plant kiosk</caption>
-<thead><tr><th scope="col">Measure</th><th scope="col">April<small>Actual</small></th><th scope="col">May<small>Projected</small></th><th scope="col">June<small>Projected</small></th></tr></thead>
-<tbody>
-<tr><th scope="row">Plants sold</th><td>230</td><td>280</td><td>200</td></tr>
-<tr><th scope="row">Break-even quantity</th><td>250</td><td>250</td><td>250</td></tr>
-<tr><th scope="row">Difference in plants</th><td>−20</td><td>+30</td><td>−50</td></tr>
-</tbody>
-<tfoot><tr><th scope="row">Operating profit or loss</th><td>−$200</td><td>$300</td><td>−$500</td></tr></tfoot>
-</table>
+<!-- problem-solving: plant-target -->
 
-Multiply the difference in plants by the **$10 contribution per plant**. A negative result indicates a loss. A positive result indicates a profit.
+<ol>
+<li><strong>Define.</strong>
+<div class="givens"><div>Fixed costs (<var>F</var>) = $2,500 per month</div>
+<div>Target operating profit (<var>T</var>) = $500 per month</div>
+<div>Selling price (<var>p</var>) = $25 per plant</div>
+<div>Variable cost (<var>v</var>) = $15 per plant</div></div>
+<p class="variable-definitions step-result">Let <var>m</var> be the contribution margin in dollars per plant.<br>
+Let <var>q</var> be the number of plants needed next month.</p></li>
+<li><strong>Model.</strong>
+<div class="model-terms"><div><var>m</var> = <var>p</var> − <var>v</var> = contribution margin per plant</div>
+<div><var>F</var> + <var>T</var> = total contribution needed for the month</div></div>
+<p class="model-equation step-result"><var>q</var> = <math displaystyle="true"><mfrac><mrow><mi>F</mi><mo>+</mo><mi>T</mi></mrow><mrow><mi>m</mi></mrow></mfrac></math></p></li>
+<li><strong>Solve.</strong>
+<div class="working">
+<div class="equation-row"><span><var>m</var></span><span>=</span><span>25 − 15 = 10</span></div>
+<div class="equation-row"><span><var>q</var></span><span>=</span><span><math displaystyle="true"><mfrac><mrow><mn>2,500</mn><mo>+</mo><mn>500</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math></span></div>
+<div class="equation-row step-result"><span><var>q</var></span><span>=</span><span><math displaystyle="true"><mfrac><mrow><mn>3,000</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math> = 300</span></div>
+</div></li>
+<li><strong>Interpret.</strong>
+<ul><li class="step-result">The kiosk must sell 300 plants. The first 250 cover all costs. The remaining 300 − 250 = 50 plants contribute 50 · $10 = $500 in operating profit.</li></ul></li>
+</ol>
 
-- **April** fell 20 plants short.<br>
-  230 − 250 = −20 plants<br>
-  (−20) · $10 = **−$200**
-- **May** is projected to exceed break-even by 30 plants.<br>
-  280 − 250 = 30 plants<br>
-  30 · $10 = **$300**
-- **June** is projected to fall 50 plants short.<br>
-  200 − 250 = −50 plants<br>
-  (−50) · $10 = **−$500**
-
-The kiosk would earn a profit in May and incur a loss in June. **Sales volume changes the operating result, but the break-even point remains 250 plants per month** because all three amounts remain unchanged.
-
-**What if the selling price just covers the variable cost?** Each sale contributes $0 toward the $2,500. With positive fixed costs and a contribution margin of zero or less, no sales volume can bring the kiosk to break-even.
+</details>
 
 <h3 id="break-even-chart">Break-even chart</h3>
 
-In {{figure:kiosk-break-even}}, read the number of plants sold along the bottom and dollars up the left side. Start at zero plants. Revenue starts at $0. Total cost starts at $2,500 because the kiosk owes its fixed costs even if it sells nothing.
-
-- Each plant sold raises **revenue by $25** and **total cost by $15**. The gap closes by $10 per plant.
-- At **250 plants**, the lines cross. To the left, costs exceed revenue and the kiosk runs a loss. To the right, revenue exceeds costs and the kiosk earns a profit.
+<span id="understanding-the-break-even-point"></span>In {{figure:kiosk-break-even}}, find 230, 250 and 300 plants along the horizontal axis. At 230, the cost line is $200 above revenue. At 250, the lines meet. At 300, revenue is $500 above cost.
 
 <style>
 #kiosk-planner {max-width:680px; padding:clamp(16px,4vw,36px); background:white; color:#16364a; box-shadow:0 3px 14px #19283c17,0 1px 3px #19283c0d; font-variant-numeric:tabular-nums}
@@ -341,22 +247,7 @@ In {{figure:kiosk-break-even}}, read the number of plants sold along the bottom 
 
 <script src="assets/js/kiosk-break-even.js" defer></script>
 
-<details>
-<summary>How are the two solid lines drawn?</summary>
-
-Use the original prices. At zero sales, revenue is $0 and total cost is $2,500. Now choose a second quantity, say 100 plants.
-
-- **Revenue** is 100 · $25 = **$2,500**.
-- **Variable cost** is 100 · $15 = **$1,500**.
-- **Total cost** is $2,500 in fixed costs + $1,500 in variable costs = **$4,000**.
-
-Draw the revenue line through its values at 0 and 100 plants. Do the same for total cost. Extend both lines across the chart. They stay straight as long as the price and variable cost per plant stay constant and fixed costs stay the same.
-
-</details>
-
-Change one slider at a time. A higher variable cost reduces the contribution from each sale. A higher fixed cost raises the amount those sales have to cover. Both move the break-even point to the right. Choose **Reset to April** to restore the original amounts.
-
-**Try a price cut.** Keep the variable cost at $15 and fixed costs at $2,500. Before moving the selling price from $25 to $24, predict which way the break-even point will move.
+**Try a price cut.** Predict what will happen to the break-even point if the price drops to $24. Move only the selling price slider, then check your result against rows 29–31 in the [Chapter 8 workbook](#chapter-workbook).
 
 <details>
 <summary>How many more plants must the kiosk sell at $24?</summary>
@@ -371,72 +262,7 @@ Round up to find the first whole quantity that covers all costs. The kiosk now n
 
 </details>
 
-<h3 id="target-profit">Sales volume for a target operating profit</h3>
-
-A **target profit** is the amount the owner wants to earn after covering costs. Each sale still contributes toward the same fixed costs. Now the total contribution must cover those costs **plus** the desired operating profit.
-
-<section class="scenario" id="scenario-plant-target" aria-labelledby="scenario-plant-target-title">
-<p class="scenario-title" id="scenario-plant-target-title">Scenario · A $500 monthly profit</p>
-
-Return to the original price of $25 and variable cost of $15 per plant. The kiosk expects $2,500 in fixed costs next month. How many plants must it sell to earn $500 in operating profit?
-
-</section>
-
-<details>
-<summary>Work through the sales target</summary>
-
-<!-- problem-solving: plant-target -->
-
-<ol>
-<li><strong>Define.</strong>
-<div class="givens"><div>Fixed costs (<var>F</var>) = $2,500 per month</div>
-<div>Target operating profit (<var>T</var>) = $500 per month</div>
-<div>Selling price (<var>p</var>) = $25 per plant</div>
-<div>Variable cost (<var>v</var>) = $15 per plant</div></div>
-<p class="variable-definitions step-result">Let <var>m</var> be the contribution margin in dollars per plant.<br>
-Let <var>q</var> be the number of plants needed next month.</p></li>
-<li><strong>Model.</strong>
-<div class="model-terms"><div><var>m</var> = <var>p</var> − <var>v</var> = contribution margin per plant</div>
-<div><var>F</var> + <var>T</var> = total contribution needed for the month</div></div>
-<p class="model-equation step-result"><var>q</var> = <math displaystyle="true"><mfrac><mrow><mi>F</mi><mo>+</mo><mi>T</mi></mrow><mrow><mi>m</mi></mrow></mfrac></math></p></li>
-<li><strong>Solve.</strong>
-<div class="working">
-<div class="equation-row"><span><var>m</var></span><span>=</span><span>25 − 15 = 10</span></div>
-<div class="equation-row"><span><var>q</var></span><span>=</span><span><math displaystyle="true"><mfrac><mrow><mn>2,500</mn><mo>+</mo><mn>500</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math></span></div>
-<div class="equation-row step-result"><span><var>q</var></span><span>=</span><span><math displaystyle="true"><mfrac><mrow><mn>3,000</mn></mrow><mrow><mn>10</mn></mrow></mfrac></math> = 300</span></div>
-</div></li>
-<li><strong>Interpret.</strong>
-<ul><li class="step-result">The kiosk must sell 300 plants. The first 250 cover all costs. The remaining 300 − 250 = 50 plants contribute 50 · $10 = $500 in operating profit.</li></ul></li>
-</ol>
-
-</details>
-
-<h3 id="understanding-the-break-even-point">Profit and loss at different sales volumes</h3>
-
-Why is covering fixed costs enough to break even? Each $25 sale has already covered the $15 cost of the plant sold. The remaining $10 goes toward fixed costs. Once those contributions cover the month’s $2,500 in fixed costs, each additional sale adds $10 to operating profit.
-
-Each column shows a different sales volume for **one month**. The kiosk sold [230 plants in April](#april-contributions), needed [250 plants to break even](#break-even-sales) and would need [300 plants to earn its $500 target profit](#target-profit).
-
-<table class="amounts">
-<caption>Monthly operating results at three sales volumes</caption>
-<thead><tr><th scope="col">Plants sold</th><th scope="col">230</th><th scope="col">250</th><th scope="col">300</th></tr></thead>
-<tbody>
-<tr><th scope="row">Sales revenue<small>Plants sold · $25</small></th><td>$5,750</td><td>$6,250</td><td>$7,500</td></tr>
-<tr><th scope="row">Less variable costs<small>Plants sold · $15</small></th><td>$3,450</td><td>$3,750</td><td>$4,500</td></tr>
-<tr><th scope="row">Total contribution margin<small>Plants sold · $10</small></th><td><strong>$2,300</strong></td><td><strong>$2,500</strong></td><td><strong>$3,000</strong></td></tr>
-<tr><th scope="row">Less fixed costs</th><td>$2,500</td><td>$2,500</td><td>$2,500</td></tr>
-</tbody>
-<tfoot>
-<tr><th scope="row">Operating profit or loss</th><td>−$200</td><td>$0</td><td>$500</td></tr>
-<tr><th scope="row">Outcome</th><td>Loss</td><td>Break-even</td><td>Profit</td></tr>
-</tfoot>
-</table>
-
-- **Below break-even**, total contribution falls short of fixed costs. At 230 plants, the operating result is $2,300 − $2,500 = **−$200**.
-- **At break-even**, total contribution exactly covers fixed costs. At 250 plants, operating profit is $2,500 − $2,500 = **$0**.
-- **Above break-even**, each additional plant contributes $10 to operating profit. At 300 plants, sales exceed break-even by 300 − 250 = 50 plants. Those additional sales generate 50 · $10 = **$500** in operating profit.
-
-Operating profit measures earnings from regular business activities before income tax. The next step is to estimate how much of the business’s profit remains after tax.
+Select **Reset to April** to restore the $25 price. At 300 plants the kiosk earns $500 in operating profit. How much can the owner keep after income tax? We’ll return to the kiosk in [Section 8.6](#after-tax-profit-target) after looking at how businesses pay tax.
 
 <h2 id="corporate-income-tax">8.4 Corporate Income Tax and After-Tax Profit</h2>
 

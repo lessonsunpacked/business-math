@@ -81,56 +81,22 @@ Let <var>g</var> be March gross profit, in dollars.</p></li>
 <p>The kiosk owner knows how much the business lost. To plan next month’s sales, the owner needs to know how many more plants would have covered that loss.</p>
 <h2 id="break-even-analysis">8.3 Break-Even Analysis</h2>
 
-<p>The <strong>break-even point</strong> is the sales level at which total revenue equals total costs. At that point, operating profit is zero. Express this point as a number of units sold or as a dollar amount of sales.</p>
+<p>The <a href="#operating-profit">plant kiosk</a> lost $200 in April. Would selling 8 more plants at $25 each have closed that gap? Those sales would bring in $200, but the kiosk would also have to pay for the extra plants.</p>
 <section class="scenario" id="scenario-plant-break-even" aria-labelledby="scenario-plant-break-even-title">
 <p class="scenario-title" id="scenario-plant-break-even-title">Scenario · Closing the kiosk’s $200 gap</p>
 
-<p>The <a href="#operating-profit">plant kiosk from Section 8.2</a> sold <strong>230 plants</strong> in April at <strong>$25 each</strong>.</p>
-<p><strong>Variable cost per plant</strong><br>
-Each plant sold costs the kiosk <strong>$15</strong>. This is its only variable cost.</p>
-<p><strong>Fixed costs per month</strong><br>
-Assume the kiosk pays the following amounts each month from April through June. The amounts stay the same even when the number of plants sold changes.</p>
-<ul>
-<li>Staffing = $1,400</li>
-<li>Space rental = $850</li>
-<li>Other operating expenses = $250</li>
-</ul>
-<p>How many plants would the kiosk have needed to sell to break even? How much revenue would those sales have generated?</p>
+<p>In April, the kiosk sold 230 plants at $25 each. Each plant cost $15, the only variable cost. Staffing, rent and other operating expenses totaled $2,500 for the month. How many plants would cover all costs, and what sales revenue would that require?</p>
 </section>
 
-<h3 id="contribution-margin">Contribution margin per unit</h3>
+<h3 id="contribution-margin">Contribution margin per plant</h3>
 
-<p>Selling price per plant = $25<br>
-Variable cost per plant = $15</p>
-<p><span class="display-equation">$25 − $15 = <strong>$10 per plant</strong></span></p>
-<p>Of the $25 the customer pays, <strong>$15 covers the variable cost of that plant</strong>. The remaining <strong>$10</strong> is the <strong>contribution margin per unit</strong>. To find it, subtract all variable costs per unit from the selling price per unit.</p>
-<h3 id="kiosk-fixed-costs">Monthly fixed and variable costs</h3>
+<p><span id="kiosk-fixed-costs"></span>Recall the <a href="chapter-06.html#scenario-dispatch-bill">distinction between fixed and variable costs</a>. Each sale adds $15 to the kiosk’s costs. The monthly bills stay the same.</p>
+<p>The <strong>contribution margin per unit</strong> is the amount left from one sale after paying all its variable costs. It goes toward fixed costs first. Once those are covered, it adds to operating profit.</p>
+<p><span class="display-equation">Contribution per plant = $25 − $15 = <strong>$10</strong></span></p>
+<p><span id="april-contributions"></span>Those 8 extra plants would contribute only 8 · $10 = <strong>$80</strong>. To cover the full $200 loss, the owner needs <strong>20 more sales</strong>. Let’s check that answer against the monthly bills.</p>
+<h3 id="break-even-sales">Monthly break-even point</h3>
 
-<p>Add the three <a href="chapter-06.html#scenario-dispatch-bill">fixed costs</a> for one month. The kiosk pays $1,400 for staffing, $850 for space and $250 for other operating expenses.</p>
-<p><span class="display-equation">$1,400 + $850 + $250 = <strong>$2,500 per month</strong></span></p>
-<p>The kiosk owes $2,500 for April. In May, it owes another $2,500. The same monthly costs recur in June.</p>
-<p>The kiosk sold <strong>230 plants in April</strong>. Suppose it sells <strong>280 plants in May</strong> and <strong>200 in June</strong>. The variable cost stays at <strong>$15 per plant</strong>. For each month in <a class="figure-reference" href="chapter-08.html#figure-8-2">Figure 8-2</a>, multiply the number of plants sold by $15 to find that month’s total variable cost.</p>
-<figure class="book-figure" id="figure-8-2" aria-labelledby="figure-8-2-caption"><p><img src="assets/img/chapter-08/monthly-costs.svg" alt="Monthly fixed costs are $2,500 in April, May and June. At $15 per plant, April’s 230 plants cost $3,450. The projected 280 plants in May cost $4,200 and the projected 200 in June cost $3,000."></p>
-<figcaption id="figure-8-2-caption"><span class="figure-label">Figure 8-2.</span> Fixed costs stay at $2,500 each month. Total variable costs rise when the kiosk sells more plants and fall when it sells fewer.</figcaption></figure>
-
-
-<p>The May and June projections illustrate how sales volume can vary while fixed costs remain at <strong>$2,500 per month</strong>.</p>
-<h3 id="april-contributions">Contribution toward fixed costs</h3>
-
-<p>The kiosk incurs fixed costs of <strong>$2,500 per month</strong>, so its break-even analysis compares sales and costs <strong>one month at a time</strong>. April’s sales illustrate how each plant sold helps cover that month’s fixed costs.</p>
-<p>The first sale covers the $15 cost of the plant and contributes $10 toward April’s fixed costs. Subtract that $10 from the $2,500 due for the month.</p>
-<p><span class="display-equation">$2,500 − $10 = <strong>$2,490 still to cover</strong></span></p>
-<p>After two sales, the kiosk has collected 2 · $25 = $50. The two plants cost 2 · $15 = $30.</p>
-<p><span class="display-equation">$50 − $30 = <strong>$20 toward fixed costs</strong></span></p>
-<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table class="amounts monthly">
-<caption>How the kiosk uses each $25 sale</caption>
-<thead><tr><th scope="col" align="center">Plants sold</th><th scope="col">Sales revenue<small>$25 per plant</small></th><th scope="col">Variable costs<small>$15 per plant</small></th><th scope="col">Contribution<small>$10 per plant</small></th></tr></thead>
-<tbody>
-<tr><th scope="row">1</th><td>$25</td><td>$15</td><td>$10</td></tr>
-<tr><th scope="row">2</th><td>$50</td><td>$30</td><td>$20</td></tr>
-<tr><th scope="row">230</th><td>$5,750</td><td>$3,450</td><td>$2,300</td></tr>
-</tbody></table></div>
-
+<p>At the <strong>break-even point</strong>, sales revenue equals total cost and operating profit is zero. Each plant has already paid for its own variable cost, so the contributions together must cover exactly one month’s fixed costs.</p>
 <style>
 .lesson-content .calculation-lines {display:grid; row-gap:4px; break-inside:avoid; font-variant-numeric:tabular-nums}
 .lesson-content li > .calculation-lines {margin-top:4px}
@@ -138,27 +104,6 @@ Variable cost per plant = $15</p>
 .lesson-content .calculation-lines .calculation-value .result {white-space:nowrap}
 </style>
 
-<p>For the 230 plants sold in April, calculate sales revenue and total variable costs separately.</p>
-<p><span class="calculation-lines"><span>Sales revenue <span class="calculation-value">= 230 · $25 <span class="result">= <strong>$5,750</strong></span></span></span><span>Variable costs <span class="calculation-value">= 230 · $15 <span class="result">= <strong>$3,450</strong></span></span></span></span></p>
-<p>Subtract the variable costs from sales revenue to find the total contribution.</p>
-<p><span class="display-equation">$5,750 − $3,450 = <strong>$2,300</strong></span></p>
-<p>The contribution can also be calculated directly from the <strong>$10 per plant</strong> that remains after variable costs.</p>
-<p><span class="display-equation">230 · $10 = <strong>$2,300</strong></span></p>
-<p><strong>Why does the contribution need to cover only fixed costs?</strong> The kiosk has already deducted $15 from each $25 sale to arrive at the $10 contribution. Subtracting the $3,450 in variable costs again would count the same cost twice. To find April’s operating result, subtract the $2,500 in fixed costs from the total contribution.</p>
-<p><span class="display-equation">$2,300 − $2,500 = <strong>−$200</strong></span></p>
-<p>That explains the <strong>$200 loss</strong> in <a href="#operating-profit">Section 8.2</a>. Selling one more plant would reduce the loss by $10.</p>
-<p><span class="display-equation">$200 − $10 = <strong>$190 still to cover</strong></span></p>
-<p>The kiosk <strong>breaks even</strong> when total contribution equals the $2,500 in monthly fixed costs. At that point, sales revenue covers both variable and fixed costs. Each additional sale still generates $25 in revenue and costs $15, so it adds <strong>$10 to operating profit</strong>.</p>
-<details>
-<summary>Why does the $2,300 also equal April’s gross profit?</summary>
-
-<p>Gross profit subtracts the cost of goods sold from sales revenue. In this example, the cost of the plants is also the kiosk’s only variable cost. That’s why the two calculations give the same result.</p>
-<p>Suppose the kiosk also paid a $1 selling fee for every plant sold. Gross profit per plant would still be $25 − $15 = <strong>$10</strong>. The fee is another variable cost, so the contribution margin would fall to $10 − $1 = <strong>$9 per plant</strong>.</p>
-</details>
-
-<h3 id="break-even-sales">Monthly break-even point</h3>
-
-<p>To find the number of <strong>plants per month</strong> needed to break even, divide the <strong>$2,500 in monthly fixed costs</strong> by the <strong>$10 contribution per plant</strong>. Multiply that quantity by the <strong>$25 selling price per plant</strong> to find monthly sales revenue at break-even.</p>
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
 <li><strong>Define.</strong>
 <div class="givens"><div>Selling price (<var>p</var>) = $25 per plant</div>
@@ -171,11 +116,8 @@ Let <var>m</var> be the contribution margin in dollars per plant.<br>
 Let <var>q</var> be the number of plants the kiosk must sell per month to break even.<br>
 Let <var>R</var> be break-even sales revenue in dollars per month.</p></li>
 <li><strong>Model.</strong>
-<div class="model-terms"><div><var>E</var><sub>s</sub> + <var>E</var><sub>r</sub> + <var>E</var><sub>o</sub> = total fixed costs per month</div>
-<div><var>p</var> − <var>v</var> = contribution from one plant</div>
-<div><var>q</var> · <var>m</var> = monthly contribution toward fixed costs</div>
-<div><var>q</var> · <var>p</var> = monthly sales revenue</div></div>
-<p>At break-even, <var>q</var> · <var>m</var> = <var>F</var>. Divide both sides by <var>m</var> to find <var>q</var>.</p>
+<div class="model-terms"><div><var>E</var><sub>s</sub> + <var>E</var><sub>r</sub> + <var>E</var><sub>o</sub> = total fixed costs per month</div></div>
+<p>At break-even, <var>q</var> · <var>m</var> = <var>F</var>. Divide by the contribution per plant to find the quantity.</p>
 <div class="model-equation step-result"><div><var>F</var> = <var>E</var><sub>s</sub> + <var>E</var><sub>r</sub> + <var>E</var><sub>o</sub></div>
 <div><var>m</var> = <var>p</var> − <var>v</var></div>
 <span class="display-equation"><var>q</var> = <math displaystyle="true"><mfrac><mrow><mi>F</mi></mrow><mrow><mi>m</mi></mrow></mfrac></math></span>
@@ -192,126 +134,18 @@ Let <var>R</var> be break-even sales revenue in dollars per month.</p></li>
 </div></li>
 <li><strong>Interpret.</strong>
 <ul><li class="step-result">The kiosk breaks even at 250 plants per month, or $6,250 in sales per month.</li>
-<li>In April, the kiosk sold 230 plants. It needed 250 − 230 = 20 more plants to break even that month.</li>
-<li>At 250 plants, the kiosk earns exactly enough revenue to cover both types of costs.
-<span class="calculation-lines">
-<span>Variable costs <span class="calculation-value">= 250 · $15 <span class="result">= <strong>$3,750</strong></span></span></span>
-<span>Contribution <span class="calculation-value">= $6,250 − $3,750 <span class="result">= <strong>$2,500</strong></span></span></span>
-<span>Operating profit <span class="calculation-value">= $2,500 − $2,500 <span class="result">= <strong>$0</strong></span></span></span>
-</span></li></ul></li>
+<li>April’s 230 plants fell 20 short. The extra 20 would contribute 20 · $10 = $200, exactly covering the loss.</li></ul></li>
 </ol></section>
-
-<p>The 20 extra plants would have contributed <strong>20 · $10 = $200</strong>, exactly enough to cover April’s loss.</p>
-<h3 id="monthly-break-even-comparison">Monthly sales and the break-even point</h3>
-
-<p>The kiosk can use the same <strong>monthly break-even point</strong> as long as three amounts remain unchanged.</p>
-<ul>
-<li><strong>Fixed costs per month</strong> = $2,500</li>
-<li><strong>Selling price per plant</strong> = $25</li>
-<li><strong>Variable cost per plant</strong> = $15</li>
-</ul>
-<p>If any of these amounts changes, recalculate the break-even point for the affected month.</p>
-<p>The table compares the sales volumes in <a class="figure-reference" href="chapter-08.html#figure-8-2">Figure 8-2</a> with the break-even quantity of <strong>250 plants per month</strong>. Subtract 250 from each month’s sales to find how far above or below break-even the kiosk stands.</p>
-<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table class="amounts">
-<caption>Monthly sales and operating results at the plant kiosk</caption>
-<thead><tr><th scope="col">Measure</th><th scope="col">April<small>Actual</small></th><th scope="col">May<small>Projected</small></th><th scope="col">June<small>Projected</small></th></tr></thead>
-<tbody>
-<tr><th scope="row">Plants sold</th><td>230</td><td>280</td><td>200</td></tr>
-<tr><th scope="row">Break-even quantity</th><td>250</td><td>250</td><td>250</td></tr>
-<tr><th scope="row">Difference in plants</th><td>−20</td><td>+30</td><td>−50</td></tr>
-</tbody>
-<tfoot><tr><th scope="row">Operating profit or loss</th><td>−$200</td><td>$300</td><td>−$500</td></tr></tfoot>
-</table></div>
-
-<p>Multiply the difference in plants by the <strong>$10 contribution per plant</strong>. A negative result indicates a loss. A positive result indicates a profit.</p>
-<ul>
-<li><strong>April</strong> fell 20 plants short.<br>
-230 − 250 = −20 plants<br>
-(−20) · $10 = <strong>−$200</strong></li>
-<li><strong>May</strong> is projected to exceed break-even by 30 plants.<br>
-280 − 250 = 30 plants<br>
-30 · $10 = <strong>$300</strong></li>
-<li><strong>June</strong> is projected to fall 50 plants short.<br>
-200 − 250 = −50 plants<br>
-(−50) · $10 = <strong>−$500</strong></li>
-</ul>
-<p>The kiosk would earn a profit in May and incur a loss in June. <strong>Sales volume changes the operating result, but the break-even point remains 250 plants per month</strong> because all three amounts remain unchanged.</p>
-<p><strong>What if the selling price just covers the variable cost?</strong> Each sale contributes $0 toward the $2,500. With positive fixed costs and a contribution margin of zero or less, no sales volume can bring the kiosk to break-even.</p>
-<h3 id="break-even-chart">Break-even chart</h3>
-
-<p>In <a class="figure-reference" href="chapter-08.html#figure-8-3">Figure 8-3</a>, read the number of plants sold along the bottom and dollars up the left side. Start at zero plants. Revenue starts at $0. Total cost starts at $2,500 because the kiosk owes its fixed costs even if it sells nothing.</p>
-<ul>
-<li>Each plant sold raises <strong>revenue by $25</strong> and <strong>total cost by $15</strong>. The gap closes by $10 per plant.</li>
-<li>At <strong>250 plants</strong>, the lines cross. To the left, costs exceed revenue and the kiosk runs a loss. To the right, revenue exceeds costs and the kiosk earns a profit.</li>
-</ul>
-<style>
-#kiosk-planner {max-width:680px; padding:clamp(16px,4vw,36px); background:white; color:#16364a; box-shadow:0 3px 14px #19283c17,0 1px 3px #19283c0d; font-variant-numeric:tabular-nums}
-#kiosk-planner .be-key {display:flex; flex-wrap:wrap; gap:10px 24px; font-size:14px; margin-bottom:20px}
-#kiosk-planner .be-key span {display:flex; align-items:center; gap:8px}
-#kiosk-planner .be-key span::before {content:"";width:22px;border-top:3px solid #006f66}
-#kiosk-planner .be-key span:nth-child(2)::before {border-color:#ac4813}
-#kiosk-planner .be-key span:nth-child(3)::before {border-top:2px dashed #52687c}
-#kiosk-planner .be-graph svg {width:100%;display:block;overflow:visible}
-#kiosk-planner .be-status {margin-top:20px; line-height:1.6; font-size:.95rem}
-#kiosk-planner .be-status strong {display:block;color:#105379}
-#kiosk-planner .be-status strong span {display:inline-block;white-space:nowrap;margin-left:.3em}
-@media (max-width:480px) {#kiosk-planner .be-status strong span {display:block;margin-left:0}}
-#kiosk-planner .be-controls {margin-top:20px;padding-top:16px;border-top:1px solid #cedfe6}
-#kiosk-planner .be-controls label {display:grid;grid-template-columns:1fr auto; align-items:center; gap:4px 8px; margin:0 0 12px;font-size:.925rem}
-#kiosk-planner .be-controls span {font-weight:700}
-#kiosk-planner input {grid-column:1/-1; width:100%; height:24px; margin:0; accent-color:#086799;cursor:pointer}
-#kiosk-planner button {background:white;color:#075980; border:1px solid #35718d;padding:7px 12px;cursor:pointer;font:inherit;font-size:.9rem}
-#kiosk-planner :focus-visible {outline:3px solid #0874ae;outline-offset:3px}
-@media print {#kiosk-planner {box-shadow:none;padding:0} #kiosk-planner .be-controls {display:none}}
-</style>
-
-<figure class="book-figure" id="figure-8-3" aria-labelledby="figure-8-3-caption"><section id="kiosk-planner" aria-label="Monthly sales and costs at the plant kiosk">
-<div class="be-key" aria-hidden="true"><span>Revenue</span><span>Total cost</span><span>Fixed costs</span></div>
-<div class="be-graph"><svg viewBox="0 0 600 381" role="img" aria-label="Break-even. At 250 plants, revenue and total cost both equal $6,250." font-size="14" xmlns="http://www.w3.org/2000/svg"><path d="M79 320L577 320" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="324" text-anchor="end" font-weight="400" fill="#375469">$0</text><path d="M79 259.2L577 259.2" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="263.2" text-anchor="end" font-weight="400" fill="#375469">$3,000</text><path d="M79 198.4L577 198.4" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="202.4" text-anchor="end" font-weight="400" fill="#375469">$6,000</text><path d="M79 137.6L577 137.6" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="141.6" text-anchor="end" font-weight="400" fill="#375469">$9,000</text><path d="M79 76.8L577 76.8" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="80.8" text-anchor="end" font-weight="400" fill="#375469">$12,000</text><path d="M79 16L577 16" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="20" text-anchor="end" font-weight="400" fill="#375469">$15,000</text><path d="M79 320L79 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="79" y="342" text-anchor="middle" font-weight="400" fill="#375469">0</text><path d="M178.6 320L178.6 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="178.6" y="342" text-anchor="middle" font-weight="400" fill="#375469">100</text><path d="M278.2 320L278.2 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="278.2" y="342" text-anchor="middle" font-weight="400" fill="#375469">200</text><path d="M377.8 320L377.8 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="377.8" y="342" text-anchor="middle" font-weight="400" fill="#375469">300</text><path d="M477.4 320L477.4 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="477.4" y="342" text-anchor="middle" font-weight="400" fill="#375469">400</text><path d="M577 320L577 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="577" y="342" text-anchor="middle" font-weight="400" fill="#375469">500</text><text x="328" y="371" text-anchor="middle" font-weight="600" fill="#375469">Plants sold per month</text><path fill="#fbe1ce" d="M79 320V269.33L328 193.33Z"/><path fill="#caede7" d="M577 117.33V66.67L328 193.33Z"/><path d="M79 269.33L577 269.33" fill="none" stroke="#52687c" stroke-width="1.8" stroke-dasharray="6 5"/><path d="M79 320L577 320" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><path d="M79 16L79 320" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><path d="M79 320L577 66.67" fill="none" stroke="#006f66" stroke-width="3" stroke-dasharray="none"/><path d="M79 269.33L577 117.33" fill="none" stroke="#ac4813" stroke-width="3" stroke-dasharray="none"/><path d="M328 193.33L328 320" fill="none" stroke="#15384f" stroke-width="1.4" stroke-dasharray="3 4"/><text x="89" y="34" text-anchor="start" font-weight="700" fill="#14374f">Break-even</text><text x="89" y="54" text-anchor="start" font-weight="600" fill="#14374f">250 plants</text><path d="M89 64L328 64" fill="none" stroke="#284b63" stroke-width="1.4" stroke-dasharray="none"/><path d="M328 64L328 193.33" fill="none" stroke="#284b63" stroke-width="1.4" stroke-dasharray="none"/><circle cx="328" cy="193.33" r="6" fill="#14374f" stroke="white" stroke-width="2"/></svg></div>
-<div class="be-status" role="status" aria-atomic="true"><strong>Contribution per plant <span>$25 − $15 = $10</span></strong><span>At 250 plants, revenue and total cost both equal $6,250.</span></div>
-<div class="be-controls" hidden>
-<label>Selling price per plant <span aria-hidden="true">$25</span><input type="range" min="23" max="28" value="25" step="1"></label>
-<label>Variable cost per plant <span aria-hidden="true">$15</span><input type="range" min="12" max="16" value="15" step="1"></label>
-<label>Monthly fixed costs <span aria-hidden="true">$2,500</span><input type="range" min="2000" max="3000" value="2500" step="100"></label>
-<button type="button">Reset to April</button>
-</div>
-</section><figcaption id="figure-8-3-caption"><span class="figure-label">Figure 8-3.</span> The orange area shows a loss. The green area shows a profit. The vertical distance between the two solid lines gives the dollar amount.</figcaption></figure>
-
-
-<script src="assets/js/kiosk-break-even.js" defer></script>
-
-<details>
-<summary>How are the two solid lines drawn?</summary>
-
-<p>Use the original prices. At zero sales, revenue is $0 and total cost is $2,500. Now choose a second quantity, say 100 plants.</p>
-<ul>
-<li><strong>Revenue</strong> is 100 · $25 = <strong>$2,500</strong>.</li>
-<li><strong>Variable cost</strong> is 100 · $15 = <strong>$1,500</strong>.</li>
-<li><strong>Total cost</strong> is $2,500 in fixed costs + $1,500 in variable costs = <strong>$4,000</strong>.</li>
-</ul>
-<p>Draw the revenue line through its values at 0 and 100 plants. Do the same for total cost. Extend both lines across the chart. They stay straight as long as the price and variable cost per plant stay constant and fixed costs stay the same.</p>
-</details>
-
-<p>Change one slider at a time. A higher variable cost reduces the contribution from each sale. A higher fixed cost raises the amount those sales have to cover. Both move the break-even point to the right. Choose <strong>Reset to April</strong> to restore the original amounts.</p>
-<p><strong>Try a price cut.</strong> Keep the variable cost at $15 and fixed costs at $2,500. Before moving the selling price from $25 to $24, predict which way the break-even point will move.</p>
-<details>
-<summary>How many more plants must the kiosk sell at $24?</summary>
-
-<p>The contribution falls to $24 − $15 = <strong>$9 per plant</strong>. Each sale covers less of the same $2,500 in fixed costs.</p>
-<p><span class="display-equation"><var>q</var> = <math displaystyle="true"><mfrac><mrow><mn>2,500</mn></mrow><mrow><mn>9</mn></mrow></mfrac></math> ≈ 277.78 plants</span></p>
-<p>The kiosk sells whole plants. At 277 plants, the result is 277 · $9 − $2,500 = <strong>−$7</strong>. At 278 plants, the result is 278 · $9 − $2,500 = <strong>$2</strong>.</p>
-<p>Round up to find the first whole quantity that covers all costs. The kiosk now needs <strong>278 − 250 = 28 more plants</strong> to avoid a loss. At $24 each, those 278 plants bring in 278 · $24 = <strong>$6,672</strong>.</p>
-</details>
 
 <h3 id="target-profit">Sales volume for a target operating profit</h3>
 
-<p>A <strong>target profit</strong> is the amount the owner wants to earn after covering costs. Each sale still contributes toward the same fixed costs. Now the total contribution must cover those costs <strong>plus</strong> the desired operating profit.</p>
 <section class="scenario" id="scenario-plant-target" aria-labelledby="scenario-plant-target-title">
 <p class="scenario-title" id="scenario-plant-target-title">Scenario · A $500 monthly profit</p>
 
-<p>Return to the original price of $25 and variable cost of $15 per plant. The kiosk expects $2,500 in fixed costs next month. How many plants must it sell to earn $500 in operating profit?</p>
+<p>The owner now wants to earn $500 in operating profit next month. With the same price and costs, how many plants must the kiosk sell?</p>
 </section>
 
+<p><span id="monthly-break-even-comparison"></span>Each plant beyond 250 adds $10 to profit. Another 50 plants would earn $500, bringing the target to <strong>300 plants</strong>. To find the target directly, add the desired profit to fixed costs before dividing by the contribution per plant.</p>
 <details>
 <summary>Work through the sales target</summary>
 
@@ -339,31 +173,56 @@ Let <var>q</var> be the number of plants needed next month.</p></li>
 
 </details>
 
-<h3 id="understanding-the-break-even-point">Profit and loss at different sales volumes</h3>
+<h3 id="break-even-chart">Break-even chart</h3>
 
-<p>Why is covering fixed costs enough to break even? Each $25 sale has already covered the $15 cost of the plant sold. The remaining $10 goes toward fixed costs. Once those contributions cover the month’s $2,500 in fixed costs, each additional sale adds $10 to operating profit.</p>
-<p>Each column shows a different sales volume for <strong>one month</strong>. The kiosk sold <a href="#april-contributions">230 plants in April</a>, needed <a href="#break-even-sales">250 plants to break even</a> and would need <a href="#target-profit">300 plants to earn its $500 target profit</a>.</p>
-<div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table class="amounts">
-<caption>Monthly operating results at three sales volumes</caption>
-<thead><tr><th scope="col">Plants sold</th><th scope="col">230</th><th scope="col">250</th><th scope="col">300</th></tr></thead>
-<tbody>
-<tr><th scope="row">Sales revenue<small>Plants sold · $25</small></th><td>$5,750</td><td>$6,250</td><td>$7,500</td></tr>
-<tr><th scope="row">Less variable costs<small>Plants sold · $15</small></th><td>$3,450</td><td>$3,750</td><td>$4,500</td></tr>
-<tr><th scope="row">Total contribution margin<small>Plants sold · $10</small></th><td><strong>$2,300</strong></td><td><strong>$2,500</strong></td><td><strong>$3,000</strong></td></tr>
-<tr><th scope="row">Less fixed costs</th><td>$2,500</td><td>$2,500</td><td>$2,500</td></tr>
-</tbody>
-<tfoot>
-<tr><th scope="row">Operating profit or loss</th><td>−$200</td><td>$0</td><td>$500</td></tr>
-<tr><th scope="row">Outcome</th><td>Loss</td><td>Break-even</td><td>Profit</td></tr>
-</tfoot>
-</table></div>
+<p><span id="understanding-the-break-even-point"></span>In <a class="figure-reference" href="chapter-08.html#figure-8-2">Figure 8-2</a>, find 230, 250 and 300 plants along the horizontal axis. At 230, the cost line is $200 above revenue. At 250, the lines meet. At 300, revenue is $500 above cost.</p>
+<style>
+#kiosk-planner {max-width:680px; padding:clamp(16px,4vw,36px); background:white; color:#16364a; box-shadow:0 3px 14px #19283c17,0 1px 3px #19283c0d; font-variant-numeric:tabular-nums}
+#kiosk-planner .be-key {display:flex; flex-wrap:wrap; gap:10px 24px; font-size:14px; margin-bottom:20px}
+#kiosk-planner .be-key span {display:flex; align-items:center; gap:8px}
+#kiosk-planner .be-key span::before {content:"";width:22px;border-top:3px solid #006f66}
+#kiosk-planner .be-key span:nth-child(2)::before {border-color:#ac4813}
+#kiosk-planner .be-key span:nth-child(3)::before {border-top:2px dashed #52687c}
+#kiosk-planner .be-graph svg {width:100%;display:block;overflow:visible}
+#kiosk-planner .be-status {margin-top:20px; line-height:1.6; font-size:.95rem}
+#kiosk-planner .be-status strong {display:block;color:#105379}
+#kiosk-planner .be-status strong span {display:inline-block;white-space:nowrap;margin-left:.3em}
+@media (max-width:480px) {#kiosk-planner .be-status strong span {display:block;margin-left:0}}
+#kiosk-planner .be-controls {margin-top:20px;padding-top:16px;border-top:1px solid #cedfe6}
+#kiosk-planner .be-controls label {display:grid;grid-template-columns:1fr auto; align-items:center; gap:4px 8px; margin:0 0 12px;font-size:.925rem}
+#kiosk-planner .be-controls span {font-weight:700}
+#kiosk-planner input {grid-column:1/-1; width:100%; height:24px; margin:0; accent-color:#086799;cursor:pointer}
+#kiosk-planner button {background:white;color:#075980; border:1px solid #35718d;padding:7px 12px;cursor:pointer;font:inherit;font-size:.9rem}
+#kiosk-planner :focus-visible {outline:3px solid #0874ae;outline-offset:3px}
+@media print {#kiosk-planner {box-shadow:none;padding:0} #kiosk-planner .be-controls {display:none}}
+</style>
 
-<ul>
-<li><strong>Below break-even</strong>, total contribution falls short of fixed costs. At 230 plants, the operating result is $2,300 − $2,500 = <strong>−$200</strong>.</li>
-<li><strong>At break-even</strong>, total contribution exactly covers fixed costs. At 250 plants, operating profit is $2,500 − $2,500 = <strong>$0</strong>.</li>
-<li><strong>Above break-even</strong>, each additional plant contributes $10 to operating profit. At 300 plants, sales exceed break-even by 300 − 250 = 50 plants. Those additional sales generate 50 · $10 = <strong>$500</strong> in operating profit.</li>
-</ul>
-<p>Operating profit measures earnings from regular business activities before income tax. The next step is to estimate how much of the business’s profit remains after tax.</p>
+<figure class="book-figure" id="figure-8-2" aria-labelledby="figure-8-2-caption"><section id="kiosk-planner" aria-label="Monthly sales and costs at the plant kiosk">
+<div class="be-key" aria-hidden="true"><span>Revenue</span><span>Total cost</span><span>Fixed costs</span></div>
+<div class="be-graph"><svg viewBox="0 0 600 381" role="img" aria-label="Break-even. At 250 plants, revenue and total cost both equal $6,250." font-size="14" xmlns="http://www.w3.org/2000/svg"><path d="M79 320L577 320" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="324" text-anchor="end" font-weight="400" fill="#375469">$0</text><path d="M79 259.2L577 259.2" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="263.2" text-anchor="end" font-weight="400" fill="#375469">$3,000</text><path d="M79 198.4L577 198.4" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="202.4" text-anchor="end" font-weight="400" fill="#375469">$6,000</text><path d="M79 137.6L577 137.6" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="141.6" text-anchor="end" font-weight="400" fill="#375469">$9,000</text><path d="M79 76.8L577 76.8" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="80.8" text-anchor="end" font-weight="400" fill="#375469">$12,000</text><path d="M79 16L577 16" fill="none" stroke="#d6e2e9" stroke-width="1" stroke-dasharray="none"/><text x="70" y="20" text-anchor="end" font-weight="400" fill="#375469">$15,000</text><path d="M79 320L79 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="79" y="342" text-anchor="middle" font-weight="400" fill="#375469">0</text><path d="M178.6 320L178.6 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="178.6" y="342" text-anchor="middle" font-weight="400" fill="#375469">100</text><path d="M278.2 320L278.2 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="278.2" y="342" text-anchor="middle" font-weight="400" fill="#375469">200</text><path d="M377.8 320L377.8 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="377.8" y="342" text-anchor="middle" font-weight="400" fill="#375469">300</text><path d="M477.4 320L477.4 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="477.4" y="342" text-anchor="middle" font-weight="400" fill="#375469">400</text><path d="M577 320L577 325" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><text x="577" y="342" text-anchor="middle" font-weight="400" fill="#375469">500</text><text x="328" y="371" text-anchor="middle" font-weight="600" fill="#375469">Plants sold per month</text><path fill="#fbe1ce" d="M79 320V269.33L328 193.33Z"/><path fill="#caede7" d="M577 117.33V66.67L328 193.33Z"/><path d="M79 269.33L577 269.33" fill="none" stroke="#52687c" stroke-width="1.8" stroke-dasharray="6 5"/><path d="M79 320L577 320" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><path d="M79 16L79 320" fill="none" stroke="#668494" stroke-width="1" stroke-dasharray="none"/><path d="M79 320L577 66.67" fill="none" stroke="#006f66" stroke-width="3" stroke-dasharray="none"/><path d="M79 269.33L577 117.33" fill="none" stroke="#ac4813" stroke-width="3" stroke-dasharray="none"/><path d="M328 193.33L328 320" fill="none" stroke="#15384f" stroke-width="1.4" stroke-dasharray="3 4"/><text x="89" y="34" text-anchor="start" font-weight="700" fill="#14374f">Break-even</text><text x="89" y="54" text-anchor="start" font-weight="600" fill="#14374f">250 plants</text><path d="M89 64L328 64" fill="none" stroke="#284b63" stroke-width="1.4" stroke-dasharray="none"/><path d="M328 64L328 193.33" fill="none" stroke="#284b63" stroke-width="1.4" stroke-dasharray="none"/><circle cx="328" cy="193.33" r="6" fill="#14374f" stroke="white" stroke-width="2"/></svg></div>
+<div class="be-status" role="status" aria-atomic="true"><strong>Contribution per plant <span>$25 − $15 = $10</span></strong><span>At 250 plants, revenue and total cost both equal $6,250.</span></div>
+<div class="be-controls" hidden>
+<label>Selling price per plant <span aria-hidden="true">$25</span><input type="range" min="23" max="28" value="25" step="1"></label>
+<label>Variable cost per plant <span aria-hidden="true">$15</span><input type="range" min="12" max="16" value="15" step="1"></label>
+<label>Monthly fixed costs <span aria-hidden="true">$2,500</span><input type="range" min="2000" max="3000" value="2500" step="100"></label>
+<button type="button">Reset to April</button>
+</div>
+</section><figcaption id="figure-8-2-caption"><span class="figure-label">Figure 8-2.</span> The orange area shows a loss. The green area shows a profit. The vertical distance between the two solid lines gives the dollar amount.</figcaption></figure>
+
+
+<script src="assets/js/kiosk-break-even.js" defer></script>
+
+<p><strong>Try a price cut.</strong> Predict what will happen to the break-even point if the price drops to $24. Move only the selling price slider, then check your result against rows 29–31 in the <a href="#chapter-workbook">Chapter 8 workbook</a>.</p>
+<details>
+<summary>How many more plants must the kiosk sell at $24?</summary>
+
+<p>The contribution falls to $24 − $15 = <strong>$9 per plant</strong>. Each sale covers less of the same $2,500 in fixed costs.</p>
+<p><span class="display-equation"><var>q</var> = <math displaystyle="true"><mfrac><mrow><mn>2,500</mn></mrow><mrow><mn>9</mn></mrow></mfrac></math> ≈ 277.78 plants</span></p>
+<p>The kiosk sells whole plants. At 277 plants, the result is 277 · $9 − $2,500 = <strong>−$7</strong>. At 278 plants, the result is 278 · $9 − $2,500 = <strong>$2</strong>.</p>
+<p>Round up to find the first whole quantity that covers all costs. The kiosk now needs <strong>278 − 250 = 28 more plants</strong> to avoid a loss. At $24 each, those 278 plants bring in 278 · $24 = <strong>$6,672</strong>.</p>
+</details>
+
+<p>Select <strong>Reset to April</strong> to restore the $25 price. At 300 plants the kiosk earns $500 in operating profit. How much can the owner keep after income tax? We’ll return to the kiosk in <a href="#after-tax-profit-target">Section 8.6</a> after looking at how businesses pay tax.</p>
 <h2 id="corporate-income-tax">8.4 Corporate Income Tax and After-Tax Profit</h2>
 
 <p>A business’s tax classification determines whether the business or its owners pay federal income tax on its profit.</p>
@@ -401,7 +260,7 @@ Let <var>q</var> be the number of plants needed next month.</p></li>
 <p>The following examples cover regular federal income tax for C corporations.</p>
 <h3 id="corporate-tax-timing">Corporate income tax payments and filing dates</h3>
 
-<p>A music shop sets aside money each month but files one federal income tax return per year. <a class="figure-reference" href="chapter-08.html#figure-8-4">Figure 8-4</a> distinguishes budgeting from payment and filing.</p>
+<p>A music shop sets aside money each month but files one federal income tax return per year. <a class="figure-reference" href="chapter-08.html#figure-8-3">Figure 8-3</a> distinguishes budgeting from payment and filing.</p>
 <style>
 .tax-timeline {max-width:34rem; margin:0; padding:0; list-style:none; break-inside:avoid}
 .tax-timeline li {position:relative; margin:0; padding:0 0 1rem 1.8rem}
@@ -412,11 +271,11 @@ Let <var>q</var> be the number of plants needed next month.</p></li>
 .tax-timeline strong {display:block; color:#105379}
 </style>
 
-<figure class="book-figure" id="figure-8-4" aria-labelledby="figure-8-4-caption"><ol class="tax-timeline" role="list">
+<figure class="book-figure" id="figure-8-3" aria-labelledby="figure-8-3-caption"><ol class="tax-timeline" role="list">
 <li><strong>Monthly · Budget for tax</strong>Set aside the estimated tax on the month’s profit.</li>
 <li><strong>Quarterly · Make estimated payments</strong>When required, pay estimated tax in four installments during the year.</li>
 <li><strong>Annually · File Form 1120</strong>Compare the year’s tax with payments to find the balance due or overpayment.</li>
-</ol><figcaption id="figure-8-4-caption"><span class="figure-label">Figure 8-4.</span> Money set aside in May counts toward the shop’s tax payments only when the shop sends it to the IRS.</figcaption></figure>
+</ol><figcaption id="figure-8-3-caption"><span class="figure-label">Figure 8-3.</span> Money set aside in May counts toward the shop’s tax payments only when the shop sends it to the IRS.</figcaption></figure>
 
 
 <p>See the <a href="https://www.irs.gov/instructions/i1120">IRS instructions for Form 1120</a> for payment requirements and due dates.</p>
@@ -429,9 +288,9 @@ Let <var>q</var> be the number of plants needed next month.</p></li>
 <p>The music shop operates as a U.S. C corporation. Its May net sales were $10,000. Its COGS was $6,000 and operating expenses were $2,500. There were no other income or expense items. For this federal-only estimate, assume all listed expenses are deductible, pretax profit equals taxable income, and there are no tax credits. Use the regular 21% federal corporate income tax rate. How much should the shop reserve, and how much May profit remains after that tax?</p>
 </section>
 
-<p>Subtract COGS and operating expenses from net sales to find pretax profit. Under the stated assumptions, that amount also equals <strong>taxable income</strong>. Apply 21% to taxable income, then subtract the estimated tax from pretax profit. Follow the four amounts in <a class="figure-reference" href="chapter-08.html#figure-8-5">Figure 8-5</a>.</p>
-<figure class="book-figure" id="figure-8-5" aria-labelledby="figure-8-5-caption"><p><img src="assets/img/chapter-08/profit.svg" alt="Four horizontal bars show May net sales of $10,000, gross profit of $4,000, pretax profit of $1,500, and after-tax profit of $1,185, on the same scale."></p>
-<figcaption id="figure-8-5-caption"><span class="figure-label">Figure 8-5.</span> Each bar starts at zero. The drop between successive bars shows the dollars assigned to merchandise cost, operating expenses, or income tax.</figcaption></figure>
+<p>Subtract COGS and operating expenses from net sales to find pretax profit. Under the stated assumptions, that amount also equals <strong>taxable income</strong>. Apply 21% to taxable income, then subtract the estimated tax from pretax profit. Follow the four amounts in <a class="figure-reference" href="chapter-08.html#figure-8-4">Figure 8-4</a>.</p>
+<figure class="book-figure" id="figure-8-4" aria-labelledby="figure-8-4-caption"><p><img src="assets/img/chapter-08/profit.svg" alt="Four horizontal bars show May net sales of $10,000, gross profit of $4,000, pretax profit of $1,500, and after-tax profit of $1,185, on the same scale."></p>
+<figcaption id="figure-8-4-caption"><span class="figure-label">Figure 8-4.</span> Each bar starts at zero. The drop between successive bars shows the dollars assigned to merchandise cost, operating expenses, or income tax.</figcaption></figure>
 
 
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
@@ -496,9 +355,9 @@ Let <var>b</var> be remaining federal tax balance due, in dollars.</p></li>
 </ul></li>
 </ol></section>
 
-<p>In <a class="figure-reference" href="chapter-08.html#figure-8-6">Figure 8-6</a>, the two portions of the annual tax add to $7,560. The company pays only the remaining $560 when it settles this balance.</p>
-<figure class="book-figure" id="figure-8-6" aria-labelledby="figure-8-6-caption"><p><img src="assets/img/chapter-08/corporate-tax-payments.svg" alt="$7,000 of estimated payments and a $560 balance due account for the corporation’s $7,560 federal tax."></p>
-<figcaption id="figure-8-6-caption"><span class="figure-label">Figure 8-6.</span> Estimated payments reduce the unpaid balance. The annual federal corporate income tax stays at $7,560.</figcaption></figure>
+<p>In <a class="figure-reference" href="chapter-08.html#figure-8-5">Figure 8-5</a>, the two portions of the annual tax add to $7,560. The company pays only the remaining $560 when it settles this balance.</p>
+<figure class="book-figure" id="figure-8-5" aria-labelledby="figure-8-5-caption"><p><img src="assets/img/chapter-08/corporate-tax-payments.svg" alt="$7,000 of estimated payments and a $560 balance due account for the corporation’s $7,560 federal tax."></p>
+<figcaption id="figure-8-5-caption"><span class="figure-label">Figure 8-5.</span> Estimated payments reduce the unpaid balance. The annual federal corporate income tax stays at $7,560.</figcaption></figure>
 
 
 <p>The music shop started with profit and estimated the tax. A business setting a sales target can work backward from the profit it wants to keep.</p>
@@ -681,9 +540,9 @@ Let <var>A</var> be after-tax profit in dollars.</p></li>
 <tfoot><tr><th scope="row">After-tax profit</th><td>$165.90</td><td>$94.80</td></tr></tfoot>
 </table></div>
 
-<p>In <a class="figure-reference" href="chapter-08.html#figure-8-7">Figure 8-7</a>, follow the sale weekend from the equal revenue bars to the higher cost of goods sold and the lower after-tax profit.</p>
-<figure class="book-figure" id="figure-8-7" aria-labelledby="figure-8-7-caption"><p><img src="assets/img/chapter-08/puzzle-weekends.svg" alt="Regular versus sale weekend totals are $600 versus $600 in revenue, $270 versus $360 in cost of goods sold, and $165.90 versus $94.80 in after-tax profit."></p>
-<figcaption id="figure-8-7-caption"><span class="figure-label">Figure 8-7.</span> Operating expenses were $120 each weekend. At the 21% federal corporate income tax rate, the extra $90 in merchandise cost reduced after-tax profit by $71.10.</figcaption></figure>
+<p>In <a class="figure-reference" href="chapter-08.html#figure-8-6">Figure 8-6</a>, follow the sale weekend from the equal revenue bars to the higher cost of goods sold and the lower after-tax profit.</p>
+<figure class="book-figure" id="figure-8-6" aria-labelledby="figure-8-6-caption"><p><img src="assets/img/chapter-08/puzzle-weekends.svg" alt="Regular versus sale weekend totals are $600 versus $600 in revenue, $270 versus $360 in cost of goods sold, and $165.90 versus $94.80 in after-tax profit."></p>
+<figcaption id="figure-8-6-caption"><span class="figure-label">Figure 8-6.</span> Operating expenses were $120 each weekend. At the 21% federal corporate income tax rate, the extra $90 in merchandise cost reduced after-tax profit by $71.10.</figcaption></figure>
 
 
 </details>
