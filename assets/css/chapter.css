@@ -132,7 +132,8 @@ input[type=checkbox] { accent-color:#0877ac; }
 .contents-panel summary::-webkit-details-marker { display:none; }
 .contents-link { display:block; padding:9px 10px; font-size:14px; font-weight:600; text-decoration:none; border-radius:0; }
 .sidebar-unit { margin-top:16px; }
-.sidebar-unit h2 { font-size:12px; line-height:1.5; letter-spacing:.02em; margin:0 10px 5px; font-weight:700; }
+.book-sidebar .sidebar-unit h2 { font-size:12px; }
+.sidebar-unit h2 { line-height:1.5; letter-spacing:.02em; margin:0 10px 5px; font-weight:700; }
 .sidebar-unit ul { list-style:none; padding:0; margin:0; }
 .sidebar-unit li { padding:0; margin:0; }
 .sidebar-unit a,.planned-chapter { display:block; padding:4px 10px; border-radius:0; font-size:13px; line-height:1.45; text-decoration:none; }
@@ -443,7 +444,7 @@ input[type=checkbox] { accent-color:#0877ac; }
   padding-bottom: .45em;
   border-bottom: 4px solid #287aa7;
 }
-main.lesson-content > .sidebar-unit > h2 { font-size:14px; }
+main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:inherit; }
 .sidebar-unit h2 > a {
   margin-inline: -10px;
   font: inherit;
