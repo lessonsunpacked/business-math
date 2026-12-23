@@ -145,16 +145,32 @@ input[type=checkbox] { accent-color:#0877ac; }
 .book-sidebar a[aria-current="page"] { background:#c3eaff; color:#084e79; font-weight:650; }
 .reading-pane { min-width:0; }
 .reading-pane .lesson-content,.reading-pane .course-footer { width:min(840px,calc(100% - 72px)); }
-@media(max-width:900px) {
- .book-layout { display:block; }
- .book-sidebar { position:relative; top:auto; z-index:1; overflow:visible; height:auto; max-height:none; border-right:0; border-bottom:1px solid var(--line); padding:0 18px; }
- .contents-panel summary { pointer-events:auto; cursor:pointer; padding:14px 0; margin:0; display:flex; align-items:center; justify-content:space-between; }
- .contents-panel summary::after { content:'+'; font-size:20px; line-height:1; }
- .contents-panel[open] summary::after { content:'−'; }
+@media screen and (max-width:900px) {
+ /* Share the sticky header row, including when the edition wraps. */
+ body { display:grid; grid-template-columns:minmax(0,1fr); }
+ .book-layout { display:contents; }
+ .course-header,.book-sidebar { grid-area:1/1; }
+ .course-header>div { padding-inline:18px 64px; }
+ .book-sidebar {
+   top:0; z-index:3; align-self:stretch; display:grid; align-items:center;
+   height:auto; overflow:visible; background:transparent; border:0; padding:0;
+   pointer-events:none;
+ }
+ .contents-panel > summary {
+   pointer-events:auto; cursor:pointer; width:44px; height:44px;
+   margin:0 8px 0 auto; display:grid; place-items:center; color:var(--ink);
+   font-size:0; letter-spacing:0;
+ }
+ .contents-panel > summary::before,.contents-panel > summary::after {
+   content:""; grid-area:1/1; width:22px; height:2px; background:currentColor; border-radius:2px;
+ }
+ .contents-panel > summary::before { box-shadow:0 -7px,0 7px; }
+ .contents-panel[open] > summary::before { box-shadow:none; transform:rotate(45deg); }
+ .contents-panel[open] > summary::after { transform:rotate(-45deg); }
  .reading-pane { isolation:isolate; }
  .contents-panel > nav {
-   position:absolute; inset:100% 0 auto; background:#eff9ff;
-   max-height:65vh; max-height:min(65dvh,calc(100dvh - 120px));
+   pointer-events:auto; position:absolute; inset:100% 0 auto; background:#eff9ff;
+   max-height:65vh; max-height:min(65dvh,calc(100dvh - 100%));
    overflow:auto; overscroll-behavior:contain; padding:0 18px 20px;
    border-bottom:1px solid var(--line); box-shadow:0 10px 16px -8px #16364a40;
  }
