@@ -34,7 +34,7 @@ Check your course site or ask your instructor which activities count toward your
 
 <h2 id="problem-solving">The four-step problem-solving process</h2>
 
-[Section 3.1](chapter-03.html#problem-solving-process) introduces **Define, Model, Solve, and Interpret (DMSI)**. Suppose a shop earned $800 in revenue and had $650 in expenses. Did it earn a profit?
+[Section 3.1](chapter-03.html#problem-solving-process) introduces **DMSI** (pronounced “DEM-see”). The letters stand for **Define, Model, Solve, and Interpret**. Suppose a shop earned $800 in revenue and had $650 in expenses. Did it earn a profit?
 
 1. **Define.** Name the quantities and their units. Let <var>R</var> be revenue ($800), <var>E</var> expenses ($650), and <var>P</var> profit in dollars.
 2. **Model.** Write the relationship using symbols. <var>P</var> = <var>R</var> − <var>E</var>.

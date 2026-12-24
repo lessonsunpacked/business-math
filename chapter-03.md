@@ -29,7 +29,7 @@ Recognizing a rate or a fee gives you the pieces of an agreement. The next task 
 
 <h2 id="problem-solving-process">3.1 The Four-Step Problem-Solving Process (DMSI)</h2>
 
-Before you reach for a calculator, decide what you need to know. Here you need the cost of the proposed order so you can compare it with $150. A **variable** is a symbol for a quantity, such as the total cost. These four steps take you from the printer’s quote to a decision.
+**DMSI** (pronounced “DEM-see”) stands for Define, Model, Solve, and Interpret. Before you reach for a calculator, decide what you need to know. Here you need the cost of the proposed order so you can compare it with $150. A **variable** is a symbol for a quantity, such as the total cost. These four steps take you from the printer’s quote to a decision.
 
 <!-- figure: dmsi-overview | The four steps of DMSI take a business question from the given information to a decision. -->
 
