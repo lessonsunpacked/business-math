@@ -1,6 +1,42 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 6 — Expenses</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 6 — Expenses</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
+.lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
+.lecture details { min-width:0; }
+.lecture:has(+ .lecture) { margin-bottom:0; }
+.lecture details[open] { width:100%; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture details > summary::before { display:none; }
+.lecture summary::-webkit-details-marker { display:none; }
+.lecture summary:hover { color:#00446d; }
+.lecture summary svg { display:block; flex:none; }
+.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture details[open] summary svg { transform:rotate(90deg); }
+.lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
+@media print { .lecture { display:none; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  for (const box of document.querySelectorAll('.lecture details')) {
+    box.addEventListener('toggle', () => {
+      const frame = box.querySelector('iframe,video');
+      if (!box.open) {
+        if (frame instanceof HTMLVideoElement) frame.pause();
+        frame?.remove();
+      } else if (!frame) {
+        const source = box.querySelector('template');
+        source.after(source.content.cloneNode(true));
+      }
+    });
+  }
+});
+</script></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><a class="course-title" href="index.html" aria-label="Business Mathematics — Book Cover" style="font-size:14px;text-decoration:none">Business Mathematics</a><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><h2 class="contents-link" style="margin:0;color:var(--ink)">Table of Contents</h2><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html" aria-current="page">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><p class="lesson-number">CHAPTER 6</p><h1>Expenses</h1>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Chapter overview (1:55)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>1:55</small></summary>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/9TV7njTtLSE?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Lakeview Print Services prints and delivers documents for local customers. On January 31, its manager wants to know how much it cost to run the business that month. The bank statement shows $950 for rent, an annual insurance payment, and two payments on a new copier. Which amounts belong in January’s expense report?</p>
 <p>An <strong>expense</strong> is the cost of resources used during a period. Lakeview’s rent and copier depreciation are <strong>operating expenses</strong> because they arise from running the business. Interest on the copier loan is a <strong>nonoperating expense</strong> because it arises from financing. Follow Lakeview’s bills and records through the chapter. In Section 6.5 you will classify the expenses. In Section 6.6 you will bring them together in one report.</p>
 <h2>What you will learn</h2>
@@ -19,6 +55,12 @@
 <p id="chapter-workbook"><a href="assets/data/Ch06-Workbook.xlsx" download="Ch06-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 6 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 <h2>6.1 Fixed and Variable Charges</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.1 Fixed and Variable Charges (4:40)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:40</small></summary>
+    <template><iframe title="6.1 Fixed and Variable Charges — Business Mathematics" src="https://www.youtube-nocookie.com/embed/zJZQTwCJFpc?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>The first question in an expense estimate is what makes the bill change. Counting orders helps with a per-order fee. It tells you little about a monthly subscription.</p>
 <section class="scenario" id="scenario-dispatch-bill" aria-labelledby="scenario-dispatch-bill-title">
 <p class="scenario-title" id="scenario-dispatch-bill-title">Scenario · Lakeview’s January dispatch bill</p>
@@ -46,6 +88,12 @@
 
 <p>Lakeview records 480 deliveries as expected and pays the $680 software bill and the $950 rent in January. Both bills cover just that month. Its next bill covers an entire year.</p>
 <h2>6.2 Prepaid Expenses</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.2A Insurance Premiums (4:11)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:11</small></summary>
+    <template><iframe title="6.2A Insurance Premiums — Business Mathematics" src="https://www.youtube-nocookie.com/embed/ILnQAVssc2c?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Lakeview made one payment for 3 policies on January 1. How much protection did it buy, and how much of the bill belongs in January’s expenses?</p>
 <p>An insurance <strong>policy</strong> describes the losses it covers, the dates of coverage (the <strong>term</strong>) and the most the insurer will pay for a covered loss (the <strong>limit</strong>). A <strong>premium</strong> is the price of coverage. A <strong>deductible</strong> is the portion of a covered loss the policyholder pays when it applies. Leave it out of the premium calculation.</p>
 <p>Lakeview’s policy summary covers January 1 through December 31. The rates are illustrative.</p>
@@ -139,6 +187,12 @@
 </ol></section>
 
 <h3>From annual premiums to monthly expense</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.2B Prepaid Expenses (4:42)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:42</small></summary>
+    <template><iframe title="6.2B Prepaid Expenses — Business Mathematics" src="https://www.youtube-nocookie.com/embed/81p7LAK8sFA?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Add the 3 premiums to check the January 1 payment. Use that total in the <a href="#chapter-workbook">Chapter 6 workbook</a>, cell C15 on <strong>Textbook Scenarios</strong>.</p>
 <p>$360 + $540 + $900 = <strong>$1,800</strong></p>
 <section class="scenario" id="scenario-gallery-insurance" aria-labelledby="scenario-gallery-insurance-title">
@@ -176,6 +230,12 @@ Let <var>p</var> be prepaid insurance remaining at January 31, in dollars.</p></
 
 <p>With insurance, the policy dates tell you how long the purchase will benefit the business. Equipment also serves several periods, but its useful life has to be estimated.</p>
 <h2 id="depreciation">6.3 Depreciation of Equipment</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.3A Assets and Straight-Line Depreciation (6:24)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>6:24</small></summary>
+    <template><iframe title="6.3A Assets and Straight-Line Depreciation — Business Mathematics" src="https://www.youtube-nocookie.com/embed/nA-GHdAjLTA?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 
 <p>On <strong>January 1 of Year 1</strong>, Lakeview Print Services buys a copier and puts it into service that same day. The manager expects it to make <strong>240,000 copies over four years</strong> and to have a <strong>$600 salvage value</strong> at the end of that time.</p>
 <p>Lakeview uses <strong>units-of-production depreciation</strong> for its expense reports because it expects the copier’s wear to depend mainly on how many copies it makes. You’ll also calculate straight-line and double-declining-balance depreciation for this same machine to see how the choice of method changes the amount reported each period.</p>
@@ -239,6 +299,12 @@ Let <var>m</var> be depreciation expense for one full month, in dollars.</p></li
 </ol></section>
 
 <h3>Units-of-production depreciation</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.3B Units of Production (5:42)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:42</small></summary>
+    <template><iframe title="6.3B Units of Production — Business Mathematics" src="https://www.youtube-nocookie.com/embed/JjHWPHAqcNo?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <section class="scenario" id="scenario-copier-counter" aria-labelledby="scenario-copier-counter-title">
 <p class="scenario-title" id="scenario-copier-counter-title">Scenario · A busy month at the same copier</p>
 
@@ -285,6 +351,12 @@ Let <var>y</var> be year 1 depreciation, in dollars.</p></li>
 
 
 <h3>Double-declining-balance depreciation</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.3C Double-Declining Balance (5:26)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:26</small></summary>
+    <template><iframe title="6.3C Double-Declining Balance — Business Mathematics" src="https://www.youtube-nocookie.com/embed/p_E6WLABj5s?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <section class="scenario" id="scenario-copier-declining" aria-labelledby="scenario-copier-declining-title">
 <p class="scenario-title" id="scenario-copier-declining-title">Scenario · More benefit in the early years</p>
 
@@ -371,6 +443,12 @@ Let <var>b</var> be book value at the end of year 1, in dollars.</p></li>
 
 <p>Why use the copy counter for January? Dividing the $900 annual expense by 12 gives <strong>$75</strong>, the <em>average</em> per month for year 1. January’s 6,000 copies used more of the copier than an average month, so January’s expense is <strong>$120</strong>.</p>
 <h2>6.4 Monthly Interest Expense</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.4 Monthly Interest Expense (5:32)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:32</small></summary>
+    <template><iframe title="6.4 Monthly Interest Expense — Business Mathematics" src="https://www.youtube-nocookie.com/embed/xbBqkfgLdrQ?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Lakeview borrowed $4,400 toward the cost of its copier. That amount is the <strong>principal</strong>. The amount the lender charges for borrowing it is <strong>interest</strong>. To find the interest expense for January, the manager checks the terms of the loan.</p>
 <section class="scenario" id="scenario-loan-installment" aria-labelledby="scenario-loan-installment-title">
 <p class="scenario-title" id="scenario-loan-installment-title">Scenario · Lakeview finances the copier</p>
@@ -401,6 +479,12 @@ Let <var>b</var> be book value at the end of year 1, in dollars.</p></li>
 <p><span class="display-equation">January payment = $91.67 + $25 = <strong>$116.67</strong></span></p>
 <p>The $91.67 reduces the amount Lakeview owes. Only the $25 interest enters January’s expenses. <a href="chapter-11.html">Chapter 11</a> shows how the split changes when interest depends on the unpaid balance.</p>
 <h2 id="expense-types">6.5 Operating and Nonoperating Expenses</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.5 Classifying Expenses (4:31)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:31</small></summary>
+    <template><iframe title="6.5 Classifying Expenses — Business Mathematics" src="https://www.youtube-nocookie.com/embed/JPw_tUEcR2c?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 
 <p>Two charges can relate to the same copier and belong in different parts of Lakeview’s report. To classify a charge, ask what the business was doing when it incurred the cost. Using equipment to fill orders is part of running a print shop. Borrowing money to buy that equipment is a financing activity.</p>
 <section class="scenario" id="scenario-expense-types" aria-labelledby="scenario-expense-types-title">
@@ -479,6 +563,18 @@ Let <var>b</var> be book value at the end of year 1, in dollars.</p></li>
 </tbody></table></div>
 <p>Lakeview’s January report includes wages, electricity, and the loan interest. Repairs, advertising, and the equipment sale are examples for classification only. The copier’s down payment and the repayment of loan principal belong in the cash column in Section 6.6. The down payment helps purchase an asset, and repaying principal reduces a debt.</p>
 <h2 id="expense-summary">6.6 Monthly and Annual Expenses</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.6A January Expenses and Cash (5:34)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 6.6A January Expenses and Cash <small>5:34</small></summary>
+    <template><iframe title="6.6A January Expenses and Cash — Business Mathematics" src="https://www.youtube-nocookie.com/embed/PJ4J1g3OETU?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 6.6B Annual Expenses and Averages (5:22)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 6.6B Annual Expenses and Averages <small>5:22</small></summary>
+    <template><iframe title="6.6B Annual Expenses and Averages — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7Jy82_oOkow?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 
 <p>A monthly expense report brings together costs from several records. The manager starts with the bills from Section 6.1, adds the insurance used in Section 6.2, the paper used and copier depreciation from Section 6.3, and the interest from Section 6.4. Section 6.5 supplies the remaining two operating expenses from the payroll records and the electricity bill.</p>
 <section class="scenario" id="scenario-flower-studio" aria-labelledby="scenario-flower-studio-title">
@@ -641,6 +737,12 @@ Let <var>E</var> be January total expenses, in dollars.</p></li>
 
 <p>January’s actual expense was <strong>$4,443</strong>, or <strong>$75 above</strong> the monthly average. The January report uses that month’s activity and bills. The average spreads the full year’s expenses evenly across twelve months.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Hands-On Practice (4:49)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:49</small></summary>
+    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/NvTs2EsnB7U?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Now apply Lakeview’s approach to a separate decision. It is considering opening a print-equipment repair counter next year. The proposed counter has its own budget.</p>
 <section class="scenario" id="scenario-repair-counter" aria-labelledby="scenario-repair-counter-title">
 <p class="scenario-title" id="scenario-repair-counter-title">Scenario · Lakeview budgets for a new repair counter</p>
