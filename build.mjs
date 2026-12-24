@@ -177,7 +177,7 @@ function addLectures(body, chapter) {
     body = body.replace(heading, () => `${heading}
 <div class="lecture">
   <details>
-    <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><span aria-hidden="true">▶</span> Watch ${i === 0 ? 'chapter overview' : 'video'} <small>${duration}</small></summary>
+    <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch ${i === 0 ? 'chapter overview' : 'video'} <small>${duration}</small></summary>
     <template><iframe title="${escapeHtml(label)} — Business Mathematics" src="https://www.youtube-nocookie.com/embed/${id}?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>`);
@@ -189,13 +189,13 @@ const lectureHead = `<style>
 .lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
 .lecture details { min-width:0; }
 .lecture details[open] { width:100%; }
-.lecture summary { display:flex; align-items:center; gap:10px; width:fit-content; max-width:100%; cursor:pointer; padding:9px 14px; color:var(--link); font-weight:600; background:var(--check); border:1px solid var(--line); border-radius:7px; list-style:none; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
 .lesson-content .lecture details > summary::before { display:none; }
 .lecture summary::-webkit-details-marker { display:none; }
-.lecture summary:hover { background:#d9effb; }
-.lecture summary span { font-size:.8em; }
+.lecture summary:hover { color:#00446d; }
+.lecture summary svg { display:block; flex:none; }
 .lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
-.lecture details[open] summary span { transform:rotate(90deg); }
+.lecture details[open] summary svg { transform:rotate(90deg); }
 .lecture iframe { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
 @media print { .lecture { display:none; } }
 </style>
