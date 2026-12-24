@@ -1,6 +1,42 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 2 — Fractions, Decimals, and Percentages</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 2 — Fractions, Decimals, and Percentages</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
+.lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
+.lecture details { min-width:0; }
+.lecture:has(+ .lecture) { margin-bottom:0; }
+.lecture details[open] { width:100%; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture details > summary::before { display:none; }
+.lecture summary::-webkit-details-marker { display:none; }
+.lecture summary:hover { color:#00446d; }
+.lecture summary svg { display:block; flex:none; }
+.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture details[open] summary svg { transform:rotate(90deg); }
+.lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
+@media print { .lecture { display:none; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  for (const box of document.querySelectorAll('.lecture details')) {
+    box.addEventListener('toggle', () => {
+      const frame = box.querySelector('iframe,video');
+      if (!box.open) {
+        if (frame instanceof HTMLVideoElement) frame.pause();
+        frame?.remove();
+      } else if (!frame) {
+        const source = box.querySelector('template');
+        source.after(source.content.cloneNode(true));
+      }
+    });
+  }
+});
+</script></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><a class="course-title" href="index.html" aria-label="Business Mathematics — Book Cover" style="font-size:14px;text-decoration:none">Business Mathematics</a><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><h2 class="contents-link" style="margin:0;color:var(--ink)">Table of Contents</h2><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html" aria-current="page">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><p class="lesson-number">CHAPTER 2</p><h1>Fractions, Decimals, and Percentages</h1>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Chapter overview (2:21)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>2:21</small></summary>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/kefPCzgTuko?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Fractions, decimals, and percentages are different ways to express the same share of a whole. In business, identifying that whole matters as much as doing the arithmetic. Comparing packages means finding a price for the same quantity. Comparing a new price with an old one means choosing the price you will measure the change against.</p>
 <p>A supplier offers the same paper cups in two sizes. A pack of 40 costs $3.60. A sleeve of 100 costs $8.50, up from $8.00 last month. You need 200 cups. Which size fills the order for less? How large was the increase in the sleeve price?</p>
 <h2>What you will learn</h2>
@@ -17,6 +53,12 @@ Reversing the division gives 5 cups per dollar, a different but meaningful rate.
 <p id="chapter-workbook"><a href="assets/data/Ch02-Workbook.xlsx" download="Ch02-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 2 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 <h2>2.1 Fractions, Decimals, and Percentages</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.1A Fractions and Equal Shares (5:09)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:09</small></summary>
+    <template><iframe title="2.1A Fractions and Equal Shares — Business Mathematics" src="https://www.youtube-nocookie.com/embed/qPlH4Q7U6XI?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>A stockroom count might say how many trays are ready, while a progress report gives the percentage ready. To translate between them, first decide which trays count as the whole.</p>
 <p>Suppose eight equal trays of cups are ready for a workshop. Three trays are already on the tables. Write the share you have set out as a <strong>fraction</strong>.
 <span class="display-equation">Share of trays on the tables = <math displaystyle="true"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>8</mn></mrow></mfrac></math></span>
@@ -24,6 +66,12 @@ The top number, the <strong>numerator</strong>, counts the 3 trays selected. The
 <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mn>6</mn></mrow><mrow><mn>16</mn></mrow></mfrac></math> = <math displaystyle="true"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>8</mn></mrow></mfrac></math></span>
 These are <strong>equivalent fractions</strong> because they describe the same share of the cups.</p>
 <h3>Decimal place value</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.1B Decimals and Percentages (6:03)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>6:03</small></summary>
+    <template><iframe title="2.1B Decimals and Percentages — Business Mathematics" src="https://www.youtube-nocookie.com/embed/v9KJkp9U2sM?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>In Chapter 1, you read places to the left of the decimal point to count whole items. The same pattern continues to the right when you need to describe part of an item. Each step to the right makes a place worth one tenth as much. Read the columns after the point as tenths, hundredths, and thousandths.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
 <thead>
@@ -105,6 +153,18 @@ Three of eight trays is the larger share. Use these familiar fractions to check 
 <span class="display-equation"><span><math displaystyle="true"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math> = 25%</span> <span><math displaystyle="true"><mfrac><mrow><mn>1</mn></mrow><mrow><mn>2</mn></mrow></mfrac></math> = 50%</span> <span><math displaystyle="true"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>4</mn></mrow></mfrac></math> = 75%</span></span></p>
 <p>Both shares above could be compared once they were expressed in the same form. What if you want to compare prices and the packages hold different numbers of items?</p>
 <h2>2.2 Unit Prices and Proportions</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.2A Ratios and Unit Prices (5:35)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 2.2A Ratios and Unit Prices <small>5:35</small></summary>
+    <template><iframe title="2.2A Ratios and Unit Prices — Business Mathematics" src="https://www.youtube-nocookie.com/embed/jH79L0NzxP4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.2B Proportions and Orders (6:09)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 2.2B Proportions and Orders <small>6:09</small></summary>
+    <template><iframe title="2.2B Proportions and Orders — Business Mathematics" src="https://www.youtube-nocookie.com/embed/fh7F7Ext398?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>A <strong>ratio</strong> compares two quantities in a stated order. In a box with 3 blue markers and 2 black markers, the ratio of blue to black is 3 to 2. To find the share of <em>all</em> markers that are blue, first count the 3 + 2 = 5 markers in the box.
 <span class="display-equation">Share of blue markers = <math displaystyle="true"><mfrac><mrow><mn>3</mn></mrow><mrow><mn>5</mn></mrow></mfrac></math></span>
 Decide whether the second quantity is another group or the whole collection.</p>
@@ -136,6 +196,18 @@ Decide whether the second quantity is another group or the whole collection.</p>
 <p>Package rules still matter. If you need only 40 cups today and can buy only full packages, one $3.60 pack meets that need for the smallest cash outlay. A lower cost per cup can come with a larger purchase.</p>
 <p>A unit price lets you compare two packages today. To describe how much a supplier has raised the price of one package over time, you need a starting point for the comparison.</p>
 <h2>2.3 The Base of a Percentage</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.3A Finding the Part or Rate (5:11)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 2.3A Finding the Part or Rate <small>5:11</small></summary>
+    <template><iframe title="2.3A Finding the Part or Rate — Business Mathematics" src="https://www.youtube-nocookie.com/embed/_LTF_UBONrs?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.3B Percentage Change (6:15)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 2.3B Percentage Change <small>6:15</small></summary>
+    <template><iframe title="2.3B Percentage Change — Business Mathematics" src="https://www.youtube-nocookie.com/embed/QQqITBjVMjI?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>The <strong>base</strong> is the quantity that counts as 100%. Say it aloud before calculating. “Thirty percent of 80 seats are reserved” makes all 80 seats the base. Multiply the base by the percentage written as a decimal to find the reserved seats.
 <span class="display-equation">80 × 0.30 = <strong>24 seats</strong></span>
 To find what percentage 24 seats represent, divide the part by the base.
@@ -148,6 +220,12 @@ Check by rebuilding the new price. A 6.25% increase on $8.00 adds $0.50, and $8.
 <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mo>−</mo><mo>$</mo><mn>0.50</mn></mrow><mrow><mo>$</mo><mn>8.50</mn></mrow></mfrac></math> ≈ <strong>−5.88%</strong></span>
 The negative sign tells you the direction. In words, the price decreased by about 5.88%.</p>
 <h3>Original price before a discount</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 2.3C Original Price (5:33)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:33</small></summary>
+    <template><iframe title="2.3C Original Price — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7pcOdkyUicE?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>A supplier offers a 20% discount. The invoice shows a sale price of $68. What was the original price?</p>
 <p>The discount takes away 20% of the original price. The buyer pays <strong>100% − 20% = 80%</strong> of that price. Write 80% as 0.80.</p>
 <p><span class="display-equation">0.80 · Original price = $68</span></p>
@@ -155,6 +233,12 @@ The negative sign tells you the direction. In words, the price decreased by abou
 <p>Check the result against the invoice. The discount is 0.20 · $85 = $17, leaving $85 − $17 = <strong>$68</strong>. Adding 20% to $68 would use the sale price as the base.</p>
 <p>A purchasing decision can involve both comparisons at once. A buyer may need to check a price increase and still decide which package to order.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Hands-On Practice (6:45)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>6:45</small></summary>
+    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/ghK_wIqnwO0?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Use the price history to check what changed, then compare the amounts you would actually spend. You need 120 envelopes. A 30-count pack costs $3.30. A 60-count box that used to cost $6.00 now costs $6.30. Assume you can buy whole packages in either size.</p>
 <ol>
 <li>Find each current price in cents per envelope. Keep the full unit price for the comparison.</li>
