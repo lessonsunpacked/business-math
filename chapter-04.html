@@ -1,6 +1,42 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 4 — Inventory Costs</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 4 — Inventory Costs</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
+.lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
+.lecture details { min-width:0; }
+.lecture:has(+ .lecture) { margin-bottom:0; }
+.lecture details[open] { width:100%; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture details > summary::before { display:none; }
+.lecture summary::-webkit-details-marker { display:none; }
+.lecture summary:hover { color:#00446d; }
+.lecture summary svg { display:block; flex:none; }
+.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture details[open] summary svg { transform:rotate(90deg); }
+.lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
+@media print { .lecture { display:none; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  for (const box of document.querySelectorAll('.lecture details')) {
+    box.addEventListener('toggle', () => {
+      const frame = box.querySelector('iframe,video');
+      if (!box.open) {
+        if (frame instanceof HTMLVideoElement) frame.pause();
+        frame?.remove();
+      } else if (!frame) {
+        const source = box.querySelector('template');
+        source.after(source.content.cloneNode(true));
+      }
+    });
+  }
+});
+</script></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><a class="course-title" href="index.html" aria-label="Business Mathematics — Book Cover" style="font-size:14px;text-decoration:none">Business Mathematics</a><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><h2 class="contents-link" style="margin:0;color:var(--ink)">Table of Contents</h2><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html" aria-current="page">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><p class="lesson-number">CHAPTER 4</p><h1>Inventory Costs</h1>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Chapter overview (2:01)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>2:01</small></summary>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/ApAWD4l6FeU?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>A business needs to know how much it has invested in the goods it holds for sale. These goods are its <strong>inventory</strong>. Knowing what one item cost helps a manager set a selling price. Knowing what the unsold items cost tells the manager how much money is still tied up in stock.</p>
 <p>Even identical items can cost different amounts if a supplier changes its price between orders. Consider the decision facing a campus shop after two deliveries.</p>
 <section class="scenario" id="scenario-tote-deliveries" aria-labelledby="scenario-tote-deliveries-title">
@@ -22,6 +58,12 @@
 <p id="chapter-workbook"><a href="assets/data/Ch04-Workbook.xlsx" download="Ch04-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 4 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 <h2>4.1 Manufacturing</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.1 Manufacturing (5:10)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:10</small></summary>
+    <template><iframe title="4.1 Manufacturing — Business Mathematics" src="https://www.youtube-nocookie.com/embed/OCU_k2frsRM?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p><strong>Manufacturing</strong> means turning materials into finished goods. A workshop that cuts canvas and sews it into tote bags is a manufacturer. The owner may have one record of what it cost to make a whole batch. How can that record tell her what it cost to make one bag?</p>
 <section class="scenario" id="scenario-tote-production" aria-labelledby="scenario-tote-production-title">
 <p class="scenario-title" id="scenario-tote-production-title">Scenario · Making tote bags</p>
@@ -47,6 +89,12 @@
 
 <p>The workshop now has 1,000 finished totes at a production cost of $8 each, including the freight on the materials. The campus shop orders 750 of those totes. For the shop, the starting figure is the price the workshop charges for the finished bags.</p>
 <h2>4.2 Purchasing for Resale</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.2 Purchasing for Resale (5:04)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:04</small></summary>
+    <template><iframe title="4.2 Purchasing for Resale — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7pfP48dVD2c?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p><strong>Purchasing for resale</strong> means buying finished goods to sell to customers. The campus shop’s buyer orders totes by the case, and the supplier offers a discount on that quantity. To find the purchase cost, the buyer needs to read both the price and the discount terms.</p>
 <section class="scenario" id="scenario-tote-discount" aria-labelledby="scenario-tote-discount-title">
 <p class="scenario-title" id="scenario-tote-discount-title">Scenario · Discount on a tote order</p>
@@ -79,6 +127,12 @@
 
 <p>The $8,100 in Section 4.2 covers the totes themselves. To finish the receiving record, the shop also needs to account for the trip from the supplier to its door.</p>
 <h2>4.3 Freight and Shipping</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.3 Freight and Shipping (5:31)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:31</small></summary>
+    <template><iframe title="4.3 Freight and Shipping — Business Mathematics" src="https://www.youtube-nocookie.com/embed/P6u-PUMr64s?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>The totes involve two shipments. Before production, a carrier brings canvas and handles from the materials supplier to the workshop. The $300 delivery fee in Section 4.1 is the <strong>freight charge</strong> for that first trip. After production, a carrier takes 750 finished totes from the workshop to the campus shop. Who pays for this second trip, and how does it affect the shop’s cost per tote?</p>
 <section class="scenario" id="scenario-tote-freight" aria-labelledby="scenario-tote-freight-title">
 <p class="scenario-title" id="scenario-tote-freight-title">Scenario · Who pays the freight on 750 totes?</p>
@@ -139,6 +193,12 @@ Let <var>x</var><sub>D</sub> be the shop’s delivered cost per bag under FOB de
 <p>When the workshop sells the 750 totes, it records their $6,000 production cost (750 bags at $8 each) as <strong>cost of goods sold (COGS)</strong>. That amount already includes the bags’ share of the $300 materials delivery. Under the FOB destination alternative, the workshop would also record the $900 trip to the shop as a <strong>delivery expense</strong>. Its COGS for the sale would still be $6,000.</p>
 <p>Now look at the same shipment from the shop’s side. At receiving, the totes are inventory. As customers buy them, the shop transfers the cost assigned to the bags sold from inventory to its own COGS. How much of Friday’s sale comes from each shipment?</p>
 <h2>4.4 Inventory Valuation</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.4A Inventory Cost Layers (5:20)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:20</small></summary>
+    <template><iframe title="4.4A Inventory Cost Layers — Business Mathematics" src="https://www.youtube-nocookie.com/embed/nkithpWdhmE?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p><strong>Inventory valuation</strong> assigns costs to the goods still on hand. When identical bags arrive at different prices, counting the bags left on the shelf gives you their quantity but leaves their dollar value unresolved. To assign a cost to Friday’s sales, start with the receiving record. The shop tracked both deliveries, and all bags were available before any were sold. There was no beginning stock, no loss, and no return. Each shipment creates a <strong>cost layer</strong>: a group of units received at the same unit cost.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
 <thead>
@@ -162,6 +222,12 @@ Let <var>x</var><sub>D</sub> be the shop’s delivered cost per bag under FOB de
 <p>The cost assigned to bags that have been sold is <strong>cost of goods sold (COGS)</strong>. The cost still attached to unsold bags is <strong>ending inventory</strong>. The selling price never enters this calculation. Each bag belongs to one of these two groups.</p>
 <p>The shop could assign the oldest purchase costs first, assign the newest costs first, or average the costs of all available bags. The following methods show what each choice does to the <em>same</em> sale. The method determines which costs leave inventory. A customer could take a bag from the front of the shelf without anyone knowing which shipment it physically came from.</p>
 <h3>First in, first out (FIFO)</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.4B FIFO (5:56)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:56</small></summary>
+    <template><iframe title="4.4B FIFO — Business Mathematics" src="https://www.youtube-nocookie.com/embed/fNB197YYUnM?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Start with the oldest cost layer. Use as many units from it as the sale requires. If that layer runs out, fill the rest of the sale from the next layer. Here, selling 400 bags uses all 250 units from the earlier lot and 150 units from the later lot.</p>
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
 <li><strong>Define.</strong>
@@ -201,6 +267,12 @@ Let <var>y</var> be the cost of the bags left in inventory, in dollars.</p></li>
 <p>You can now trace the shop’s $900 freight bill through Friday’s records. Each bag in the later lot carries $1.20 of freight. Under FIFO, only 150 bags from that lot have sold, so $180 of freight is in COGS. The other 600 bags still carry $720 of freight in ending inventory. Had the workshop paid for delivery under FOB destination at the same merchandise price, the shop’s Friday COGS would have been $3,620 instead of $3,800. The $180 difference is the freight on the bags from that lot counted as sold.</p>
 <p>FIFO used up the earlier, lower-priced layer. What would the records show if the shop charged the newest costs to the sale first?</p>
 <h3>Last in, first out (LIFO)</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.4C LIFO (6:19)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>6:19</small></summary>
+    <template><iframe title="4.4C LIFO — Business Mathematics" src="https://www.youtube-nocookie.com/embed/xCDJd4tDkYE?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Start with the most recent cost layer and work backward if necessary. The shop received 750 bags in its later shipment, enough to cover the entire sale of 400. The earlier layer therefore stays intact in the ending inventory calculation.</p>
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
 <li><strong>Define.</strong>
@@ -238,6 +310,12 @@ Let <var>y</var> be the cost of the bags left in inventory, in dollars.</p></li>
 
 <p>Both methods so far have kept the two purchase prices separate. A shop can also give every available bag a share of the combined cost of the two deliveries.</p>
 <h3>Weighted-average cost</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.4D Weighted Average (5:44)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:44</small></summary>
+    <template><iframe title="4.4D Weighted Average — Business Mathematics" src="https://www.youtube-nocookie.com/embed/-uUEW79o5Yk?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>A weighted average gives each <strong>bag</strong> equal weight, so a larger shipment contributes more to the average. Divide the <strong>total cost available</strong> by the <strong>total units available</strong>, then use that unit rate for both the sold and unsold bags. Simply averaging the two price tags would give each shipment equal influence even though one brought in three times as many bags. If a unit rate repeats as a decimal, carry the unrounded rate through the calculation and round the final dollar amounts to cents.</p>
 <section class="process-callout" aria-label="DMSI problem-solving process"><p class="process-title">DMSI</p><ol>
 <li><strong>Define.</strong>
@@ -321,6 +399,12 @@ Let <var>y</var> be the cost of the bags left in inventory, in dollars.</p></li>
 <p>The later shipment cost more per bag. FIFO uses the earlier $8 cost first, so it gives the lowest COGS here. LIFO uses the later $12 cost first, so it gives the highest. Weighted average falls between them. In each row, COGS and ending inventory still add up to the same $11,000.</p>
 <p><strong>Before calculating COGS or ending inventory, identify the inventory method the business uses or the problem specifies.</strong> If you know only that 400 bags sold, you know the quantity. When purchase costs differ, you also need the method to determine which dollar amount to report.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Hands-On Practice (5:46)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:46</small></summary>
+    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7PdIezqljd0?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Now put the receiving and sales records together. The cost you enter when a shipment arrives will help you work out the cost to assign when some of those mugs sell.</p>
 <section class="scenario" id="scenario-mug-stock" aria-labelledby="scenario-mug-stock-title">
 <p class="scenario-title" id="scenario-mug-stock-title">Scenario · Receiving and selling mugs</p>
