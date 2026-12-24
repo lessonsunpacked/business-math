@@ -179,7 +179,6 @@ function addLectures(body, chapter) {
   <details>
     <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><span aria-hidden="true">▶</span> Watch ${i === 0 ? 'chapter overview' : 'video'} <small>${duration}</small></summary>
     <template><iframe title="${escapeHtml(label)} — Business Mathematics" src="https://www.youtube-nocookie.com/embed/${id}?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
-    <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube ↗</a>
   </details>
 </div>`);
   }
@@ -197,8 +196,7 @@ const lectureHead = `<style>
 .lecture summary span { font-size:.8em; }
 .lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
 .lecture details[open] summary span { transform:rotate(90deg); }
-.lecture iframe { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 6px; }
-.lecture a { font-size:.94em; }
+.lecture iframe { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
 @media print { .lecture { display:none; } }
 </style>
 <script>
