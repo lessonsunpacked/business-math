@@ -193,12 +193,13 @@ const lectureHead = `<style>
 .lecture details { min-width:0; }
 .lecture details[open] { width:100%; }
 .lecture summary { display:flex; align-items:center; gap:10px; width:fit-content; max-width:100%; cursor:pointer; padding:9px 14px; color:var(--link); font-weight:600; background:var(--check); border:1px solid var(--line); border-radius:7px; list-style:none; }
+.lesson-content .lecture details > summary::before { display:none; }
 .lecture summary::-webkit-details-marker { display:none; }
 .lecture summary:hover { background:#d9effb; }
 .lecture summary span { font-size:.8em; }
 .lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
 .lecture details[open] summary span { transform:rotate(90deg); }
-.lecture iframe { display:block; width:100%; aspect-ratio:16/9; border:0; margin:12px 0 6px; }
+.lecture iframe { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 6px; }
 .lecture a { font-size:.94em; }
 @media print { .lecture { display:none; } }
 </style>
