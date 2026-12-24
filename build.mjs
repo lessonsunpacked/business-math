@@ -149,7 +149,6 @@ const coverStyles = `<style>
 // Map published lectures to exact headings, before the book styles its practice headings.
 const lectures = {
   'chapter-01': {
-    playlist: 'PLeZF6KxoA_8s',
     videos: [
       ['Math Essentials', '2gfs59yJg30', '2:07'],
       ['1.1 Place Value', 'MSOFDtOlM_Y', '5:38'],
@@ -175,14 +174,13 @@ function addLectures(body, chapter) {
       throw new Error('Invalid lecture or heading: ' + topic);
     }
     const label = i === 0 ? 'Chapter overview' : topic;
-    const playlist = i === 0 ? `<a class="lecture-list" href="https://www.youtube.com/playlist?list=${group.playlist}" target="_blank" rel="noopener">Chapter ${chapter.number} playlist ↗</a>` : '';
     body = body.replace(heading, () => `${heading}
 <div class="lecture">
   <details>
     <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><span aria-hidden="true">▶</span> Watch ${i === 0 ? 'chapter overview' : 'video'} <small>${duration}</small></summary>
     <template><iframe title="${escapeHtml(label)} — Business Mathematics" src="https://www.youtube-nocookie.com/embed/${id}?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
     <a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">Watch on YouTube ↗</a>
-  </details>${playlist}
+  </details>
 </div>`);
   }
   return body;
