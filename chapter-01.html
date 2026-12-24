@@ -2,6 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 1 — Math Essentials</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
 .lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
 .lecture details { min-width:0; }
+.lecture:has(+ .lecture) { margin-bottom:0; }
 .lecture details[open] { width:100%; }
 .lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
 .lesson-content .lecture details > summary::before { display:none; }
@@ -10,15 +11,16 @@
 .lecture summary svg { display:block; flex:none; }
 .lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
 .lecture details[open] summary svg { transform:rotate(90deg); }
-.lecture iframe { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
+.lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
 @media print { .lecture { display:none; } }
 </style>
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   for (const box of document.querySelectorAll('.lecture details')) {
     box.addEventListener('toggle', () => {
-      const frame = box.querySelector('iframe');
+      const frame = box.querySelector('iframe,video');
       if (!box.open) {
+        if (frame instanceof HTMLVideoElement) frame.pause();
         frame?.remove();
       } else if (!frame) {
         const source = box.querySelector('template');
