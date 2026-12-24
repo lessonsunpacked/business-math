@@ -1,6 +1,42 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 10 — Annuities</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 10 — Annuities</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
+.lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
+.lecture details { min-width:0; }
+.lecture:has(+ .lecture) { margin-bottom:0; }
+.lecture details[open] { width:100%; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture details > summary::before { display:none; }
+.lecture summary::-webkit-details-marker { display:none; }
+.lecture summary:hover { color:#00446d; }
+.lecture summary svg { display:block; flex:none; }
+.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture details[open] summary svg { transform:rotate(90deg); }
+.lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
+@media print { .lecture { display:none; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  for (const box of document.querySelectorAll('.lecture details')) {
+    box.addEventListener('toggle', () => {
+      const frame = box.querySelector('iframe,video');
+      if (!box.open) {
+        if (frame instanceof HTMLVideoElement) frame.pause();
+        frame?.remove();
+      } else if (!frame) {
+        const source = box.querySelector('template');
+        source.after(source.content.cloneNode(true));
+      }
+    });
+  }
+});
+</script></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><a class="course-title" href="index.html" aria-label="Business Mathematics — Book Cover" style="font-size:14px;text-decoration:none">Business Mathematics</a><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><h2 class="contents-link" style="margin:0;color:var(--ink)">Table of Contents</h2><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html" aria-current="page">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><p class="lesson-number">CHAPTER 10</p><h1>Annuities</h1>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Chapter overview (1:45)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>1:45</small></summary>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/SGMbILRLsFI?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>In Chapter 9, you followed one sum from a starting date to an ending date. Suppose you start from zero and put $100 into a retirement account at the end of every month. When retirement arrives, the first $100 has had years to grow. The last $100 has just arrived. How much will all those deposits be worth together?</p>
 <p>A series of equal payments made at regular intervals is called an <strong>annuity</strong>. Retirement planning gives us two ways to use this idea. While you work, the payments can be deposits into your account. After you retire, they can be withdrawals from that same account. The day you retire connects the two calculations.</p>
 <h2>What you will learn</h2>
@@ -43,6 +79,18 @@
 </style>
 
 <h2>10.1 Future Value of Multiple Deposits</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 10.1A Timing the Deposits (4:13)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 10.1A Timing the Deposits <small>4:13</small></summary>
+    <template><iframe title="10.1A Timing the Deposits — Business Mathematics" src="https://www.youtube-nocookie.com/embed/d-elYiUM79Y?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 10.1B The Future Value Factor (3:53)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 10.1B The Future Value Factor <small>3:53</small></summary>
+    <template><iframe title="10.1B The Future Value Factor — Business Mathematics" src="https://www.youtube-nocookie.com/embed/gPJEVfyu4Q0?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>An <strong>ordinary annuity</strong> has a payment at the end of each payment interval. An <strong>annuity due</strong> has its payment at the beginning. Maya chooses month-end deposits. In the model, the balance already in the account grows first, and her new deposit goes in afterward.</p>
 <section class="scenario" id="scenario-first-three-deposits" aria-labelledby="scenario-first-three-deposits-title">
 <p class="scenario-title" id="scenario-first-three-deposits-title">Scenario · Maya starts saving for retirement</p>
@@ -168,6 +216,12 @@ Let <var>n</var> count the month-end deposits and <var>FV</var><sub><var>n</var>
 </tr>
 </tbody></table></div>
 <h2>10.2 Retirement Savings from Regular Deposits</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 10.2A Retirement Savings (4:34)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:34</small></summary>
+    <template><iframe title="10.2A Retirement Savings — Business Mathematics" src="https://www.youtube-nocookie.com/embed/X2S1rMy6DFc?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>First count what comes out of Maya’s pocket. Forty years means 480 monthly deposits. At $100 each, she will put in <strong>$48,000</strong>. What will those deposits grow to? At the end of Month 480, her first deposit will have grown for 479 months and her last for zero. Use the future value formula from Section 10.1 with <var>n</var> = 480.</p>
 <section class="scenario" id="scenario-retirement-balance" aria-labelledby="scenario-retirement-balance-title">
 <p class="scenario-title" id="scenario-retirement-balance-title">Scenario · Read the balance on retirement day</p>
@@ -199,6 +253,12 @@ Let <var>G</var> be total investment growth, in dollars.</p></li>
 </ol></section>
 
 <h3>Monthly and semimonthly deposits</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 10.2B Frequency and Starting Age (5:19)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:19</small></summary>
+    <template><iframe title="10.2B Frequency and Starting Age — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7BYVuvIWm1U?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Maya could transfer $100 at the end of each month, or transfer $50 halfway through the month and another $50 at month-end. This twice-a-month schedule is called semimonthly. She budgets the same $1,200 per year either way. Will the balances at 65 be equal?</p>
 <p>Start each plan at age 25 with $0 and make each deposit at the end of its compounding period. Assume a 6% nominal annual return compounded at the deposit frequency shown. If <var>p</var> is the number of compounding periods per year, divide 6% by <var>p</var> to find the rate per compounding period and multiply 40 years by <var>p</var> to count the deposits. Use the unrounded rate in the future value formula.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table id="deposit-schedules" aria-label="Monthly and semimonthly savings over 40 years">
@@ -252,6 +312,12 @@ Balance after 360 deposits ≈ $100,451.50</p>
 </aside>
 
 <h2>10.3 Monthly Withdrawals in Retirement</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 10.3A Withdrawals at Zero Return (3:49)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>3:49</small></summary>
+    <template><iframe title="10.3A Withdrawals at Zero Return — Business Mathematics" src="https://www.youtube-nocookie.com/embed/uC21QAMRwPQ?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Fast-forward to Maya’s 65th birthday. After 40 years of saving, she can start using the money. She can vary her withdrawals as her expenses change. If she chooses to take the same amount at the end of every month, those payments form an ordinary annuity. To find the size of each payment, she first needs to decide how long she wants the money to last.</p>
 <p>Maya’s final $100 deposit brings her balance to $199,149.07. On her savings timeline, that balance is <var>FV</var><sub>480</sub>. Her retirement timeline starts on the same day, so the same $199,149.07 becomes <var>PV</var><sub>0</sub>. How much monthly income can that starting balance provide?</p>
 <figure class="book-figure" id="figure-10-2" aria-labelledby="figure-10-2-caption"><p><img src="assets/img/chapter-10/retirement-handoff.svg" alt="Age 25 to 65 spans 480 monthly deposits. At age 65 the same $199,149.07 ends the savings phase and starts a 240-month withdrawal phase to age 85."></p>
@@ -290,6 +356,12 @@ Balance after 360 deposits ≈ $100,451.50</p>
 </ol></section>
 
 <h3 id="withdrawal-growth-comparison">Withdrawals and investment returns in retirement</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 10.3B Withdrawals with Growth (5:16)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:16</small></summary>
+    <template><iframe title="10.3B Withdrawals with Growth — Business Mathematics" src="https://www.youtube-nocookie.com/embed/OWcHFvzv6I4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 
 <p>Here <var>w</var> is the amount Maya withdraws each month, expressed as a positive number. Suppose the balance earns a steady monthly return, <var>r</var>, greater than zero. The money set aside at retirement for the first withdrawal grows for one month. Discount that withdrawal by one month to find its value at retirement.
 <span class="display-equation">Present value = <math displaystyle="true" style="font-family: inherit"><mfrac><mtext><var>w</var></mtext><mrow><mn>1</mn><mo>+</mo><mi>r</mi></mrow></mfrac></math></span>
@@ -336,6 +408,18 @@ The second withdrawal is two months away, so discount it for two months. Continu
 <p>With the assumed return, Maya can withdraw about $1,426.77 each month for 20 years. She adjusts the last payment for rounding so that <var>FV</var><sub>240</sub> = $0 immediately after the final withdrawal.</p>
 <p><a href="chapter-11.html">Section 11.2</a> uses the same relationship to find a loan payment. The starting balance is the amount borrowed, and each payment reduces the balance after interest accrues.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Practice A Saving from Every Paycheck (4:55)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Practice A Saving from Every Paycheck <small>4:55</small></summary>
+    <template><iframe title="Practice A Saving from Every Paycheck — Business Mathematics" src="https://www.youtube-nocookie.com/embed/dAQ_0e-NZy4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Practice B Finding the Required Deposit (4:21)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Practice B Finding the Required Deposit <small>4:21</small></summary>
+    <template><iframe title="Practice B Finding the Required Deposit — Business Mathematics" src="https://www.youtube-nocookie.com/embed/I_bqKtTlHf8?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <section class="scenario" id="scenario-payday-deposits" aria-labelledby="scenario-payday-deposits-title">
 <p class="scenario-title" id="scenario-payday-deposits-title">Scenario · Save $50 from every paycheck</p>
 

@@ -1,6 +1,42 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 11 — Loans and Mortgages</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 11 — Loans and Mortgages</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
+.lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
+.lecture details { min-width:0; }
+.lecture:has(+ .lecture) { margin-bottom:0; }
+.lecture details[open] { width:100%; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture details > summary::before { display:none; }
+.lecture summary::-webkit-details-marker { display:none; }
+.lecture summary:hover { color:#00446d; }
+.lecture summary svg { display:block; flex:none; }
+.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture details[open] summary svg { transform:rotate(90deg); }
+.lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
+@media print { .lecture { display:none; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  for (const box of document.querySelectorAll('.lecture details')) {
+    box.addEventListener('toggle', () => {
+      const frame = box.querySelector('iframe,video');
+      if (!box.open) {
+        if (frame instanceof HTMLVideoElement) frame.pause();
+        frame?.remove();
+      } else if (!frame) {
+        const source = box.querySelector('template');
+        source.after(source.content.cloneNode(true));
+      }
+    });
+  }
+});
+</script></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><a class="course-title" href="index.html" aria-label="Business Mathematics — Book Cover" style="font-size:14px;text-decoration:none">Business Mathematics</a><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><h2 class="contents-link" style="margin:0;color:var(--ink)">Table of Contents</h2><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html" aria-current="page">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><p class="lesson-number">CHAPTER 11</p><h1>Loans and Mortgages</h1>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Chapter overview (1:18)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>1:18</small></summary>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/F2-JyB0xLV8?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Imagine you’re thinking about buying your first home. You’ve saved enough to pay part of the price up front as a <strong>down payment</strong>. How will you cover the rest? One option is to borrow the remaining amount from a bank or credit union. With a <strong>mortgage</strong>, your home serves as <strong>collateral</strong>, the property you pledge to secure the loan. You borrow the money at closing and repay it in monthly <strong>installments</strong>. Part of each payment covers interest, and the rest reduces the amount you owe.</p>
 <p>The down payment is only part of the cash you need up front. You also need to budget for <strong>closing costs</strong>, the costs of completing the purchase and the loan. Examples include appraisal fees, title insurance premiums, prepaid homeowners insurance, and prepaid interest.</p>
 <p>Before choosing a mortgage, shop around. Ask two or three lenders for a Loan Estimate for the same loan amount, loan type, and term. Compare their interest rates and lender fees side by side. Now suppose two lenders offer to lend you the same amount for that home. One quotes a lower monthly payment. It might fit your budget better, but how many payments will you make, and how much interest will you pay by the time you pay off the loan?</p>
@@ -17,6 +53,12 @@
 <p id="chapter-workbook"><a href="assets/data/Ch11-Workbook.xlsx" download="Ch11-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 11 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 <h2>11.1 Cash at Closing and the Loan Amount</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 11.1 Cash at Closing (3:27)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>3:27</small></summary>
+    <template><iframe title="11.1 Cash at Closing — Business Mathematics" src="https://www.youtube-nocookie.com/embed/mTL2wdzxViY?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>How much of the home price does the buyer need to borrow? The <strong>down payment</strong> is the part of the price the buyer pays up front with their own money. In this example, the buyer pays closing costs separately and borrows the rest of the home price. Subtract the down payment from the purchase price to find the <strong>original loan principal</strong>. Interest is calculated on the principal still owed.</p>
 <section class="scenario" id="scenario-home-purchase" aria-labelledby="scenario-home-purchase-title">
 <p class="scenario-title" id="scenario-home-purchase-title">Scenario · Separate cash at closing from the loan</p>
@@ -48,6 +90,12 @@ Let <var>P</var> be the original loan principal, in dollars.</p></li>
 </ol></section>
 
 <h2>11.2 Fixed Monthly Loan Payments</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 11.2A Fixed Monthly Loan Payments (3:55)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>3:55</small></summary>
+    <template><iframe title="11.2A Fixed Monthly Loan Payments — Business Mathematics" src="https://www.youtube-nocookie.com/embed/4F3J1pYeWo4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>In Section 11.1, the buyer borrowed $237,500. What happens when the buyer makes the first monthly payment? Part of the payment covers the month’s interest. The rest repays part of the original loan, so next month the buyer owes a little less. Paying down the principal this way over a series of payments is called <strong>amortization</strong>. A <strong>fully amortizing loan</strong> has payments sized so that the balance reaches $0 immediately after the last scheduled payment.</p>
 <p>Think back to Maya’s withdrawals in Section 10.3. Maya starts with money she owns and takes out the same amount at each month-end. After her last withdrawal, her savings balance is $0. The homebuyer starts with money owed and pays the lender at each month-end. After the last payment, the debt balance is $0. Both streams of equal month-end payments are <strong>ordinary annuities</strong>.</p>
 <p>The closest match is the retirement example in which Maya’s remaining savings earn a return. Each month, the return increases her balance before she withdraws money. For the mortgage, interest increases the amount owed before the buyer makes a payment. The calculation follows the same steps in both cases. Here the starting balance is $237,500. What equal monthly payment will bring the debt down to $0 by the end of the loan term?</p>
@@ -78,6 +126,12 @@ Let <var>P</var> be the original loan principal, in dollars.</p></li>
 </ol></section>
 
 <h3>From the mortgage payment to the monthly budget</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 11.2B The Housing Budget (4:20)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:20</small></summary>
+    <template><iframe title="11.2B The Housing Budget — Business Mathematics" src="https://www.youtube-nocookie.com/embed/yqBocjGvThw?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Suppose the local assessor values this home for tax purposes at 40% of its price. An exemption reduces the assessed value by $4,000. The rates are hypothetical.</p>
 <p>Assessed value = $250,000 · 0.40 = $100,000</p>
 <p>Taxable value = $100,000 − $4,000 = $96,000</p>
@@ -122,6 +176,12 @@ Let <var>P</var> be the original loan principal, in dollars.</p></li>
 </tbody></table></div>
 <p>If the lender collects taxes and homeowners insurance through an <strong>escrow account</strong>, it sets that money aside to pay the bills. Count those amounts once. Pay the HOA separately. Only the $1,423.93 of principal and interest enters the loan schedule.</p>
 <h2>11.3 The Amortization Schedule</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 11.3A Reading a Loan Statement (4:05)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:05</small></summary>
+    <template><iframe title="11.3A Reading a Loan Statement — Business Mathematics" src="https://www.youtube-nocookie.com/embed/Ii9uPgPiVFY?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>The $1,423.93 from Section 11.2 is the monthly payment toward principal and interest. How much less will the buyer owe after making that payment? An <strong>amortization schedule</strong> tracks the loan balance one payment at a time. Interest is calculated on the balance owed at the start of the month. The rest of the payment reduces principal. Carry the closing balance into the next row.</p>
 <section class="scenario" id="scenario-first-mortgage-payment" aria-labelledby="scenario-first-mortgage-payment-title">
 <p class="scenario-title" id="scenario-first-mortgage-payment-title">Scenario · Read the first mortgage statement</p>
@@ -192,6 +252,12 @@ Let <var>E</var> be the closing balance, in dollars.</p></li>
 </tbody></table></div>
 <p>Month 1 ends at $237,263.57. Carry that exact amount into Month 2. At 0.5%, the new interest charge rounds to $1,186.32, leaving $237.61 of the $1,423.93 payment to reduce principal. With the same payment, $1.18 more goes toward principal in Month 2.</p>
 <h3>Amortization schedules in Excel</h3>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 11.3B Amortization in Excel (3:35)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>3:35</small></summary>
+    <template><iframe title="11.3B Amortization in Excel — Business Mathematics" src="https://www.youtube-nocookie.com/embed/IpAHl4Qenp0?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p>Open the <strong>Compare</strong> sheet in the <a href="#chapter-workbook">Chapter 11 Workbook</a> to see the loan terms and the three payment plans. Leave the inputs unchanged for the first comparison. On <strong>Monthly</strong>, row 11 is Month 1. Select each cell to see its formula.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
 <thead>
@@ -229,6 +295,12 @@ Let <var>E</var> be the closing balance, in dollars.</p></li>
 
 <p>The interest line falls because each month’s 0.5% rate applies to a smaller opening balance. With the regular payment fixed at $1,423.93, every dollar less in interest leaves another dollar to repay principal. In <strong>Month 223</strong>, principal first exceeds interest. In that payment, <strong>$715.43</strong> reduces the debt and <strong>$708.50</strong> pays interest.</p>
 <h2 id="buy-lease">11.4 Buying vs. Leasing a Vehicle</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 11.4A Buying or Leasing an SUV (4:00)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> 11.4A Buying or Leasing an SUV <small>4:00</small></summary>
+    <template><iframe title="11.4A Buying or Leasing an SUV — Business Mathematics" src="https://www.youtube-nocookie.com/embed/IVW5tGE-dPU?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 
 <p>The mortgage schedule shows when the borrower makes the last payment and owns the home debt-free. Now consider a vehicle. If a lease has a lower monthly payment than a loan, what will you own after that last payment?</p>
 <p>A business needs a $46,000 SUV for 5 years and wants to own it outright after 3. With excellent credit, the owner can finance the purchase at 3.99% APR or lease the SUV and exercise a $27,000 purchase option. These are illustrative offers.</p>
