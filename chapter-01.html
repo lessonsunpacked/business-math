@@ -1,6 +1,41 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 1 — Math Essentials</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script></head>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Business Mathematics textbook by Ethan Akarapunchai."><meta name="author" content="Ethan Akarapunchai"><title>Chapter 1 — Math Essentials</title><link rel="stylesheet" href="assets/css/chapter.css?v=93b074a45d18"><script src="assets/js/chapter.js?v=746062f43f54" defer></script><style>
+.lecture { display:flex; flex-wrap:wrap; gap:8px 20px; align-items:center; margin:0 0 18px; font-size:1rem; }
+.lecture details { min-width:0; }
+.lecture details[open] { width:100%; }
+.lecture summary { display:flex; align-items:center; gap:10px; width:fit-content; max-width:100%; cursor:pointer; padding:9px 14px; color:var(--link); font-weight:600; background:var(--check); border:1px solid var(--line); border-radius:7px; list-style:none; }
+.lecture summary::-webkit-details-marker { display:none; }
+.lecture summary:hover { background:#d9effb; }
+.lecture summary span { font-size:.8em; }
+.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture details[open] summary span { transform:rotate(90deg); }
+.lecture iframe { display:block; width:100%; aspect-ratio:16/9; border:0; margin:12px 0 6px; }
+.lecture a { font-size:.94em; }
+@media print { .lecture { display:none; } }
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  for (const box of document.querySelectorAll('.lecture details')) {
+    box.addEventListener('toggle', () => {
+      const frame = box.querySelector('iframe');
+      if (!box.open) {
+        frame?.remove();
+      } else if (!frame) {
+        const source = box.querySelector('template');
+        source.after(source.content.cloneNode(true));
+      }
+    });
+  }
+});
+</script></head>
 <body><a class="skip-link" href="#lesson">Skip to content</a><header class="course-header"><div style="display:block;padding-block:10px;line-height:1.4"><a class="course-title" href="index.html" aria-label="Business Mathematics — Book Cover" style="font-size:14px;text-decoration:none">Business Mathematics</a><small class="book-edition" style="display:block;font-size:12px;color:#314f62">First Edition · 2026 · <span style="white-space:nowrap">Lessons Unpacked</span></small></div></header><div class="book-layout"><aside class="book-sidebar"><details class="contents-panel" open><summary>Contents</summary><nav aria-label="Textbook contents"><h2 class="contents-link" style="margin:0;color:var(--ink)">Table of Contents</h2><section class="sidebar-unit"><h2>Before You Begin</h2><ul><li><a class="front-matter-link" href="copyright-and-licensing.html">Copyright and Licensing</a></li><li><a class="front-matter-link" href="preface.html">Preface</a></li><li><a class="front-matter-link" href="how-to-use.html">How to Use This Book</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-i.html">Part I — Mathematical Foundations</a></h2><ul><li><a href="chapter-01.html" aria-current="page">Chapter 1 — Math Essentials</a></li><li><a href="chapter-02.html">Chapter 2 — Fractions, Decimals, and Percentages</a></li><li><a href="chapter-03.html">Chapter 3 — Mathematical Equations in Business</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-ii.html">Part II — Business Operations</a></h2><ul><li><a href="chapter-04.html">Chapter 4 — Inventory Costs</a></li><li><a href="chapter-05.html">Chapter 5 — Payroll</a></li><li><a href="chapter-06.html">Chapter 6 — Expenses</a></li><li><a href="chapter-07.html">Chapter 7 — Pricing and Revenue</a></li><li><a href="chapter-08.html">Chapter 8 — Profit and Taxes</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iii.html">Part III — Financing and Investing</a></h2><ul><li><a href="chapter-09.html">Chapter 9 — Time Value of Money</a></li><li><a href="chapter-10.html">Chapter 10 — Annuities</a></li><li><a href="chapter-11.html">Chapter 11 — Loans and Mortgages</a></li><li><a href="chapter-12.html">Chapter 12 — Stocks and Bonds</a></li></ul></section><section class="sidebar-unit"><h2><a href="part-iv.html">Part IV — Business Analysis</a></h2><ul><li><a href="chapter-13.html">Chapter 13 — Financial Statements</a></li><li><a href="chapter-14.html">Chapter 14 — Statistics and Probability</a></li></ul></section><section class="sidebar-unit"><h2>Appendices</h2><ul><li><a href="appendix-a.html">Appendix A — Exercise Solutions</a></li></ul></section></nav></details></aside><div class="reading-pane"><main id="lesson" class="lesson-content"><p class="lesson-number">CHAPTER 1</p><h1>Math Essentials</h1>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Chapter overview (2:07)"><span aria-hidden="true">▶</span> Watch chapter overview <small>2:07</small></summary>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/2gfs59yJg30?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=2gfs59yJg30" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details><a class="lecture-list" href="https://www.youtube.com/playlist?list=PLeZF6KxoA_8s" target="_blank" rel="noopener">Chapter 1 playlist ↗</a>
+</div>
 <p>A store manager counts fewer items on the shelf than the inventory system shows. A purchasing assistant checks whether a supplier applied a discount to each item or to the entire order. A warehouse employee needs to pack 29 notebooks for shipment.</p>
 <p>In each case, a calculation is only part of the decision. If each carton holds 6 notebooks, the employee can fill 4 cartons and still have 5 notebooks left. How many cartons should the employee set aside to ship the entire order?</p>
 <p>This chapter reviews the mathematics behind decisions like these. We’ll start with how to read a count, then use arithmetic to check records, plan shipments, and verify charges.</p>
@@ -18,6 +53,13 @@
 <p id="chapter-workbook"><a href="assets/data/Ch01-Workbook.xlsx" download="Ch01-Workbook.xlsx"><svg aria-hidden="true" focusable="false" width="1.15em" height="1.15em" viewBox="0 0 24 24" style="vertical-align:-.22em;margin-right:.35em" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="M3 8h18M3 14.5h18M9 8v13M15.5 8v13"/><path d="M3 4h18v4H3z" fill="currentColor" fill-opacity=".17" stroke="none"/></svg>Download Chapter 1 Workbook (.xlsx)</a> to follow along with the examples in Excel or Google Sheets.</p>
 
 <h2>1.1 Place Value</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.1 Place Value (5:38)"><span aria-hidden="true">▶</span> Watch video <small>5:38</small></summary>
+    <template><iframe title="1.1 Place Value — Business Mathematics" src="https://www.youtube-nocookie.com/embed/MSOFDtOlM_Y?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=MSOFDtOlM_Y" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p>A supply room has <strong>525 pencils</strong> in stock. The first 5 represents 500 pencils. The last 5 represents just 5 pencils. The position of each digit determines its <strong>place value</strong>.</p>
 <p>The decimal system uses ten digits, 0 through 9. Start at the right with the ones place. Each place to the left is worth ten times as much as the place immediately to its right.</p>
 <p>Picture five cartons holding 100 pencils each, two bundles holding 10 each, and five loose pencils. <strong>Expanded form</strong> records what each group contributes.</p>
@@ -40,6 +82,13 @@
 <p><strong>Try it.</strong> Add commas to 3050020, then read the number aloud. Check your grouping from the right: 020, then 050, then 3. The result is <strong>3,050,020</strong>, or three million, fifty thousand, twenty.</p>
 <p>The inventory system records both the number of pencils on hand and any adjustments. How would you record a shortage of 3 pencils?</p>
 <h2>1.2 Integers on a Number Line</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.2 Integers on a Number Line (6:11)"><span aria-hidden="true">▶</span> Watch video <small>6:11</small></summary>
+    <template><iframe title="1.2 Integers on a Number Line — Business Mathematics" src="https://www.youtube-nocookie.com/embed/mCylTJVuSNs?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=mCylTJVuSNs" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p>Suppose the system shows 525 pencils, but you count 522. To correct the record, enter <strong>−3</strong>. If you had counted 528 instead, the adjustment would be <strong>+3</strong>.</p>
 <p>The <strong>whole numbers</strong> begin at 0 and continue with 1, 2, 3, and so on. The <strong>integers</strong> include the whole numbers and the negative numbers −1, −2, −3, and so on. You can write a positive adjustment as +3 or 3. Zero is neither positive nor negative.</p>
 <p>On a <strong>number line</strong>, mark zero and choose equally spaced tick marks. In the figure below, each step is one unit. Positive integers are to the right of zero and negative integers are to the left. The arrows show that the line continues in both directions.</p>
@@ -55,6 +104,13 @@
 <p>The question determines what to report. “Which integers are allowed?” asks for those six values. “How far apart are the endpoints?” asks for the five steps from −2 to 3. In statistics, the <strong>range of a data set</strong> means the greatest observed value minus the least. If the observed extremes are −2 and 3, that range is 5 units.</p>
 <p>Once you’ve checked the counts for individual locations, how do you find the total stock on hand?</p>
 <h2>1.3 Addition</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.3 Addition (6:06)"><span aria-hidden="true">▶</span> Watch video <small>6:06</small></summary>
+    <template><iframe title="1.3 Addition — Business Mathematics" src="https://www.youtube-nocookie.com/embed/NwnJF8SbhsA?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=NwnJF8SbhsA" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p><strong>Addition</strong> combines amounts measured in the same unit. The numbers being added are <strong>addends</strong>, and the result is their <strong>sum</strong>. At another location, one cabinet contains 268 pencils and another contains 157. To find the total, add 268 + 157. Start in the ones column so that any full group of ten can be passed to the next column.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
 <thead>
@@ -85,6 +141,13 @@
 <p>Addition can also apply a signed change. If the count is 12 and a correction of −4 is posted, start at 12 and move four steps left: <strong>12 + (−4) = 8</strong>. Starting at −4 and adding 7 sends you seven steps right. Four steps take you to zero and the remaining three take you to 3.</p>
 <p>Once you know the total on hand, you can use it to answer a different question: how many supplies will still be there after someone takes a share?</p>
 <h2>1.4 Subtraction and Differences</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.4 Subtraction and Differences (5:44)"><span aria-hidden="true">▶</span> Watch video <small>5:44</small></summary>
+    <template><iframe title="1.4 Subtraction and Differences — Business Mathematics" src="https://www.youtube-nocookie.com/embed/fnRrpU8dxO4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=fnRrpU8dxO4" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p><strong>Subtraction</strong> finds the <strong>difference</strong> between two amounts. The two cabinets in Section 1.3 held 425 pencils altogether. After you hand out 168 pencils, how many remain?</p>
 <p>To calculate <strong>425 − 168</strong>, start in the ones column. When a column has too few units to subtract, exchange 1 unit from the next place to the left for 10 units in the current place.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
@@ -116,6 +179,13 @@
 <p>Order matters. If the shelf holds 12 units and the record shows 15, the difference <em>actual minus recorded</em> is <strong>12 − 15 = −3</strong>. The minus sign identifies a shortage. Subtracting a negative reverses a decrease. If a balance of 8 already includes an incorrect adjustment of −4, removing that adjustment gives <strong>8 − (−4) = 12</strong>.</p>
 <p>So far you have worked with individual counts and changes. Supplies often arrive in trays or cartons that all hold the same number. That regularity gives you a shorter way to count.</p>
 <h2>1.5 Multiplication and Equal Groups</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.5 Multiplication and Equal Groups (5:16)"><span aria-hidden="true">▶</span> Watch video <small>5:16</small></summary>
+    <template><iframe title="1.5 Multiplication and Equal Groups — Business Mathematics" src="https://www.youtube-nocookie.com/embed/jAVmLm06zx4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=jAVmLm06zx4" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p><strong>Multiplication</strong> gives the total for equal-sized groups. The numbers multiplied are <strong>factors</strong>, and the result is the <strong>product</strong>. With four trays of six markers each, 4 × 6 means 6 + 6 + 6 + 6, or <strong>24 markers</strong>. Carry the unit through the calculation: trays times markers per tray gives markers.</p>
 <p>You can switch the order of the factors and get the same product. This is the <strong>commutative property of multiplication</strong>. Four trays of six markers and six trays of four markers group the markers differently, but both hold 24.</p>
 <p><strong>4 × 6 = 6 × 4 = 24</strong></p>
@@ -125,6 +195,13 @@
 <p>The customer’s bill decreases by <strong>$12</strong>.</p>
 <p>A packing record may give you the total number of items instead. You can work backward from that total to find the number of groups or the size of each group.</p>
 <h2>1.6 Division and Remainders</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.6 Division and Remainders (7:10)"><span aria-hidden="true">▶</span> Watch video <small>7:10</small></summary>
+    <template><iframe title="1.6 Division and Remainders — Business Mathematics" src="https://www.youtube-nocookie.com/embed/YG0P0K7Bozs?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=YG0P0K7Bozs" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p><strong>Division</strong> can answer two different questions. If you share 24 notebooks equally among 6 people, each person gets 4 notebooks. If you put 24 notebooks into stacks of 6, you make 4 stacks. Both questions use the same calculation.
 <span class="display-equation"><math displaystyle="true"><mfrac><mrow><mn>24</mn></mrow><mrow><mn>6</mn></mrow></mfrac></math> = <strong>4</strong></span>
 The question tells you whether 4 counts notebooks per person or stacks.</p>
@@ -174,6 +251,13 @@ The remainder counts notebooks. The fraction describes how much of one carton th
 <p>Check the first quotient by multiplying back. A positive 3 times −4 gives −12.</p>
 <p>Equal groups also appear in displays. A square display has as many tiles across as it has down, which makes the same number appear twice in the multiplication.</p>
 <h2>1.7 Powers and Roots</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.7 Powers and Roots (5:58)"><span aria-hidden="true">▶</span> Watch video <small>5:58</small></summary>
+    <template><iframe title="1.7 Powers and Roots — Business Mathematics" src="https://www.youtube-nocookie.com/embed/4YEOQI5WMRk?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=4YEOQI5WMRk" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p>When planning a display, you might know its dimensions and need the total number of items. You can also work backward from the available items to find the dimensions.</p>
 <h3>Squares and square roots</h3>
 <p>A retailer plans a square display with 5 tiles along each side. How many tiles will fill the display?</p>
@@ -189,6 +273,13 @@ The remainder counts notebooks. The fraction describes how much of one carton th
 <p><span class="display-equation">∛8 = <strong>2 blocks per edge</strong></span></p>
 <p>You’ll use powers again in <a href="chapter-09.html">Chapter 9</a> to calculate growth over several interest periods. For now, consider what happens when a purchase involves more than one operation.</p>
 <h2>1.8 Order of Operations and Grouping</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 1.8 Order of Operations and Grouping (6:43)"><span aria-hidden="true">▶</span> Watch video <small>6:43</small></summary>
+    <template><iframe title="1.8 Order of Operations and Grouping — Business Mathematics" src="https://www.youtube-nocookie.com/embed/0KhOb8au_Ko?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=0KhOb8au_Ko" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p>Your shop needs 4 signs for a sidewalk sale. The print shop charges $12 per sign and lets you choose one coupon.</p>
 <ul>
 <li><strong>Coupon A</strong> takes $3 off the entire order.</li>
@@ -259,6 +350,13 @@ Four signs at $9 cost $36. <strong>Coupon B saves $9 more</strong> than Coupon A
 
 <p>On a coupon, grouping tells you which price changes. On a receipt, it helps you tell the individual purchases and credits apart before checking the final charge.</p>
 <h2 class="guided-demo-heading"><span class="guided-demo-icon" aria-hidden="true">▶</span><span><span class="guided-demo-kicker">End of Chapter</span>Hands-On Practice</span></h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch Hands-On Practice (6:42)"><span aria-hidden="true">▶</span> Watch video <small>6:42</small></summary>
+    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/0bObgnE1kaY?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <a href="https://www.youtube.com/watch?v=0bObgnE1kaY" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+  </details>
+</div>
 <p>You bought supplies for a workshop. Your duplicate receipt shows 3 notebooks at $8 each and a $12 line total for 2 identical packs of pens. The price per pack is missing. The shop applied a $5 return credit. There were no other charges. Your card statement shows $31.</p>
 <ol>
 <li>How should the credit affect the charge? Write one expression for the amount due.</li>
