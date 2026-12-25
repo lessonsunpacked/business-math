@@ -218,12 +218,12 @@ const lectureHead = `<style>
 .lecture details { min-width:0; }
 .lecture:has(+ .lecture) { margin-bottom:0; }
 .lecture details[open] { width:100%; }
-.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:7px 14px; box-sizing:border-box; border-radius:9px; background:#007e79; color:#fff; font-weight:600; cursor:pointer; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:7px 14px; box-sizing:border-box; border-radius:9px; background:#80dfff; color:#093e65; font-weight:600; cursor:pointer; }
 .lesson-content .lecture details > summary::before { display:none; }
 .lecture summary::-webkit-details-marker { display:none; }
-.lesson-content .lecture summary:hover { background:#00645f; color:#fff; }
+.lesson-content .lecture summary:hover { background:#63d4ff; color:#093e65; }
 .lesson-content .lecture summary:focus-visible { outline:3px solid #165679; outline-offset:3px; }
-.lecture summary svg path { fill:#007e79; }
+.lecture summary svg path { fill:#fff; }
 .lecture summary svg { display:block; flex:none; }
 .lecture summary small { font-size:.86em; font-weight:500; color:inherit; font-variant-numeric:tabular-nums; }
 .lecture details[open] summary svg { transform:rotate(90deg); }
