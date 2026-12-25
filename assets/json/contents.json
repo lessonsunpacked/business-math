@@ -152,6 +152,16 @@
       "id": "appendix-a",
       "title": "Appendix A — Exercise Solutions",
       "source": "appendix-a.md"
+    },
+    {
+      "id": "appendix-b",
+      "title": "Appendix B — Glossary",
+      "source": "appendix-b.md"
+    },
+    {
+      "id": "appendix-c",
+      "title": "Appendix C — Formula Reference",
+      "source": "appendix-c.md"
     }
   ],
   "parts": [
