@@ -4,12 +4,14 @@
 .lecture details { min-width:0; }
 .lecture:has(+ .lecture) { margin-bottom:0; }
 .lecture details[open] { width:100%; }
-.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:7px 14px; box-sizing:border-box; border-radius:9px; background:#ad430d; color:#fff; font-weight:600; cursor:pointer; }
 .lesson-content .lecture details > summary::before { display:none; }
 .lecture summary::-webkit-details-marker { display:none; }
-.lecture summary:hover { color:#00446d; }
+.lesson-content .lecture summary:hover { background:#8d3508; color:#fff; }
+.lesson-content .lecture summary:focus-visible { outline:3px solid #165679; outline-offset:3px; }
+.lecture summary svg path { fill:#ad430d; }
 .lecture summary svg { display:block; flex:none; }
-.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture summary small { font-size:.86em; font-weight:500; color:inherit; font-variant-numeric:tabular-nums; }
 .lecture details[open] summary svg { transform:rotate(90deg); }
 .lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
 @media print { .lecture { display:none; } }
@@ -34,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="lecture">
   <details>
     <summary aria-label="Watch Chapter overview (2:01)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>2:01</small></summary>
-    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/ApAWD4l6FeU?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/NUcoMEtQS7Y?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>A business needs to know how much it has invested in the goods it holds for sale. These goods are its <strong>inventory</strong>. Knowing what one item cost helps a manager set a selling price. Knowing what the unsold items cost tells the manager how much money is still tied up in stock.</p>
@@ -61,7 +63,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="lecture">
   <details>
     <summary aria-label="Watch 4.1 Manufacturing (5:10)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:10</small></summary>
-    <template><iframe title="4.1 Manufacturing — Business Mathematics" src="https://www.youtube-nocookie.com/embed/OCU_k2frsRM?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="4.1 Manufacturing — Business Mathematics" src="https://www.youtube-nocookie.com/embed/p-YG9EZZfq4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p><strong>Manufacturing</strong> means turning materials into finished goods. A workshop that cuts canvas and sews it into tote bags is a manufacturer. The owner may have one record of what it cost to make a whole batch. How can that record tell her what it cost to make one bag?</p>
@@ -92,7 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="lecture">
   <details>
     <summary aria-label="Watch 4.2 Purchasing for Resale (5:04)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:04</small></summary>
-    <template><iframe title="4.2 Purchasing for Resale — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7pfP48dVD2c?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="4.2 Purchasing for Resale — Business Mathematics" src="https://www.youtube-nocookie.com/embed/Oqy3V37KmJU?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p><strong>Purchasing for resale</strong> means buying finished goods to sell to customers. The campus shop’s buyer orders totes by the case, and the supplier offers a discount on that quantity. To find the purchase cost, the buyer needs to read both the price and the discount terms.</p>
@@ -130,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="lecture">
   <details>
     <summary aria-label="Watch 4.3 Freight and Shipping (5:31)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:31</small></summary>
-    <template><iframe title="4.3 Freight and Shipping — Business Mathematics" src="https://www.youtube-nocookie.com/embed/P6u-PUMr64s?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="4.3 Freight and Shipping — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7NgOPmR_L3Y?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>The totes involve two shipments. Before production, a carrier brings canvas and handles from the materials supplier to the workshop. The $300 delivery fee in Section 4.1 is the <strong>freight charge</strong> for that first trip. After production, a carrier takes 750 finished totes from the workshop to the campus shop. Who pays for this second trip, and how does it affect the shop’s cost per tote?</p>
@@ -193,6 +195,12 @@ Let <var>x</var><sub>D</sub> be the shop’s delivered cost per bag under FOB de
 <p>When the workshop sells the 750 totes, it records their $6,000 production cost (750 bags at $8 each) as <strong>cost of goods sold (COGS)</strong>. That amount already includes the bags’ share of the $300 materials delivery. Under the FOB destination alternative, the workshop would also record the $900 trip to the shop as a <strong>delivery expense</strong>. Its COGS for the sale would still be $6,000.</p>
 <p>Now look at the same shipment from the shop’s side. At receiving, the totes are inventory. As customers buy them, the shop transfers the cost assigned to the bags sold from inventory to its own COGS. How much of Friday’s sale comes from each shipment?</p>
 <h2>4.4 Inventory Valuation</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 4.4 Inventory Valuation (23:09)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>23:09</small></summary>
+    <template><iframe title="4.4 Inventory Valuation — Business Mathematics" src="https://www.youtube-nocookie.com/embed/y5ULVxu__78?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 <p><strong>Inventory valuation</strong> assigns costs to the goods still on hand. When identical bags arrive at different prices, counting the bags left on the shelf gives you their quantity but leaves their dollar value unresolved. To assign a cost to Friday’s sales, start with the receiving record. The shop tracked both deliveries, and all bags were available before any were sold. There was no beginning stock, no loss, and no return. Each shipment creates a <strong>cost layer</strong>: a group of units received at the same unit cost.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
 <thead>
@@ -378,7 +386,7 @@ Let <var>y</var> be the cost of the bags left in inventory, in dollars.</p></li>
 <div class="lecture">
   <details>
     <summary aria-label="Watch Hands-On Practice (5:46)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:46</small></summary>
-    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7PdIezqljd0?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/Cn2aUDE16F4?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>Now put the receiving and sales records together. The cost you enter when a shipment arrives will help you work out the cost to assign when some of those mugs sell.</p>

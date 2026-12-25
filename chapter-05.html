@@ -4,12 +4,14 @@
 .lecture details { min-width:0; }
 .lecture:has(+ .lecture) { margin-bottom:0; }
 .lecture details[open] { width:100%; }
-.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:4px 0; color:var(--link); font-weight:600; }
+.lesson-content .lecture summary { display:flex; align-items:center; gap:9px; width:fit-content; max-width:100%; min-height:44px; padding:7px 14px; box-sizing:border-box; border-radius:9px; background:#ad430d; color:#fff; font-weight:600; cursor:pointer; }
 .lesson-content .lecture details > summary::before { display:none; }
 .lecture summary::-webkit-details-marker { display:none; }
-.lecture summary:hover { color:#00446d; }
+.lesson-content .lecture summary:hover { background:#8d3508; color:#fff; }
+.lesson-content .lecture summary:focus-visible { outline:3px solid #165679; outline-offset:3px; }
+.lecture summary svg path { fill:#ad430d; }
 .lecture summary svg { display:block; flex:none; }
-.lecture summary small { font-size:.86em; font-weight:500; color:var(--muted); font-variant-numeric:tabular-nums; }
+.lecture summary small { font-size:.86em; font-weight:500; color:inherit; font-variant-numeric:tabular-nums; }
 .lecture details[open] summary svg { transform:rotate(90deg); }
 .lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; min-height:200px; border:0; margin:12px 0 0; }
 @media print { .lecture { display:none; } }
@@ -34,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="lecture">
   <details>
     <summary aria-label="Watch Chapter overview (2:04)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch chapter overview <small>2:04</small></summary>
-    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/G3WkSgBpPWI?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="Chapter overview — Business Mathematics" src="https://www.youtube-nocookie.com/embed/8DBokJ1j0hw?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p><strong>Payroll</strong> is the process a business uses to work out what employees have earned, make deductions, and pay them. Employees may earn an hourly wage, receive a salary, or earn a commission on sales. The way someone is paid determines what records you need to check their earnings. Once you know those earnings, you can trace what came out before the deposit reached the bank. A business may also hire a freelancer for a particular job. You’ll also follow the employee and the freelancer through their year-end federal tax forms.</p>
@@ -56,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
 <div class="lecture">
   <details>
     <summary aria-label="Watch 5.1 The Pay Statement (4:47)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:47</small></summary>
-    <template><iframe title="5.1 The Pay Statement — Business Mathematics" src="https://www.youtube-nocookie.com/embed/f9NwtN656aI?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="5.1 The Pay Statement — Business Mathematics" src="https://www.youtube-nocookie.com/embed/NOP0fqO2OMo?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>A deposit tells you how much arrived. A pay statement lets you trace that amount back to the work that earned it. Start with a week in which every paid hour earns the same rate.</p>
@@ -103,7 +105,7 @@ Let <var>n</var> be net pay for the week, in dollars.</p></li>
 <div class="lecture">
   <details>
     <summary aria-label="Watch 5.2 Regular and Overtime Pay (4:45)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:45</small></summary>
-    <template><iframe title="5.2 Regular and Overtime Pay — Business Mathematics" src="https://www.youtube-nocookie.com/embed/WiRAJ98q7u0?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="5.2 Regular and Overtime Pay — Business Mathematics" src="https://www.youtube-nocookie.com/embed/TNSqorROuDw?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>When a week includes hours at two rates, the total hours alone cannot tell you gross pay. A split timecard makes it easier to see which dollars belong to which hours.</p>
@@ -144,7 +146,7 @@ Let <var>n</var> be net pay for the week, in dollars.</p></li>
 <div class="lecture">
   <details>
     <summary aria-label="Watch 5.3 Annual Salary and Pay Periods (4:48)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:48</small></summary>
-    <template><iframe title="5.3 Annual Salary and Pay Periods — Business Mathematics" src="https://www.youtube-nocookie.com/embed/9NlSRTF2axg?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="5.3 Annual Salary and Pay Periods — Business Mathematics" src="https://www.youtube-nocookie.com/embed/2ZovGhOOtkc?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>An annual offer and a pay statement describe different spans of time. To check the earnings on one statement, find the number of payments in the agreement.</p>
@@ -176,7 +178,7 @@ Let <var>n</var> be net pay for the week, in dollars.</p></li>
 <div class="lecture">
   <details>
     <summary aria-label="Watch 5.4 Sales Commissions (5:14)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:14</small></summary>
-    <template><iframe title="5.4 Sales Commissions — Business Mathematics" src="https://www.youtube-nocookie.com/embed/kETZ_RdeKlA?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="5.4 Sales Commissions — Business Mathematics" src="https://www.youtube-nocookie.com/embed/rSsceBoNAFg?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>A <strong>commission</strong> is pay based on sales. Some employees earn it in addition to a fixed base amount. Reading the agreement carefully matters when an order is canceled or merchandise is returned.</p>
@@ -211,7 +213,7 @@ Let <var>n</var> be net pay for the week, in dollars.</p></li>
 <div class="lecture">
   <details>
     <summary aria-label="Watch 5.5 Freelance Pay (5:13)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:13</small></summary>
-    <template><iframe title="5.5 Freelance Pay — Business Mathematics" src="https://www.youtube-nocookie.com/embed/HZz-TgPyJws?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="5.5 Freelance Pay — Business Mathematics" src="https://www.youtube-nocookie.com/embed/f4cQEtBMI8w?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 
@@ -253,6 +255,12 @@ Let <var>p</var> be the total this client paid Sam during the year, in dollars.<
 </ol></section>
 
 <h2 id="personal-income-tax">5.6 Federal Individual Income Tax Brackets</h2>
+<div class="lecture">
+  <details>
+    <summary aria-label="Watch 5.6 Federal Individual Income Tax Brackets (12:06)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>12:06</small></summary>
+    <template><iframe title="5.6 Federal Individual Income Tax Brackets — Business Mathematics" src="https://www.youtube-nocookie.com/embed/7B9hYQK4DKg?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+  </details>
+</div>
 
 <p>Rae’s employer withheld federal income tax from each paycheck. At year-end, how can she tell whether those payments cover her federal income tax? Follow three forms from payroll to filing.</p>
 <div class="table-scroll" role="region" aria-label="Data table" tabindex="0"><table>
@@ -406,7 +414,7 @@ Let <var>T</var> be her estimated federal income tax before credits and payments
 <div class="lecture">
   <details>
     <summary aria-label="Watch 5.7 Self-Employment Tax (5:42)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>5:42</small></summary>
-    <template><iframe title="5.7 Self-Employment Tax — Business Mathematics" src="https://www.youtube-nocookie.com/embed/rW6uPTyoOQQ?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="5.7 Self-Employment Tax — Business Mathematics" src="https://www.youtube-nocookie.com/embed/oonRQp5xbak?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 
@@ -451,7 +459,7 @@ Let <var>s</var> be estimated SE tax, in dollars.</p></li>
 <div class="lecture">
   <details>
     <summary aria-label="Watch Hands-On Practice (4:40)"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="currentColor"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg> Watch video <small>4:40</small></summary>
-    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/jDHW_l2nBjQ?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
+    <template><iframe title="Hands-On Practice — Business Mathematics" src="https://www.youtube-nocookie.com/embed/lYzGI9A4clo?playsinline=1" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></template>
   </details>
 </div>
 <p>This time you have a timecard and a proposed bank deposit. Build the earnings lines before you look at the deductions.</p>
