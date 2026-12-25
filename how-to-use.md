@@ -36,10 +36,12 @@ Check your course site or ask your instructor which activities count toward your
 
 [Section 3.1](chapter-03.html#problem-solving-process) introduces **DMSI** (pronounced “DEM-see”). The letters stand for **Define, Model, Solve, and Interpret**. Suppose a shop earned $800 in revenue and had $650 in expenses. Did it earn a profit?
 
-1. **Define.** Name the quantities and their units. Let <var>R</var> be revenue ($800), <var>E</var> expenses ($650), and <var>P</var> profit in dollars.
-2. **Model.** Write the relationship using symbols. <var>P</var> = <var>R</var> − <var>E</var>.
-3. **Solve.** Substitute the values. <var>P</var> = $800 − $650 = $150.
-4. **Interpret.** The shop earned a profit of $150 after covering its expenses.
+<!-- problem-solving -->
+
+1. **Define.** Name the quantities and their units. <span class="step-result">Let <var>R</var> be revenue ($800), <var>E</var> expenses ($650), and <var>P</var> profit in dollars.</span>
+2. **Model.** Write the relationship using symbols. <span class="step-result"><var>P</var> = <var>R</var> − <var>E</var>.</span>
+3. **Solve.** Substitute the values. <span class="step-result"><var>P</var> = $800 − $650 = $150.</span>
+4. **Interpret.** <span class="step-result">The shop earned a profit of $150 after covering its expenses.</span>
 
 Chapters 4–12 and 14 use this process. Chapter 13 uses questions about financial statements to connect calculations with changes in the business.
 
