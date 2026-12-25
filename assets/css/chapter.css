@@ -589,3 +589,8 @@ main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:in
 .exercise-items > li { position:relative; padding-inline-start:2.75em; margin-block:.5em; }
 .exercise-number { position:absolute; inset-inline-start:0; white-space:nowrap; color:var(--ink); }
 #chapter-practice { scroll-margin-top:85px; }
+
+/* Appendix lookup headings sit directly above their tables. */
+.lesson-content h2[id^="ref-"] { border-bottom:0; padding-bottom:0; }
+.lesson-content h2[id^="ref-"] > a { text-decoration:none; }
+.lesson-content h2[id^="ref-"] > a:hover { color:#007e79; }
