@@ -650,11 +650,9 @@ main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:in
 .lecture summary path { fill:currentColor; }
 .lecture summary span {
   color:#007ead;
-  text-decoration:underline 2px #80dfff;
-  text-underline-offset:.23em;
+  text-decoration:none;
   overflow-wrap:anywhere;
 }
-.lecture summary:hover span { text-decoration-color:currentColor; }
 .lecture summary:focus-visible { outline:3px solid #165679; outline-offset:3px; }
 .lecture summary small { font-size:.875em; font-weight:500; font-variant-numeric:tabular-nums; }
 .lecture details[open] summary svg { transform:rotate(90deg); }
