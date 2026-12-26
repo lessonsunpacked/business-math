@@ -647,7 +647,7 @@ main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:in
 .lesson-content .lecture details > summary::before { display:none; }
 .lecture summary svg { flex:none; }
 .lecture summary circle { fill:#17628b; }
-.lecture summary path { fill:#fff; }
+.lecture details:not(.transcript) summary path { fill:#fff; }
 .lecture summary span {
   color:#007ead;
   text-decoration:none;
@@ -655,6 +655,22 @@ main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:in
 }
 .lecture summary:focus-visible { outline:3px solid #165679; outline-offset:3px; }
 .lecture summary small { font-size:.875em; font-weight:500; font-variant-numeric:tabular-nums; }
-.lecture details[open] summary svg { transform:rotate(90deg); }
+.lecture details:not(.transcript)[open] summary svg { transform:rotate(90deg); }
 .lecture :is(iframe,video) { display:block; width:100%; aspect-ratio:16/9; border:0; margin:.5rem 0 0; }
 @media print { .lecture, .video-view :is(video,iframe) { display:none; } }
+
+.lesson-content details.transcript {
+  margin:0; padding:0; border:0; background:none; color:inherit;
+}
+.lesson-content details.transcript > summary {
+  display:flex; align-items:center; gap:.6rem; min-height:42px; padding:0;
+  width:fit-content; max-width:100%; color:#0075a2; font-weight:600; cursor:pointer;
+}
+.lesson-content details.transcript > summary::before { display:none; }
+.lesson-content details.transcript > summary:hover { color:#093e65; }
+.lesson-content details.transcript > summary:focus-visible { outline:2px solid currentColor; outline-offset:2px; }
+.transcript-text { max-width:72ch; margin:.15rem 0 1.5rem; overflow-wrap:anywhere; }
+.lesson-content .transcript-text a { display:block; width:fit-content; margin:0 0 .8rem auto; font-size:.9rem; font-weight:600; color:#0075a2; text-decoration:none; }
+.lesson-content .transcript-text p { margin:0 0 1em; font-size:1rem; line-height:1.65; }
+.transcript-text strong { display:block; color:#0075a2; }
+@media print { details.transcript { display:none; } }

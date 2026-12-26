@@ -181,7 +181,8 @@ async function addLectures(body, chapter) {
       if (!transcript.split('\n')[0].endsWith(title)) throw new Error('Check media title: ' + file);
       await fs.access(path.join(localRoot,folder,'Captions',file.replace(/\.mp4$/,'.vtt')));
     }
-    groups.get(heading).push({title, duration, id, file});
+    const reading = id ? await fs.readFile(new URL('assets/transcripts/' + id + '.html', textbook), 'utf8') : '';
+    groups.get(heading).push({title, duration, id, file, reading});
   }
   // Keep the original heading and its navigation anchors intact.
   const matched = new Set();
@@ -191,7 +192,7 @@ async function addLectures(body, chapter) {
     if (!group) return heading;
     if (matched.has(topic)) throw new Error('Ambiguous lecture heading: ' + topic);
     matched.add(topic);
-    return heading + group.filter(clip => clip.id || clip.file).map(({title, duration, id, file}) => {
+    return heading + group.filter(clip => clip.id || clip.file).map(({title, duration, id, file, reading}) => {
       const overview = level === '1';
       const label = overview ? 'Chapter overview' : title;
       const button = overview ? 'Watch chapter overview' : group.length > 1 ? escapeHtml(title) : 'Watch video';
@@ -204,6 +205,7 @@ async function addLectures(body, chapter) {
     <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#17628b"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg><span>${button}</span><small>${duration}</small></summary>
     <template>${player}</template>
   </details>
+  ${reading.trim()}
 </div>`;
     }).join('');
   });
@@ -216,7 +218,7 @@ async function addLectures(body, chapter) {
 const lectureHead = `<script>
 document.addEventListener('DOMContentLoaded', () => {
   let active;
-  for (const box of document.querySelectorAll('.lecture details')) {
+  for (const box of document.querySelectorAll('.lecture > details:not(.transcript)')) {
     box.addEventListener('toggle', () => {
       const frame = box.querySelector('iframe,video');
       if (box.open) {
