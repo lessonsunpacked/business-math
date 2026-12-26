@@ -201,7 +201,7 @@ async function addLectures(body, chapter) {
       return `
 <div class="lecture">
   <details>
-    <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#80dfff"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="currentColor"/></svg><span>${button}</span><small>${duration}</small></summary>
+    <summary aria-label="Watch ${escapeHtml(label)} (${duration})"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#17628b"/><path d="M9 6.7 17.5 12 9 17.3Z" fill="#fff"/></svg><span>${button}</span><small>${duration}</small></summary>
     <template>${player}</template>
   </details>
 </div>`;

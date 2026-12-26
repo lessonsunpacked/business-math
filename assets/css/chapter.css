@@ -646,8 +646,8 @@ main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:in
 }
 .lesson-content .lecture details > summary::before { display:none; }
 .lecture summary svg { flex:none; }
-.lecture summary circle { fill:#80dfff; }
-.lecture summary path { fill:currentColor; }
+.lecture summary circle { fill:#17628b; }
+.lecture summary path { fill:#fff; }
 .lecture summary span {
   color:#007ead;
   text-decoration:none;
