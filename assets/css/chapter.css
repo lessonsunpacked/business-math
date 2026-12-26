@@ -649,7 +649,7 @@ main.lesson-content > .sidebar-unit li > :is(a, .planned-chapter) { font-size:in
 .lecture summary circle { fill:#80dfff; }
 .lecture summary path { fill:currentColor; }
 .lecture summary span {
-  color:#80dfff;
+  color:#007ead;
   text-decoration:underline 2px #80dfff;
   text-underline-offset:.23em;
   overflow-wrap:anywhere;
